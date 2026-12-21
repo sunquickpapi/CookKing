@@ -3,6 +3,8 @@ import SwiftUI
 extension Color {
     /// White in light mode, dark grey in dark mode.
     static let card = Color(uiColor: .secondarySystemGroupedBackground)
+    /// Light grey behind white cards, black in dark mode.
+    static let groupedPage = Color(uiColor: .systemGroupedBackground)
     static let page = Color(uiColor: .systemBackground)
 }
 
@@ -13,9 +15,9 @@ extension View {
             .shadow(color: .black.opacity(0.1), radius: 5, x: 0, y: 2)
     }
 
-    /// Shared page look: shapes behind, logo in the navigation bar.
+    /// Shared page look: plain background, logo in the navigation bar.
     func cookKingPage() -> some View {
-        background { MinimalistBackgroundWithShapes() }
+        background(Color.groupedPage.ignoresSafeArea())
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {

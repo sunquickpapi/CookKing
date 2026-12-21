@@ -108,6 +108,11 @@ final class UserData {
         mealPlans.sort { $0.date < $1.date }
     }
 
+    /// The first planned meal that hasn't passed yet.
+    func nextMealPlan(after date: Date) -> MealPlan? {
+        mealPlans.first { $0.date >= date }
+    }
+
     func deleteMealPlan(_ plan: MealPlan) {
         mealPlans.removeAll { $0.id == plan.id }
     }

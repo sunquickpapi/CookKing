@@ -2,43 +2,53 @@ import SwiftUI
 
 struct HomeView: View {
     @Environment(RecipeLibrary.self) private var library
-    @Environment(AppRouter.self) private var router
+    @Environment(UserData.self) private var userData
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var now = Date()
 
-    // Change these lists to choose what appears on Home.
-    private let featured = ["spaghetti-aglio-olio", "spaghetti-bolognese", "spaghetti-meatballs"]
-    private let dinner = ["penang-laksa", "tom-yum", "chicken-shawarma"]
-    private let more = ["beef-stick-garlic", "fried-noodles", "crispy-fried-chicken",
-                        "char-kuey-teow", "grilled-salmon", "chili-crab"]
+    // Change this list to choose the featured dishes.
+    // Pick photos at least 1000 pixels wide so they stay sharp.
+    private let featuredIDs = ["ayam-masak-merah", "spaghetti-meatballs", "green-curry-chicken"]
 
     var body: some View {
+        let meal = MealTime(date: now)
+        let suggestions = Array(library.recipes(for: meal)
+            .filter { !featuredIDs.contains($0.id) }
+            .prefix(6))
+        let shownIDs = featuredIDs + suggestions.map(\.id)
+        let others = library.recipes.filter { !shownIDs.contains($0.id) }
+
         ScrollView {
-            VStack(spacing: 20) {
-                Text("Featured Dishes").fontWeight(.heavy)
-                TabView {
-                    ForEach(library.recipes(ids: featured)) { FeaturedDishCard(recipe: $0) }
+            VStack(alignment: .leading, spacing: 28) {
+                greeting
+                if let plan = userData.nextMealPlan(after: now),
+                   let recipe = library.recipe(id: plan.recipeID) {
+                    NextMealCard(recipe: recipe, date: plan.date)
+                        .padding(.horizontal)
                 }
-                .tabViewStyle(.page)
-                .indexViewStyle(.page(backgroundDisplayMode: .always))
-                .frame(height: 230)
-
-                HStack {
-                    Text("Recommended for Dinner").fontWeight(.heavy)
-                    Spacer()
-                    NavigationLink("Show All", value: Route.recommended)
-                        .fontWeight(.heavy)
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle("Featured Dishes").padding(.horizontal)
+                    FeaturedCarousel(recipes: library.recipes(ids: featuredIDs))
                 }
-                .padding(.horizontal)
-
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 20) {
-                        ForEach(library.recipes(ids: dinner)) { RecipeCard(recipe: $0) }
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(alignment: .firstTextBaseline) {
+                        SectionTitle("Recommended for \(meal.title)")
+                        Spacer()
+                        NavigationLink("Show All", value: Route.recommended)
                     }
                     .padding(.horizontal)
-                    .padding(.vertical, 5)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 14) {
+                            ForEach(suggestions) { RecipeCard(recipe: $0) }
+                        }
+                        .padding(.horizontal)
+                        // Leaves room for the card shadows.
+                        .padding(.vertical, 6)
+                    }
                 }
-
-                VStack(spacing: 15) {
-                    ForEach(library.recipes(ids: more)) { RecipeRow(recipe: $0) }
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle("More Recipes")
+                    ForEach(others) { RecipeRow(recipe: $0) }
                 }
                 .padding(.horizontal)
             }
@@ -46,27 +56,142 @@ struct HomeView: View {
         }
         .cookKingPage()
         .toolbar {
-            ToolbarItem(placement: .topBarLeading) {
+            ToolbarItem(placement: .topBarTrailing) {
                 NavigationLink(value: Route.mealPlanner(recipeID: nil)) {
                     Label("Meal Planner", systemImage: "calendar")
                 }
             }
-            ToolbarItem(placement: .topBarTrailing) {
-                Button("Search", systemImage: "magnifyingglass") { router.tab = .search }
-            }
+        }
+        .onAppear { now = Date() }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { now = Date() }
+        }
+    }
+
+    private var greeting: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text("\(greetingText), \(userData.profile.name)")
+                .font(.title.bold())
+                .accessibilityAddTraits(.isHeader)
+            Text("What are we cooking today?").foregroundStyle(.secondary)
+        }
+        .padding(.horizontal)
+    }
+
+    private var greetingText: String {
+        switch Calendar.current.component(.hour, from: now) {
+        case 5..<12: "Good morning"
+        case 12..<18: "Good afternoon"
+        default: "Good evening"
         }
     }
 }
 
+private struct SectionTitle: View {
+    let title: String
+
+    init(_ title: String) {
+        self.title = title
+    }
+
+    var body: some View {
+        Text(title)
+            .font(.title3.bold())
+            .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// Swipeable full-width dishes with page dots underneath.
+private struct FeaturedCarousel: View {
+    let recipes: [Recipe]
+    @State private var currentID: String?
+
+    var body: some View {
+        VStack(spacing: 12) {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 12) {
+                    ForEach(recipes) { recipe in
+                        FeaturedDishCard(recipe: recipe)
+                            .containerRelativeFrame(.horizontal)
+                    }
+                }
+                .scrollTargetLayout()
+            }
+            .contentMargins(.horizontal, 16, for: .scrollContent)
+            .scrollTargetBehavior(.viewAligned)
+            .scrollPosition(id: $currentID)
+
+            HStack(spacing: 6) {
+                ForEach(recipes) { recipe in
+                    let isCurrent = recipe.id == (currentID ?? recipes.first?.id)
+                    Capsule()
+                        .fill(isCurrent ? Color.orange : Color.gray.opacity(0.35))
+                        .frame(width: isCurrent ? 18 : 7, height: 7)
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .animation(.snappy, value: currentID)
+            .accessibilityHidden(true)
+        }
+    }
+}
+
+/// The next dish from the Meal Planner.
+private struct NextMealCard: View {
+    let recipe: Recipe
+    let date: Date
+
+    var body: some View {
+        NavigationLink(value: Route.recipe(id: recipe.id)) {
+            HStack(spacing: 14) {
+                RecipePhoto(recipe: recipe, width: 60, height: 60)
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Next meal • \(dateText)")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(.orange)
+                    Text(recipe.name)
+                        .font(.headline)
+                        .foregroundStyle(Color.primary)
+                        .lineLimit(1)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.tertiary)
+                    .accessibilityHidden(true)
+            }
+            .padding(12)
+            .contentShape(Rectangle())
+            .cardStyle()
+        }
+        .buttonStyle(.plain)
+    }
+
+    private var dateText: String {
+        let time = date.formatted(date: .omitted, time: .shortened)
+        if Calendar.current.isDateInToday(date) { return "Today, \(time)" }
+        if Calendar.current.isDateInTomorrow(date) { return "Tomorrow, \(time)" }
+        return date.formatted(date: .abbreviated, time: .shortened)
+    }
+}
+
+/// Every dish for a meal, starting with the current one.
 struct RecommendedView: View {
     @Environment(RecipeLibrary.self) private var library
-    private let columns = [GridItem(.adaptive(minimum: 160), spacing: 15)]
+    @State private var meal = MealTime(date: Date())
+    private let columns = [GridItem(.adaptive(minimum: 160), spacing: 14)]
 
     var body: some View {
         ScrollView {
-            Text("Recommended for Dinner").font(.title2.bold())
-            LazyVGrid(columns: columns, spacing: 20) {
-                ForEach(library.recipes) { RecipeCard(recipe: $0) }
+            VStack(spacing: 20) {
+                Picker("Meal", selection: $meal) {
+                    ForEach(MealTime.allCases, id: \.self) { Text($0.title).tag($0) }
+                }
+                .pickerStyle(.segmented)
+                LazyVGrid(columns: columns, spacing: 18) {
+                    ForEach(library.recipes(for: meal)) { RecipeCard(recipe: $0) }
+                }
             }
             .padding()
         }

@@ -2,6 +2,8 @@ import SwiftUI
 
 struct FavoriteButton: View {
     let recipe: Recipe
+    /// Adds a round background so the heart stays clear on top of a photo.
+    var isOnPhoto = false
     @Environment(UserData.self) private var userData
 
     var body: some View {
@@ -10,7 +12,11 @@ struct FavoriteButton: View {
             userData.toggleFavorite(recipe)
         } label: {
             Image(systemName: isFavorite ? "heart.fill" : "heart")
+                .font(.system(size: isOnPhoto ? 14 : 17, weight: .semibold))
                 .foregroundStyle(.pink)
+                .frame(width: 30, height: 30)
+                .background(isOnPhoto ? Color.card.opacity(0.9) : Color.clear)
+                .clipShape(Circle())
                 .frame(width: 44, height: 44)
                 .contentShape(Rectangle())
         }
@@ -39,6 +45,25 @@ struct StarRow: View {
     }
 }
 
+/// A recipe photo cropped to fill its frame.
+struct RecipePhoto: View {
+    let recipe: Recipe
+    var width: CGFloat?
+    let height: CGFloat
+
+    var body: some View {
+        // The clear colour sets the size, so wide photos can't stretch the card.
+        Color.clear
+            .frame(width: width, height: height)
+            .overlay {
+                Image(recipe.image).resizable().scaledToFill()
+            }
+            .clipped()
+            .contentShape(Rectangle())
+            .accessibilityHidden(true)
+    }
+}
+
 /// Small card for grids and sideways lists.
 struct RecipeCard: View {
     let recipe: Recipe
@@ -46,60 +71,62 @@ struct RecipeCard: View {
     var body: some View {
         NavigationLink(value: Route.recipe(id: recipe.id)) {
             VStack(alignment: .leading, spacing: 0) {
-                Image(recipe.image)
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 160, height: 110)
-                    .clipped()
-                Text(recipe.name)
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Color.primary)
-                    .lineLimit(2, reservesSpace: true)
-                    .multilineTextAlignment(.leading)
-                    .padding(.leading, 10)
-                    .padding(.trailing, 40)
-                    .padding(.vertical, 8)
+                RecipePhoto(recipe: recipe, width: 160, height: 115)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(recipe.name)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Color.primary)
+                        .lineLimit(2, reservesSpace: true)
+                        .multilineTextAlignment(.leading)
+                    Text("\(recipe.minutes) min")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                .padding(10)
             }
-            .frame(width: 160)
+            .frame(width: 160, alignment: .leading)
             .cardStyle()
         }
         .buttonStyle(.plain)
-        .overlay(alignment: .bottomTrailing) { FavoriteButton(recipe: recipe) }
+        .overlay(alignment: .topTrailing) { FavoriteButton(recipe: recipe, isOnPhoto: true) }
     }
 }
 
 /// Full-width row used on Home, Search and Favorites.
 struct RecipeRow: View {
     let recipe: Recipe
+    @Environment(UserData.self) private var userData
 
     var body: some View {
-        HStack(spacing: 0) {
-            NavigationLink(value: Route.recipe(id: recipe.id)) {
-                HStack(spacing: 15) {
-                    Image(recipe.image)
-                        .resizable()
-                        .scaledToFill()
-                        .frame(width: 110, height: 85)
-                        .clipShape(RoundedRectangle(cornerRadius: 12))
-                    VStack(alignment: .leading, spacing: 6) {
-                        Text(recipe.name)
-                            .font(.headline)
-                            .foregroundStyle(Color.primary)
-                            .multilineTextAlignment(.leading)
-                        Text("\(recipe.minutes) min • \(recipe.cuisines.joined(separator: ", "))")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                        StarRow(rating: recipe.rating)
+        NavigationLink(value: Route.recipe(id: recipe.id)) {
+            HStack(spacing: 15) {
+                RecipePhoto(recipe: recipe, width: 120, height: 90)
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(recipe.name)
+                        .font(.headline)
+                        .foregroundStyle(Color.primary)
+                        .multilineTextAlignment(.leading)
+                    Text("\(recipe.minutes) min • \(recipe.cuisines.joined(separator: ", "))")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    if let rating = userData.ratings[recipe.id] {
+                        StarRow(rating: rating)
                     }
-                    Spacer(minLength: 0)
                 }
-                .contentShape(Rectangle())
+                Spacer(minLength: 0)
             }
-            .buttonStyle(.plain)
-            FavoriteButton(recipe: recipe)
+            .padding(12)
+            .contentShape(Rectangle())
+            .cardStyle()
         }
-        .padding(12)
-        .cardStyle()
+        .buttonStyle(.plain)
+        .overlay(alignment: .topLeading) {
+            // Lines the heart up with the top right corner of the photo.
+            FavoriteButton(recipe: recipe, isOnPhoto: true)
+                .padding(.leading, 12 + 120 - 44)
+                .padding(.top, 12)
+        }
     }
 }
 
@@ -108,22 +135,25 @@ struct FeaturedDishCard: View {
 
     var body: some View {
         NavigationLink(value: Route.recipe(id: recipe.id)) {
-            Image(recipe.image)
-                .resizable()
-                .scaledToFill()
-                .frame(width: 300, height: 200)
-                .overlay(alignment: .bottomLeading) {
-                    Text(recipe.name)
-                        .font(.headline)
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 12)
-                        .padding(.vertical, 8)
-                        .background(Color.black.opacity(0.6))
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
-                        .padding(15)
+            RecipePhoto(recipe: recipe, height: 220)
+                .overlay {
+                    LinearGradient(colors: [.black.opacity(0), .black.opacity(0.75)],
+                                   startPoint: .center, endPoint: .bottom)
                 }
-                .clipShape(RoundedRectangle(cornerRadius: 15))
+                .overlay(alignment: .bottomLeading) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(recipe.name).font(.title3.bold())
+                        Text("\(recipe.minutes) min • \(recipe.cuisines.joined(separator: ", "))")
+                            .font(.subheadline)
+                    }
+                    .foregroundStyle(.white)
+                    .padding(16)
+                }
+                .clipShape(RoundedRectangle(cornerRadius: 20))
         }
         .buttonStyle(.plain)
+        .overlay(alignment: .topTrailing) {
+            FavoriteButton(recipe: recipe, isOnPhoto: true).padding(4)
+        }
     }
 }

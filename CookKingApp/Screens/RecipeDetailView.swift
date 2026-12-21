@@ -88,14 +88,10 @@ struct RecipeDetailView: View {
 
     private var ratings: some View {
         let myRating = userData.ratings[recipe.id] ?? 0
-        return section("Rating") {
-            HStack {
-                Text("Current rating")
-                Spacer()
-                StarRow(rating: recipe.rating, size: 18)
-            }
+        return section("Your Rating") {
             HStack(spacing: 0) {
-                Text("Your rating")
+                Text(myRating == 0 ? "Tap to rate" : "Thanks for rating!")
+                    .foregroundStyle(.secondary)
                 Spacer()
                 ForEach(1...5, id: \.self) { star in
                     Button {

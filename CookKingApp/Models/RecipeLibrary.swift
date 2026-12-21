@@ -37,6 +37,10 @@ final class RecipeLibrary {
         ids.compactMap(recipe(id:))
     }
 
+    func recipes(for meal: MealTime) -> [Recipe] {
+        recipes.filter { $0.meals.contains(meal) }
+    }
+
     func search(_ query: String, cuisine: String?) -> [Recipe] {
         recipes.filter { recipe in
             recipe.matches(query) && (cuisine.map(recipe.cuisines.contains) ?? true)

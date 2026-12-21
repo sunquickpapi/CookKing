@@ -7,8 +7,9 @@ struct Recipe: Codable, Identifiable, Hashable {
     let aliases: [String]
     let image: String
     let cuisines: [String]
+    /// Times of day this dish suits.
+    let meals: [MealTime]
     let minutes: Int
-    let rating: Int
     let description: String
     /// File name of the 3D model, if this dish has one.
     let modelFile: String?
@@ -18,6 +19,21 @@ struct Recipe: Codable, Identifiable, Hashable {
         let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return true }
         return ([name] + aliases).contains { $0.localizedCaseInsensitiveContains(query) }
+    }
+}
+
+enum MealTime: String, Codable, CaseIterable {
+    case breakfast, lunch, dinner
+
+    var title: String { rawValue.capitalized }
+
+    /// The next meal at this time of day. Late night counts as dinner.
+    init(date: Date, calendar: Calendar = .current) {
+        switch calendar.component(.hour, from: date) {
+        case 5..<11: self = .breakfast
+        case 11..<16: self = .lunch
+        default: self = .dinner
+        }
     }
 }
 

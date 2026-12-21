@@ -10,8 +10,11 @@
     "cuisines": [
       "Malay"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 60,
-    "rating": 4,
     "description": "Penang Laksa (Laksa Pulau Pinang), also known as Asam Laksa, a specialty of the Malaysian island of Penang. The soup is made with mackerel and its main distinguishing feature is the asam or tamarind which gives the soup a sour and appetizing taste. The fish is poached and then flaked.",
     "modelFile": "NoodleBowl.scn",
     "servings": [
@@ -377,8 +380,11 @@
     "cuisines": [
       "Thai"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 40,
-    "rating": 5,
     "description": "Tom Yum Soup is a vibrant, aromatic, and tangy Thai dish loved for its bold flavors and heartwarming comfort. Known for its balance of spicy, sour, salty, and savory notes, this soup is a true embodiment of Thai cuisine's complexity and charm.\n\n                            The base of Tom Yum is a fragrant broth infused with essential ingredients like lemongrass, galangal, and kaffir lime leaves, creating a refreshing citrusy aroma. Chili paste (Nam Prik Pao) adds a touch of heat and depth, while fresh lime juice and fish sauce contribute to the soup's signature tanginess and umami-rich taste.\n\n                            This dish is traditionally made with shrimp, but it can also include chicken, fish, or tofu for variation. Mushrooms, tomatoes, and fresh herbs such as cilantro enhance its texture and color. For an optional creamy twist, coconut milk can be added, creating a luscious version known as Tom Yum Goong Nam Khon.",
     "modelFile": null,
     "servings": [
@@ -599,8 +605,11 @@
     "cuisines": [
       "Wrap"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 20,
-    "rating": 4,
     "description": "Shawarma is a popular Middle Eastern dish made with marinated meat—typically chicken, beef, or lamb that is slow cooked or grilled for tender, juicy flavor. The meat is seasoned with a blend of aromatic spices like cumin, coriander, paprika, and turmeric, giving it a rich and savory taste. Served in a soft pita or flatbread, it's often paired with fresh vegetables like lettuce, tomatoes, cucumbers, and onions, and drizzled with a tangy garlic or tahini-based sauce. Shawarma is a hearty, portable meal loved for its bold flavors and satisfying texture. Perfect as street food or a homemade treat!",
     "modelFile": null,
     "servings": [
@@ -799,8 +808,11 @@
     "cuisines": [
       "Wrap"
     ],
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
     "minutes": 15,
-    "rating": 5,
     "description": "A veggie wrap is a food item made by wrapping vegetables, cheese, and sauces in a flatbread or tortilla. It's a delicious, healthy, and portable meal.",
     "modelFile": "VeggieWrap.scn",
     "servings": [
@@ -989,8 +1001,11 @@
     "cuisines": [
       "Healthy"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 25,
-    "rating": 5,
     "description": "Grilled Chicken Salad is a vibrant and healthy dish that brings together tender, marinated chicken breasts with a refreshing mix of crisp greens and colorful vegetables. Perfect for a light lunch, dinner, or meal prep, this salad is packed with flavors and nutrients. Easy to customize and quick to prepare, this dish is ideal for feeding families, impressing guests, or enjoying a wholesome meal after a long day. It’s a perfect harmony of simplicity and gourmet taste!",
     "modelFile": null,
     "servings": [
@@ -1204,8 +1219,11 @@
     "cuisines": [
       "Western"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "Crispy fried chicken is a comfort food classic. This recipe creates golden, crispy chicken pieces with a juicy interior. Perfect for any occasion, it’s seasoned to perfection and fried to a crunchy texture that will have you coming back for more!",
     "modelFile": null,
     "servings": [
@@ -1459,8 +1477,11 @@
     "cuisines": [
       "Thai"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 50,
-    "rating": 4,
     "description": "Green Curry Chicken is a flavorful and aromatic Thai dish that combines tender pieces of chicken with a creamy coconut-based green curry sauce. Infused with the bold flavors of green curry paste, kaffir lime leaves, and fresh basil, this dish offers a perfect balance of spiciness, sweetness, and creaminess. The addition of eggplants and bamboo shoots provides a delightful texture, while the vibrant green hue makes it visually appealing. Served with steamed rice, it’s a comforting and satisfying meal that brings the authentic taste of Thailand to your table.",
     "modelFile": "GreenCurryChicken.scn",
     "servings": [
@@ -1642,8 +1663,11 @@
       "Healthy",
       "Malay"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 40,
-    "rating": 4,
     "description": "The Hainanese chicken rice is a dish that consists of succulent poached white chicken cut into bite-size pieces and served on fragrant rice with some light soy sauce. The dish is topped with sprigs of coriander leaf and sesame oil, and accompanied by a garlic-chilli dip.",
     "modelFile": null,
     "servings": [
@@ -2019,8 +2043,11 @@
     "cuisines": [
       "Malay"
     ],
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
     "minutes": 45,
-    "rating": 5,
     "description": "Kerabu Rice, or Nasi Kerabu, is a traditional Malaysian dish known for its vibrant colors and refreshing flavors. Its signature feature is the blue rice, naturally dyed using butterfly pea flowers, which adds a stunning visual appeal. This dish is a harmonious mix of fragrant herbs, crunchy vegetables, and savory dressings, creating a perfect balance of textures and tastes. Kerabu Rice is typically garnished with toasted grated coconut, fried shallots, and sliced chilies, adding a hint of nuttiness and a slight kick of heat.",
     "modelFile": null,
     "servings": [
@@ -2226,8 +2253,10 @@
     "cuisines": [
       "Western"
     ],
+    "meals": [
+      "dinner"
+    ],
     "minutes": 50,
-    "rating": 5,
     "description": "Beef Stick with Garlic is a simple yet flavorful dish perfect for any occasion. Tender beef cubes are marinated in a savory blend of garlic, soy sauce, and oyster sauce, then grilled or pan-fried to perfection. The garlic adds a rich, aromatic flavor that complements the juicy beef, making it a crowd-pleaser. Serve it as an appetizer, snack, or part of a main meal with your favorite sides.",
     "modelFile": null,
     "servings": [
@@ -2381,8 +2410,11 @@
     "cuisines": [
       "Western"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 30,
-    "rating": 5,
     "description": "Spaghetti aglio olio is a classic Italian pasta dish that translates to (spaghetti with garlic and oil) essentially consisting of spaghetti noodles tossed in a simple sauce made with garlic, olive oil, and a touch of seasonings, often including red pepper flakes; it's known for its simplicity, affordability, and strong garlic flavor, originating from the Naples region of Italy.",
     "modelFile": null,
     "servings": [
@@ -2576,8 +2608,11 @@
     "cuisines": [
       "Western"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "Spaghetti Bolognese is a classic Italian-inspired pasta dish made with spaghetti and a hearty meat-based sauce called ragù alla bolognese. Originating from Bologna, Italy, this dish combines tender minced beef (or a mix of meats) with a rich tomato-based sauce, seasoned with herbs like oregano and basil. The sauce is slow-cooked to develop deep, savory flavors, and it’s traditionally served over spaghetti or other types of pasta.",
     "modelFile": null,
     "servings": [
@@ -2781,8 +2816,10 @@
     "cuisines": [
       "Western"
     ],
+    "meals": [
+      "dinner"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "Spaghetti and meatballs is a classic and hearty Italian-American dish that combines tender meatballs with spaghetti pasta, all coated in a rich, flavorful tomato sauce. The meatballs are typically made from ground meat, seasoned with herbs, breadcrumbs, and eggs, then cooked until golden brown. They are simmered in a savory tomato sauce made with garlic, onions, and herbs like basil and oregano. The dish is served with al dente spaghetti, making for a satisfying meal that is often garnished with Parmesan cheese and fresh herbs. Known for its comforting and indulgent nature, spaghetti and meatballs has become a beloved staple in many homes, often associated with family gatherings and special occasions.",
     "modelFile": null,
     "servings": [
@@ -2976,8 +3013,11 @@
     "cuisines": [
       "Malay"
     ],
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
     "minutes": 60,
-    "rating": 4,
     "description": "Ayam masak merah ialah hidangan tradisional Malaysia. Ia adalah kaserol ketulan ayam dalam kuah tomato. Potongan ayam terlebih dahulu digoreng hingga keemasan kemudian perlahan-lahan dimasak dalam kuah tomato pedas.",
     "modelFile": null,
     "servings": [
@@ -3233,8 +3273,12 @@
     "cuisines": [
       "Chinese"
     ],
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "Char Kuey Teow is a beloved Malaysian stir-fried noodle dish known for its smoky aroma and bold flavors. It features flat rice noodles tossed in a sizzling hot wok with prawns, fish cake, eggs, bean sprouts, and chives, all coated in a savory blend of soy sauces and optional chili paste for a spicy kick. The dish is quick to prepare yet packed with umami, making it a favorite street food that’s both satisfying and flavorful. Perfect for a hearty lunch or dinner!",
     "modelFile": null,
     "servings": [
@@ -3413,8 +3457,10 @@
     "cuisines": [
       "Seafood"
     ],
+    "meals": [
+      "dinner"
+    ],
     "minutes": 35,
-    "rating": 5,
     "description": "Grilled Salmon is a flavorful, healthy, and versatile dish that combines perfectly seasoned, tender salmon fillets with a vibrant, crisp salad. Each fillet is marinated in a blend of olive oil, soy sauce, garlic, paprika, black pepper, and fresh lemon juice to enhance its natural flavors.",
     "modelFile": "GrilledSalmon.scn",
     "servings": [
@@ -3630,8 +3676,10 @@
     "cuisines": [
       "Seafood"
     ],
+    "meals": [
+      "dinner"
+    ],
     "minutes": 60,
-    "rating": 4,
     "description": "Chili Crab is a popular and flavorful dish that originates from Singapore, celebrated for its bold, spicy, and savory flavors. The crabs are cooked in a rich, tangy sauce made with ingredients such as garlic, ginger, soy sauce, tomato ketchup, sweet chili sauce, and a mix of aromatic spices. The sauce is usually thickened with cornstarch, creating a sticky, glossy coating that clings to the crab meat. It’s typically served with steamed rice to balance the heat and richness of the sauce.\n                                \n                                The dish is famous for its vibrant red color and fiery kick from the chilies, making it a deliciously messy and hands-on eating experience. The sweetness of the crab meat contrasts beautifully with the spicy, savory sauce, offering a mouthwatering combination. Chili crab is often enjoyed as a celebratory or special occasion meal due to its indulgence and unique flavors.",
     "modelFile": null,
     "servings": [
@@ -3825,8 +3873,11 @@
     "cuisines": [
       "Chinese"
     ],
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "Fried noodles are a delicious and satisfying dish often found in many Asian cuisines. The noodles are stir-fried with a combination of savory seasonings, fresh vegetables, and your choice of protein. The dish is typically made with egg noodles, although other types of noodles like rice noodles or soba can also be used.",
     "modelFile": null,
     "servings": [
@@ -4015,8 +4066,10 @@
     "cuisines": [
       "Malay"
     ],
+    "meals": [
+      "lunch"
+    ],
     "minutes": 30,
-    "rating": 4,
     "description": "",
     "modelFile": null,
     "servings": [
