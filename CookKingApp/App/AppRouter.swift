@@ -8,9 +8,10 @@ enum Route: Hashable {
     case timer(label: String)
     case recommended
     case myList
-    case mealPlanner
-    case settings
-    case profile
+    /// Opens with a recipe already chosen when `recipeID` is set.
+    case mealPlanner(recipeID: String?)
+    case editProfile
+    case plans
     case about
     case feedback
     case languageRegion
@@ -18,7 +19,7 @@ enum Route: Hashable {
 }
 
 enum AppTab: Hashable {
-    case home, search, favorites
+    case home, search, favorites, profile
 }
 
 @Observable
@@ -27,21 +28,14 @@ final class AppRouter {
     var homePath: [Route] = []
     var searchPath: [Route] = []
     var favoritesPath: [Route] = []
-
-    /// Opens a page on whichever tab is showing.
-    func open(_ route: Route) {
-        switch tab {
-        case .home: homePath.append(route)
-        case .search: searchPath.append(route)
-        case .favorites: favoritesPath.append(route)
-        }
-    }
+    var profilePath: [Route] = []
 
     /// Clears every page and returns to the home screen.
     func goHome() {
         homePath = []
         searchPath = []
         favoritesPath = []
+        profilePath = []
         tab = .home
     }
 }

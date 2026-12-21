@@ -7,6 +7,11 @@ struct MealPlannerView: View {
     @State private var selected: Recipe?
     @State private var isChoosing = false
 
+    /// Pass a recipe to have it already chosen.
+    init(recipe: Recipe? = nil) {
+        _selected = State(initialValue: recipe)
+    }
+
     var body: some View {
         ScrollView {
             VStack(spacing: 20) {

@@ -50,6 +50,12 @@ struct MainTabView: View {
             }
             .tabItem { Label("Favorites", systemImage: "heart.circle") }
             .tag(AppTab.favorites)
+
+            NavigationStack(path: $router.profilePath) {
+                ProfileView().withRoutes()
+            }
+            .tabItem { Label("Profile", systemImage: "person.circle") }
+            .tag(AppTab.profile)
         }
         .tint(.orange)
         .alert("Time's Up!", isPresented: $timer.didFinish) {
@@ -93,9 +99,10 @@ private struct RouteView: View {
         case .timer(let label): TimerView(label: label)
         case .recommended: RecommendedView()
         case .myList: MyListView()
-        case .mealPlanner: MealPlannerView()
-        case .settings: SettingsView()
-        case .profile: ProfileView()
+        case .mealPlanner(let id):
+            MealPlannerView(recipe: id.flatMap(library.recipe(id:)))
+        case .editProfile: EditProfileView()
+        case .plans: PlansView()
         case .about: AboutView()
         case .feedback: FeedbackView()
         case .languageRegion: LanguageRegionView()

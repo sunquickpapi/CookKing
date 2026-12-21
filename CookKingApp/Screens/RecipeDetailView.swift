@@ -44,6 +44,11 @@ struct RecipeDetailView: View {
         }
         .cookKingPage()
         .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                NavigationLink(value: Route.mealPlanner(recipeID: recipe.id)) {
+                    Label("Add to Meal Planner", systemImage: "calendar.badge.plus")
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) { FavoriteButton(recipe: recipe) }
         }
     }

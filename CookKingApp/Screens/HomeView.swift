@@ -3,7 +3,6 @@ import SwiftUI
 struct HomeView: View {
     @Environment(RecipeLibrary.self) private var library
     @Environment(AppRouter.self) private var router
-    @State private var isSidebarVisible = false
 
     // Change these lists to choose what appears on Home.
     private let featured = ["spaghetti-aglio-olio", "spaghetti-bolognese", "spaghetti-meatballs"]
@@ -48,17 +47,13 @@ struct HomeView: View {
         .cookKingPage()
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
-                Button("Menu", systemImage: "line.horizontal.3") {
-                    withAnimation { isSidebarVisible = true }
+                NavigationLink(value: Route.mealPlanner(recipeID: nil)) {
+                    Label("Meal Planner", systemImage: "calendar")
                 }
             }
             ToolbarItem(placement: .topBarTrailing) {
                 Button("Search", systemImage: "magnifyingglass") { router.tab = .search }
             }
-        }
-        .toolbar(isSidebarVisible ? .hidden : .visible, for: .navigationBar, .tabBar)
-        .overlay {
-            if isSidebarVisible { SidebarView(isVisible: $isSidebarVisible) }
         }
     }
 }
