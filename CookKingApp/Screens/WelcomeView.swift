@@ -1,15 +1,27 @@
 import SwiftUI
 
+/// Opening screen. Its background matches the launch screen, so the app
+/// appears to come straight to life when it opens.
 struct WelcomeView: View {
+    /// How long the opening animation needs before the app moves on.
+    static let duration: Duration = .seconds(2.6)
+
+    @State private var isShown = false
+
     var body: some View {
         ZStack {
-            MinimalistBackgroundWithShapesAlt()
-            Image("logo")
-                .resizable()
-                .scaledToFit()
-                .frame(width: 180, height: 150)
-                .accessibilityLabel("Cook King")
+            Color("LaunchBackground").ignoresSafeArea()
+            VStack(spacing: 24) {
+                AnimatedLogo(isShown: isShown)
+                Text("Cook King")
+                    .font(.system(size: 34, weight: .heavy, design: .rounded))
+                    .foregroundStyle(.white)
+                    .opacity(isShown ? 1 : 0)
+                    .animation(.easeOut(duration: 0.4).delay(1.5), value: isShown)
+                    .accessibilityHidden(true)
+            }
         }
+        .onAppear { isShown = true }
     }
 }
 
@@ -53,4 +65,8 @@ struct LoginView: View {
         guard !isEmpty else { return }
         userData.logIn(name: name)
     }
+}
+
+#Preview {
+    WelcomeView()
 }

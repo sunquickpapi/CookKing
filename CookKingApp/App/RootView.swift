@@ -17,7 +17,7 @@ struct RootView: View {
         }
         .preferredColorScheme(userData.isDarkModeOn ? .dark : .light)
         .task {
-            try? await Task.sleep(for: .seconds(2))
+            try? await Task.sleep(for: WelcomeView.duration)
             withAnimation { showSplash = false }
         }
     }
