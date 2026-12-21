@@ -1,0 +1,46 @@
+import SwiftUI
+
+extension Color {
+    /// White in light mode, dark grey in dark mode.
+    static let card = Color(uiColor: .secondarySystemGroupedBackground)
+    static let page = Color(uiColor: .systemBackground)
+}
+
+extension View {
+    func cardStyle(cornerRadius: CGFloat = 15) -> some View {
+        background(Color.card)
+            .clipShape(RoundedRectangle(cornerRadius: cornerRadius))
+            .shadow(color: .black.opacity(0.1), radius: 5, x: 0, y: 2)
+    }
+
+    /// Shared page look: shapes behind, logo in the navigation bar.
+    func cookKingPage() -> some View {
+        background { MinimalistBackgroundWithShapes() }
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Image("logo")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 50, height: 40)
+                        .accessibilityLabel("Cook King")
+                }
+            }
+    }
+}
+
+struct PrimaryButtonStyle: ButtonStyle {
+    var color: Color = .orange
+    @Environment(\.isEnabled) private var isEnabled
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.headline)
+            .foregroundStyle(.white)
+            .frame(maxWidth: .infinity)
+            .padding()
+            .background(isEnabled ? color : .gray)
+            .clipShape(RoundedRectangle(cornerRadius: 10))
+            .opacity(configuration.isPressed ? 0.8 : 1)
+    }
+}

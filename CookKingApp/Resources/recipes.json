@@ -1,0 +1,4043 @@
+[
+  {
+    "id": "penang-laksa",
+    "name": "Penang Laksa",
+    "aliases": [
+      "Laksa Penang",
+      "Asam Laksa"
+    ],
+    "image": "laksaPenang",
+    "cuisines": [
+      "Malay"
+    ],
+    "minutes": 60,
+    "rating": 4,
+    "description": "Penang Laksa (Laksa Pulau Pinang), also known as Asam Laksa, a specialty of the Malaysian island of Penang. The soup is made with mackerel and its main distinguishing feature is the asam or tamarind which gives the soup a sour and appetizing taste. The fish is poached and then flaked.",
+    "modelFile": "NoodleBowl.scn",
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Noodles",
+            "items": [
+              "312.5 g pre-cooked laksa noodles (or thick round rice noodles)"
+            ]
+          },
+          {
+            "title": "Ground Spice Paste",
+            "items": [
+              "8 fresh red chilies",
+              "1 c dried red chillies (or 1 ½ tbsp freshly ground chili paste)",
+              "1 ½ shallots",
+              "1 clove garlic",
+              "¼ inch galangal(lengkuas)",
+              "½ cm knob of fresh turmeric",
+              "½ stalk lemongrass (minced, use white part only)",
+              "½ tbsp belacan (dried shrimp paste), or about 1 tsp if in block form"
+            ]
+          },
+          {
+            "title": "Soup (for cooking fish)",
+            "items": [
+              "2 cups water",
+              "1 stalk lemongrass (lightly smashed, white part only)",
+              "¼ torch ginger flower (quartered)",
+              "¾ inch galangal (halved)",
+              "100 g fresh mackerel, horse mackerel, sardine, or yellowtail kingfish (cleaned and gutted) – about 1 fish",
+              "1 tbsp tamarind juice (from tamarind pulp mixed in hot water)",
+              "1 piece tamarind peel (asam keping or asam gelugor)",
+              "1 stalk Vietnamese mint (daun kesom)",
+              "1 tbsp sugar (or to taste)",
+              "Salt to taste"
+            ]
+          },
+          {
+            "title": "Garnishing",
+            "items": [
+              "2-3 slices cucumber (thinly sliced into strips)",
+              "A few leaves of Chinese lettuce (sliced)",
+              "2-3 pieces fresh pineapple (sliced into small pieces)",
+              "¼ red onion (thinly sliced)",
+              "Handful of mint leaves (daun pudina)",
+              "¼ torch ginger bud (bunga kantan, finely sliced)",
+              "½ red chili (thinly sliced)",
+              "1-2 green bird's eye chilies (thinly sliced)"
+            ]
+          },
+          {
+            "title": "Condiments",
+            "items": [
+              "1 calamansi lime (cut into wedges)",
+              "1-2 tbsp sweetened prawn paste (heh ko sauce), diluted with laksa soup or water"
+            ]
+          }
+        ],
+        "method": [
+          "Blend spice paste ingredients into a fine paste.",
+          "Heat the oil in a pan and sauté the paste until fragrant.",
+          "Heat a pot of water and add lemongrass, galangal, torch ginger flower. Bring to a boil and then add fish. Boil on medium heat for 15-20 minutes or until the fish is cooked.",
+          "Transfer cooked fish to a bowl and let cool. Strain broth to remove spices. Add to the broth the Vietnamese mint, tamarind juice, and tamarind peel and continue to boil on low heat.",
+          "Break the fish meat into tiny pieces, but keep some in bigger chunks.",
+          "Add the fish flakes back into the pot, along with the spice paste.",
+          "When it reaches a boil, reduce heat and simmer for 40 minutes to one hour. While simmering, add salt and sugar to balance the spiciness and sourness for your taste.",
+          "Rinse laksa noodles in cold water and strain. Place one serving of noodles into a bowl, and pour laksa soup with fish flakes over the top.",
+          "Top with garnishing, and serve with a spoonful of shrimp paste if you like."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Noodles",
+            "items": [
+              "625 g pre-cooked laksa noodles (or thick round rice noodles)"
+            ]
+          },
+          {
+            "title": "Ground Spice Paste",
+            "items": [
+              "8 fresh red chilies",
+              "5 dried red chilies (or 1 tbsp freshly ground chili paste)",
+              "5 shallots",
+              "3 cloves garlic",
+              "1-inch galangal (lengkuas)",
+              "1 cm knob of fresh turmeric",
+              "1 stalk lemongrass (minced, use white part only)",
+              "2.5 tbsp belacan (dried shrimp paste)"
+            ]
+          },
+          {
+            "title": "Soup (for cooking fish)",
+            "items": [
+              "10 cups water",
+              "2 stalks lemongrass (lightly smashed, white part only)",
+              "½ torch ginger flower (quartered)",
+              "2.5-inch galangal (halved)",
+              "750 g fresh mackerel, horse mackerel, sardine, or yellowtail kingfish (cleaned and gutted)",
+              "3.5 tbsp tamarind juice (from tamarind pulp mixed in hot water)",
+              "2.5 pieces tamarind peel (asam keping or asam gelugor)",
+              "3 stalks Vietnamese mint (daun kesom)",
+              "2.5 tbsp sugar (or to taste)",
+              "Salt to taste"
+            ]
+          },
+          {
+            "title": "Garnishing",
+            "items": [
+              "1 cucumber (thinly sliced into strips)",
+              "A handful of Chinese lettuce (sliced)",
+              "¼ medium-sized fresh pineapple (sliced into small pieces)",
+              "1 red onion (thinly sliced)",
+              "1 handful of mint leaves (daun pudina)",
+              "½ torch ginger bud (bunga kantan, finely sliced)",
+              "1–2 red chilies (thinly sliced)",
+              "3–4 green bird's eye chilies (thinly sliced)"
+            ]
+          },
+          {
+            "title": "Condiments",
+            "items": [
+              "5 calamansi limes (cut into wedges)",
+              "5–10 tbsp sweetened prawn paste (heh ko sauce), diluted with laksa soup or water"
+            ]
+          }
+        ],
+        "method": [
+          "Blend spice paste ingredients into a fine paste.",
+          "Heat the oil in a pan and sauté the paste until fragrant.",
+          "Heat a pot of water and add lemongrass, galangal, torch ginger flower. Bring to a boil and then add fish. Boil on medium heat for 15-20 minutes or until the fish is cooked.",
+          "Transfer cooked fish to a bowl and let cool. Strain broth to remove spices. Add to the broth the Vietnamese mint, tamarind juice, and tamarind peel and continue to boil on low heat.",
+          "Break the fish meat into tiny pieces, but keep some in bigger chunks.",
+          "Add the fish flakes back into the pot, along with the spice paste.",
+          "When it reaches a boil, reduce heat and simmer for 40 minutes to one hour. While simmering, add salt and sugar to balance the spiciness and sourness for your taste.",
+          "Rinse laksa noodles in cold water and strain. Place one serving of noodles into a bowl, and pour laksa soup with fish flakes over the top.",
+          "Top with garnishing, and serve with a spoonful of shrimp paste if you like."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Noodles",
+            "items": [
+              "937.5 g pre-cooked laksa noodles (or thick round rice noodles)"
+            ]
+          },
+          {
+            "title": "Ground Spice Paste",
+            "items": [
+              "12 fresh red chilies",
+              "7.5 dried red chilies (or 1 ½ tbsp freshly ground chili paste)",
+              "7.5 shallots",
+              "4.5 cloves garlic",
+              "1.5-inch galangal (lengkuas)",
+              "1.5 cm knob of fresh turmeric",
+              "1.5 stalks lemongrass (minced, use white part only)",
+              "3.75 tbsp belacan (dried shrimp paste)"
+            ]
+          },
+          {
+            "title": "Soup (for cooking fish)",
+            "items": [
+              "15 cups water",
+              "3 stalks lemongrass (lightly smashed, white part only)",
+              "¾ torch ginger flower (quartered)",
+              "3.75-inch galangal (halved)",
+              "1125 g fresh mackerel, horse mackerel, sardine, or yellowtail kingfish (cleaned and gutted)",
+              "5.25 tbsp tamarind juice (from tamarind pulp mixed in hot water)",
+              "3.75 pieces tamarind peel (asam keping or asam gelugor)",
+              "4.5 stalks Vietnamese mint (daun kesom)",
+              "3.75 tbsp sugar (or to taste)",
+              "Salt to taste"
+            ]
+          },
+          {
+            "title": "Garnishing",
+            "items": [
+              "1.5 cucumbers (thinly sliced into strips)",
+              "A large handful of Chinese lettuce (sliced)",
+              "⅜ medium-sized fresh pineapple (sliced into small pieces)",
+              "1.5 red onions (thinly sliced)",
+              "1.5 handfuls of mint leaves (daun pudina)",
+              "¾ torch ginger bud (bunga kantan, finely sliced)",
+              "1.5–3 red chilies (thinly sliced)",
+              "4.5–6 green bird's eye chilies (thinly sliced)"
+            ]
+          },
+          {
+            "title": "Condiments",
+            "items": [
+              "7.5 calamansi limes (cut into wedges)",
+              "7.5–15 tbsp sweetened prawn paste (heh ko sauce), diluted with laksa soup or water"
+            ]
+          }
+        ],
+        "method": [
+          "Blend spice paste ingredients into a fine paste.",
+          "Heat the oil in a pan and sauté the paste until fragrant.",
+          "Heat a pot of water and add lemongrass, galangal, and torch ginger flower. Bring to a boil and then add fish. Boil on medium heat for 15–20 minutes or until the fish is cooked.",
+          "Transfer cooked fish to a bowl and let cool. Strain broth to remove spices. Add to the broth the Vietnamese mint, tamarind juice, and tamarind peel and continue to boil on low heat.",
+          "Break the fish meat into tiny pieces, but keep some in bigger chunks.",
+          "Add the fish flakes back into the pot, along with the spice paste.",
+          "When it reaches a boil, reduce heat and simmer for 40 minutes to one hour. While simmering, add salt and sugar to balance the spiciness and sourness to your taste.",
+          "Rinse laksa noodles in cold water and strain. Place one serving of noodles into a bowl, and pour laksa soup with fish flakes over the top.",
+          "Top with garnishing, and serve with a spoonful of shrimp paste if you like."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Noodles",
+            "items": [
+              "1250 g pre-cooked laksa noodles (or thick round rice noodles)"
+            ]
+          },
+          {
+            "title": "Ground Spice Paste",
+            "items": [
+              "16 fresh red chilies",
+              "10 dried red chilies (or 2 tbsp freshly ground chili paste)",
+              "10 shallots",
+              "6 cloves garlic",
+              "2-inch galangal (lengkuas)",
+              "2 cm knob of fresh turmeric",
+              "2 stalks lemongrass (minced, use white part only)",
+              "5 tbsp belacan (dried shrimp paste)"
+            ]
+          },
+          {
+            "title": "Soup (for cooking fish)",
+            "items": [
+              "20 cups water",
+              "4 stalks lemongrass (lightly smashed, white part only)",
+              "1 torch ginger flower (quartered)",
+              "5-inch galangal (halved)",
+              "1500 g fresh mackerel, horse mackerel, sardine, or yellowtail kingfish (cleaned and gutted)",
+              "7 tbsp tamarind juice (from tamarind pulp mixed in hot water)",
+              "5 pieces tamarind peel (asam keping or asam gelugor)",
+              "6 stalks Vietnamese mint (daun kesom)",
+              "5 tbsp sugar (or to taste)",
+              "Salt to taste"
+            ]
+          },
+          {
+            "title": "Garnishing",
+            "items": [
+              "2 cucumbers (thinly sliced into strips)",
+              "A large handful of Chinese lettuce (sliced)",
+              "½ medium-sized fresh pineapple (sliced into small pieces)",
+              "2 red onions (thinly sliced)",
+              "2 handfuls of mint leaves (daun pudina)",
+              "1 torch ginger bud (bunga kantan, finely sliced)",
+              "2–4 red chilies (thinly sliced)",
+              "6–8 green bird's eye chilies (thinly sliced)"
+            ]
+          },
+          {
+            "title": "Condiments",
+            "items": [
+              "10 calamansi limes (cut into wedges)",
+              "10–20 tbsp sweetened prawn paste (heh ko sauce), diluted with laksa soup or water"
+            ]
+          }
+        ],
+        "method": [
+          "Blend spice paste ingredients into a fine paste.",
+          "Heat the oil in a pan and sauté the paste until fragrant.",
+          "Heat a pot of water and add lemongrass, galangal, and torch ginger flower. Bring to a boil and then add fish. Boil on medium heat for 15–20 minutes or until the fish is cooked.",
+          "Transfer cooked fish to a bowl and let cool. Strain broth to remove spices. Add to the broth the Vietnamese mint, tamarind juice, and tamarind peel and continue to boil on low heat.",
+          "Break the fish meat into tiny pieces, but keep some in bigger chunks.",
+          "Add the fish flakes back into the pot, along with the spice paste.",
+          "When it reaches a boil, reduce heat and simmer for 40 minutes to one hour. While simmering, add salt and sugar to balance the spiciness and sourness to your taste.",
+          "Rinse laksa noodles in cold water and strain. Place one serving of noodles into a bowl, and pour laksa soup with fish flakes over the top.",
+          "Top with garnishing, and serve with a spoonful of shrimp paste if you like."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Noodles",
+            "items": [
+              "1562.5 g pre-cooked laksa noodles (or thick round rice noodles)"
+            ]
+          },
+          {
+            "title": "Ground Spice Paste",
+            "items": [
+              "20 fresh red chilies",
+              "12.5 dried red chilies (or 2 ½ tbsp freshly ground chili paste)",
+              "12.5 shallots",
+              "7.5 cloves garlic",
+              "2.5-inch galangal (lengkuas)",
+              "2.5 cm knob of fresh turmeric",
+              "2.5 stalks lemongrass (minced, use white part only)",
+              "6.25 tbsp belacan (dried shrimp paste)"
+            ]
+          },
+          {
+            "title": "Soup (for cooking fish)",
+            "items": [
+              "25 cups water",
+              "5 stalks lemongrass (lightly smashed, white part only)",
+              "1 ¼ torch ginger flowers (quartered)",
+              "6 ¼-inch galangal (halved)",
+              "1875 g fresh mackerel, horse mackerel, sardine, or yellowtail kingfish (cleaned and gutted)",
+              "8 ¾ tbsp tamarind juice (from tamarind pulp mixed in hot water)",
+              "6 ¼ pieces tamarind peel (asam keping or asam gelugor)",
+              "7 ½ stalks Vietnamese mint (daun kesom)",
+              "6 ¼ tbsp sugar (or to taste)",
+              "Salt to taste"
+            ]
+          },
+          {
+            "title": "Garnishing",
+            "items": [
+              "2 ½ cucumbers (thinly sliced into strips)",
+              "A large handful of Chinese lettuce (sliced)",
+              "⅝ medium-sized fresh pineapple (sliced into small pieces)",
+              "2 ½ red onions (thinly sliced)",
+              "2 ½ handfuls of mint leaves (daun pudina)",
+              "1 ¼ torch ginger buds (bunga kantan, finely sliced)",
+              "2 ½–5 red chilies (thinly sliced)",
+              "7 ½–10 green bird's eye chilies (thinly sliced)"
+            ]
+          },
+          {
+            "title": "Condiments",
+            "items": [
+              "12 ½ calamansi limes (cut into wedges)",
+              "12 ½–25 tbsp sweetened prawn paste (heh ko sauce), diluted with laksa soup or water"
+            ]
+          }
+        ],
+        "method": [
+          "Blend spice paste ingredients into a fine paste.",
+          "Heat the oil in a pan and sauté the paste until fragrant.",
+          "Heat a pot of water and add lemongrass, galangal, and torch ginger flower. Bring to a boil and then add fish. Boil on medium heat for 15–20 minutes or until the fish is cooked.",
+          "Transfer cooked fish to a bowl and let cool. Strain broth to remove spices. Add to the broth the Vietnamese mint, tamarind juice, and tamarind peel and continue to boil on low heat.",
+          "Break the fish meat into tiny pieces, but keep some in bigger chunks.",
+          "Add the fish flakes back into the pot, along with the spice paste.",
+          "When it reaches a boil, reduce heat and simmer for 40 minutes to one hour. While simmering, add salt and sugar to balance the spiciness and sourness to your taste.",
+          "Rinse laksa noodles in cold water and strain. Place one serving of noodles into a bowl, and pour laksa soup with fish flakes over the top.",
+          "Top with garnishing, and serve with a spoonful of shrimp paste if you like."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tom-yum",
+    "name": "Tom Yum Soup",
+    "aliases": [
+      "Tomyum"
+    ],
+    "image": "tomYumSoup",
+    "cuisines": [
+      "Thai"
+    ],
+    "minutes": 40,
+    "rating": 5,
+    "description": "Tom Yum Soup is a vibrant, aromatic, and tangy Thai dish loved for its bold flavors and heartwarming comfort. Known for its balance of spicy, sour, salty, and savory notes, this soup is a true embodiment of Thai cuisine's complexity and charm.\n\n                            The base of Tom Yum is a fragrant broth infused with essential ingredients like lemongrass, galangal, and kaffir lime leaves, creating a refreshing citrusy aroma. Chili paste (Nam Prik Pao) adds a touch of heat and depth, while fresh lime juice and fish sauce contribute to the soup's signature tanginess and umami-rich taste.\n\n                            This dish is traditionally made with shrimp, but it can also include chicken, fish, or tofu for variation. Mushrooms, tomatoes, and fresh herbs such as cilantro enhance its texture and color. For an optional creamy twist, coconut milk can be added, creating a luscious version known as Tom Yum Goong Nam Khon.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Broth Base",
+            "items": [
+              "1 cup chicken or vegetable stock",
+              "1 stalk lemongrass, smashed and cut into 2-inch pieces",
+              "2 slices galangal or ginger",
+              "2-3 kaffir lime leaves, torn"
+            ]
+          },
+          {
+            "title": "Soup Ingredients",
+            "items": [
+              "2-3 medium shrimp, peeled and deveined",
+              "3-4 mushrooms, sliced (button or straw mushrooms)",
+              "1 small tomato, cut into wedges",
+              "1 tbsp fish sauce (or soy sauce for vegetarian)",
+              "1-2 tsp chili paste in soybean oil (Nam Prik Pao)",
+              "1/4 cup coconut milk (optional for creamy Tom Yum)"
+            ]
+          },
+          {
+            "title": "Seasoning & Garnish",
+            "items": [
+              "Juice of 1/2 lime",
+              "1-2 small Thai chilies, sliced (optional, for extra spice)",
+              "Fresh cilantro, chopped",
+              "Lime wedges (for serving)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the broth: In a small pot, bring chicken or vegetable stock to a boil. Add lemongrass, galangal, and kaffir lime leaves. Reduce heat and simmer for 5-7 minutes to infuse the flavors.",
+          "Add main ingredients: Stir in chili paste, fish sauce, and coconut milk (if using). Add shrimp, mushrooms, and tomatoes. Cook until the shrimp turn pink and are fully cooked, about 3-4 minutes.",
+          "Season: Turn off the heat. Add lime juice and adjust seasoning with additional fish sauce or lime juice, if needed.",
+          "Garnish: Serve hot in a bowl, garnished with fresh cilantro and optional Thai chilies. Include lime wedges on the side.",
+          "Enjoy: Savor the aromatic and tangy flavors of your homemade Tom Yum soup!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Broth Base",
+            "items": [
+              "2 cups chicken or vegetable stock",
+              "2 stalks lemongrass, smashed and cut into 2-inch pieces",
+              "4 slices galangal or ginger",
+              "4-6 kaffir lime leaves, torn"
+            ]
+          },
+          {
+            "title": "Soup Ingredients",
+            "items": [
+              "5-6 medium shrimp, peeled and deveined",
+              "6-8 mushrooms, sliced (button or straw mushrooms)",
+              "2 small tomatoes, cut into wedges",
+              "2 tbsp fish sauce (or soy sauce for vegetarian)",
+              "2-3 tsp chili paste in soybean oil (Nam Prik Pao)",
+              "1/2 cup coconut milk (optional for creamy Tom Yum)"
+            ]
+          },
+          {
+            "title": "Seasoning & Garnish",
+            "items": [
+              "Juice of 1 lime",
+              "2-4 small Thai chilies, sliced (optional, for extra spice)",
+              "Fresh cilantro, chopped",
+              "Lime wedges (for serving)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the broth: In a medium pot, bring chicken or vegetable stock to a boil. Add lemongrass, galangal, and kaffir lime leaves. Reduce heat and simmer for 5-7 minutes to infuse the flavors.",
+          "Add main ingredients: Stir in chili paste, fish sauce, and coconut milk (if using). Add shrimp, mushrooms, and tomatoes. Cook until the shrimp turn pink and are fully cooked, about 3-4 minutes.",
+          "Season: Turn off the heat. Add lime juice and adjust seasoning with additional fish sauce or lime juice, if needed.",
+          "Garnish: Serve hot in two bowls, garnished with fresh cilantro and optional Thai chilies. Include lime wedges on the side.",
+          "Enjoy: Savor the aromatic and tangy flavors of your homemade Tom Yum soup!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Broth Base",
+            "items": [
+              "3 cups chicken or vegetable stock",
+              "3 stalks lemongrass, smashed and cut into 2-inch pieces",
+              "6 slices galangal or ginger",
+              "6-9 kaffir lime leaves, torn"
+            ]
+          },
+          {
+            "title": "Soup Ingredients",
+            "items": [
+              "8-9 medium shrimp, peeled and deveined",
+              "10-12 mushrooms, sliced (button or straw mushrooms)",
+              "3 small tomatoes, cut into wedges",
+              "3 tbsp fish sauce (or soy sauce for vegetarian)",
+              "3-4 tsp chili paste in soybean oil (Nam Prik Pao)",
+              "3/4 cup coconut milk (optional for creamy Tom Yum)"
+            ]
+          },
+          {
+            "title": "Seasoning & Garnish",
+            "items": [
+              "Juice of 1.5 limes",
+              "3-6 small Thai chilies, sliced (optional, for extra spice)",
+              "Fresh cilantro, chopped",
+              "Lime wedges (for serving)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the broth: In a medium pot, bring chicken or vegetable stock to a boil. Add lemongrass, galangal, and kaffir lime leaves. Reduce heat and simmer for 5-7 minutes to infuse the flavors.",
+          "Add main ingredients: Stir in chili paste, fish sauce, and coconut milk (if using). Add shrimp, mushrooms, and tomatoes. Cook until the shrimp turn pink and are fully cooked, about 3-4 minutes.",
+          "Season: Turn off the heat. Add lime juice and adjust seasoning with additional fish sauce or lime juice, if needed.",
+          "Garnish: Serve hot in three bowls, garnished with fresh cilantro and optional Thai chilies. Include lime wedges on the side.",
+          "Enjoy: Savor the aromatic and tangy flavors of your homemade Tom Yum soup!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Broth Base",
+            "items": [
+              "4 cups chicken or vegetable stock",
+              "4 stalks lemongrass, smashed and cut into 2-inch pieces",
+              "8 slices galangal or ginger",
+              "8-12 kaffir lime leaves, torn"
+            ]
+          },
+          {
+            "title": "Soup Ingredients",
+            "items": [
+              "10-12 medium shrimp, peeled and deveined",
+              "12-16 mushrooms, sliced (button or straw mushrooms)",
+              "4 small tomatoes, cut into wedges",
+              "4 tbsp fish sauce (or soy sauce for vegetarian)",
+              "4-5 tsp chili paste in soybean oil (Nam Prik Pao)",
+              "1 cup coconut milk (optional for creamy Tom Yum)"
+            ]
+          },
+          {
+            "title": "Seasoning & Garnish",
+            "items": [
+              "Juice of 2 limes",
+              "4-8 small Thai chilies, sliced (optional, for extra spice)",
+              "Fresh cilantro, chopped",
+              "Lime wedges (for serving)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the broth: In a medium pot, bring chicken or vegetable stock to a boil. Add lemongrass, galangal, and kaffir lime leaves. Reduce heat and simmer for 5-7 minutes to infuse the flavors.",
+          "Add main ingredients: Stir in chili paste, fish sauce, and coconut milk (if using). Add shrimp, mushrooms, and tomatoes. Cook until the shrimp turn pink and are fully cooked, about 3-4 minutes.",
+          "Season: Turn off the heat. Add lime juice and adjust seasoning with additional fish sauce or lime juice, if needed.",
+          "Garnish: Serve hot in four bowls, garnished with fresh cilantro and optional Thai chilies. Include lime wedges on the side.",
+          "Enjoy: Savor the aromatic and tangy flavors of your homemade Tom Yum soup!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Broth Base",
+            "items": [
+              "5 cups chicken or vegetable stock",
+              "5 stalks lemongrass, smashed and cut into 2-inch pieces",
+              "10 slices galangal or ginger",
+              "10-15 kaffir lime leaves, torn"
+            ]
+          },
+          {
+            "title": "Soup Ingredients",
+            "items": [
+              "12-15 medium shrimp, peeled and deveined",
+              "15-20 mushrooms, sliced (button or straw mushrooms)",
+              "5 small tomatoes, cut into wedges",
+              "5 tbsp fish sauce (or soy sauce for vegetarian)",
+              "5-6 tsp chili paste in soybean oil (Nam Prik Pao)",
+              "1 1/4 cups coconut milk (optional for creamy Tom Yum)"
+            ]
+          },
+          {
+            "title": "Seasoning & Garnish",
+            "items": [
+              "Juice of 2.5 limes",
+              "5-10 small Thai chilies, sliced (optional, for extra spice)",
+              "Fresh cilantro, chopped",
+              "Lime wedges (for serving)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the broth: In a medium pot, bring chicken or vegetable stock to a boil. Add lemongrass, galangal, and kaffir lime leaves. Reduce heat and simmer for 5-7 minutes to infuse the flavors.",
+          "Add main ingredients: Stir in chili paste, fish sauce, and coconut milk (if using). Add shrimp, mushrooms, and tomatoes. Cook until the shrimp turn pink and are fully cooked, about 3-4 minutes.",
+          "Season: Turn off the heat. Add lime juice and adjust seasoning with additional fish sauce or lime juice, if needed.",
+          "Garnish: Serve hot in five bowls, garnished with fresh cilantro and optional Thai chilies. Include lime wedges on the side.",
+          "Enjoy: Savor the aromatic and tangy flavors of your homemade Tom Yum soup!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chicken-shawarma",
+    "name": "Chicken Shawarma",
+    "aliases": [
+      "Chicken Shawarma Wrap"
+    ],
+    "image": "chickenShawarmaWrap",
+    "cuisines": [
+      "Wrap"
+    ],
+    "minutes": 20,
+    "rating": 4,
+    "description": "Shawarma is a popular Middle Eastern dish made with marinated meat—typically chicken, beef, or lamb that is slow cooked or grilled for tender, juicy flavor. The meat is seasoned with a blend of aromatic spices like cumin, coriander, paprika, and turmeric, giving it a rich and savory taste. Served in a soft pita or flatbread, it's often paired with fresh vegetables like lettuce, tomatoes, cucumbers, and onions, and drizzled with a tangy garlic or tahini-based sauce. Shawarma is a hearty, portable meal loved for its bold flavors and satisfying texture. Perfect as street food or a homemade treat!",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Chicken",
+            "items": [
+              "500g boneless chicken thighs/breasts (sliced)",
+              "1 tbsp plain yogurt",
+              "2 tbsp olive oil",
+              "2 cloves garlic (minced)",
+              "1 tsp paprika",
+              "1 tsp ground cumin",
+              "1 tsp ground coriander",
+              "½ tsp turmeric",
+              "½ tsp ground cinnamon",
+              "1 tsp salt",
+              "½ tsp black pepper"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "½ cup plain yogurt",
+              "2 tbsp tahini (optional)",
+              "1 clove garlic (minced)",
+              "1 tbsp lemon juice",
+              "Salt to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Mix yogurt, olive oil, garlic, and spices in a bowl. Add chicken, coat well, and marinate for 1–2 hours (or overnight for best flavor).",
+          "Heat a skillet or grill pan over medium heat. Cook the marinated chicken for 5–7 minutes per side until fully cooked and slightly charred. Slice into strips.",
+          "Mix yogurt, garlic, lemon juice, and tahini (if using) in a bowl. Adjust salt to taste.",
+          "Warm pita bread. Add cooked chicken, sliced vegetables, and drizzle with sauce."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Chicken",
+            "items": [
+              "700g boneless chicken thighs/breasts (sliced)",
+              "2 tbsp plain yogurt",
+              "3 tbsp olive oil",
+              "3 cloves garlic (minced)",
+              "2 tsp paprika",
+              "2 tsp ground cumin",
+              "2 tsp ground coriander",
+              "2 tsp turmeric",
+              "2 tsp ground cinnamon",
+              "1 tsp salt",
+              "½ tsp black pepper"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "2 cup plain yogurt",
+              "3 tbsp tahini (optional)",
+              "2 clove garlic (minced)",
+              "1 tbsp lemon juice",
+              "Salt to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Mix yogurt, olive oil, garlic, and spices in a bowl. Add chicken, coat well, and marinate for 1–2 hours (or overnight for best flavor).",
+          "Heat a skillet or grill pan over medium heat. Cook the marinated chicken for 5–7 minutes per side until fully cooked and slightly charred. Slice into strips.",
+          "Mix yogurt, garlic, lemon juice, and tahini (if using) in a bowl. Adjust salt to taste.",
+          "Warm pita bread. Add cooked chicken, sliced vegetables, and drizzle with sauce."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Chicken",
+            "items": [
+              "900g boneless chicken thighs/breasts (sliced)",
+              "3 tbsp plain yogurt",
+              "3 tbsp olive oil",
+              "3 cloves garlic (minced)",
+              "3 tsp paprika",
+              "3 tsp ground cumin",
+              "3 tsp ground coriander",
+              "2 tsp turmeric",
+              "2 tsp ground cinnamon",
+              "2 tsp salt",
+              "½ tsp black pepper"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "cup plain yogurt",
+              "2 tbsp tahini (optional)",
+              "3 clove garlic (minced)",
+              "2 tbsp lemon juice",
+              "Salt to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Mix yogurt, olive oil, garlic, and spices in a bowl. Add chicken, coat well, and marinate for 1–2 hours (or overnight for best flavor).",
+          "Heat a skillet or grill pan over medium heat. Cook the marinated chicken for 5–7 minutes per side until fully cooked and slightly charred. Slice into strips.",
+          "Mix yogurt, garlic, lemon juice, and tahini (if using) in a bowl. Adjust salt to taste.",
+          "Warm pita bread. Add cooked chicken, sliced vegetables, and drizzle with sauce."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Chicken",
+            "items": [
+              "1kg boneless chicken thighs/breasts (sliced)",
+              "4 tbsp plain yogurt",
+              "3 tbsp olive oil",
+              "3 cloves garlic (minced)",
+              "3 tsp paprika",
+              "3 tsp ground cumin",
+              "3 tsp ground coriander",
+              "2 tsp turmeric",
+              "2 tsp ground cinnamon",
+              "2 tsp salt",
+              "½ tsp black pepper"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "½ cup plain yogurt",
+              "2 tbsp tahini (optional)",
+              "1 clove garlic (minced)",
+              "1 tbsp lemon juice",
+              "Salt to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Mix yogurt, olive oil, garlic, and spices in a bowl. Add chicken, coat well, and marinate for 1–2 hours (or overnight for best flavor).",
+          "Heat a skillet or grill pan over medium heat. Cook the marinated chicken for 5–7 minutes per side until fully cooked and slightly charred. Slice into strips.",
+          "Mix yogurt, garlic, lemon juice, and tahini (if using) in a bowl. Adjust salt to taste.",
+          "Warm pita bread. Add cooked chicken, sliced vegetables, and drizzle with sauce."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Chicken",
+            "items": [
+              "1.2kg boneless chicken thighs/breasts (sliced)",
+              "6 tbsp plain yogurt",
+              "4 tbsp olive oil",
+              "4 cloves garlic (minced)",
+              "3 tsp paprika",
+              "3 tsp ground cumin",
+              "3 tsp ground coriander",
+              "2 tsp turmeric",
+              "2 tsp ground cinnamon",
+              "3 tsp salt",
+              "2 tsp black pepper"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "2 cup plain yogurt",
+              "3 tbsp tahini (optional)",
+              "2 clove garlic (minced)",
+              "2 tbsp lemon juice",
+              "Salt to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Mix yogurt, olive oil, garlic, and spices in a bowl. Add chicken, coat well, and marinate for 1–2 hours (or overnight for best flavor).",
+          "Heat a skillet or grill pan over medium heat. Cook the marinated chicken for 5–7 minutes per side until fully cooked and slightly charred. Slice into strips.",
+          "Mix yogurt, garlic, lemon juice, and tahini (if using) in a bowl. Adjust salt to taste.",
+          "Warm pita bread. Add cooked chicken, sliced vegetables, and drizzle with sauce."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "veggie-wrap",
+    "name": "Veggie Wrap",
+    "aliases": [],
+    "image": "veggieWrap",
+    "cuisines": [
+      "Wrap"
+    ],
+    "minutes": 15,
+    "rating": 5,
+    "description": "A veggie wrap is a food item made by wrapping vegetables, cheese, and sauces in a flatbread or tortilla. It's a delicious, healthy, and portable meal.",
+    "modelFile": "VeggieWrap.scn",
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Wrap",
+            "items": [
+              "1 large tortilla wrap (whole wheat or regular)",
+              "1/4 cup hummus or cream cheese (optional, for spread)",
+              "1/4 cup lettuce, shredded",
+              "1/4 cup spinach leaves, fresh",
+              "1/4 small cucumber, julienned or thinly sliced",
+              "1/4 medium carrot, grated or julienned",
+              "2–3 slices avocado",
+              "2 tablespoons red bell pepper, thinly sliced",
+              "1 tablespoon red onion, thinly sliced (optional)",
+              "2 tablespoons shredded cheese (optional)"
+            ]
+          },
+          {
+            "title": "Flavor",
+            "items": [
+              "1 tablespoon lemon juice",
+              "Salt and pepper, to taste",
+              "Optional: a pinch of smoked paprika or chili flakes for extra flavor"
+            ]
+          }
+        ],
+        "method": [
+          "Warm the tortilla wrap slightly on a dry pan or in the microwave for easier folding.",
+          "Spread a thin layer of hummus or cream cheese on the tortilla.",
+          "Start with the lettuce and spinach. Add the cucumber, carrots, avocado, bell pepper, and red onion. Sprinkle shredded cheese, if using.",
+          "Drizzle with lemon juice and sprinkle a pinch of salt, pepper, and any optional seasonings.",
+          "Fold in the sides of the tortilla, then roll it tightly from the bottom to the top to form a secure wrap."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Wrap",
+            "items": [
+              "2 large tortilla wrap (whole wheat or regular)",
+              "1/4 cup hummus or cream cheese (optional, for spread)",
+              "1 cup lettuce, shredded",
+              "1 cup spinach leaves, fresh",
+              "1 small cucumber, julienned or thinly sliced",
+              "1 medium carrot, grated or julienned",
+              "1 small avocado, sliced",
+              "1/4 cup red bell pepper, thinly sliced",
+              "1 tablespoon red onion, thinly sliced (optional)",
+              "3 tablespoons shredded cheese (optional)"
+            ]
+          },
+          {
+            "title": "Flavor",
+            "items": [
+              "1 tablespoon lemon juice",
+              "Salt and pepper, to taste",
+              "Optional: a pinch of smoked paprika or chili flakes for extra flavor"
+            ]
+          }
+        ],
+        "method": [
+          "Warm the tortilla wrap slightly on a dry pan or in the microwave for easier folding.",
+          "Spread a thin layer of hummus or cream cheese on the tortilla.",
+          "Start with the lettuce and spinach. Add the cucumber, carrots, avocado, bell pepper, and red onion. Sprinkle shredded cheese, if using.",
+          "Drizzle with lemon juice and sprinkle a pinch of salt, pepper, and any optional seasonings.",
+          "Fold in the sides of the tortilla, then roll it tightly from the bottom to the top to form a secure wrap."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Wrap",
+            "items": [
+              "3 large tortilla wrap (whole wheat or regular)",
+              "1/4 cup hummus or cream cheese (optional, for spread)",
+              "1 cup lettuce, shredded",
+              "1 cup spinach leaves, fresh",
+              "1 small cucumber, julienned or thinly sliced",
+              "1/4 medium carrot, grated or julienned",
+              "2–3 slices avocado",
+              "3 tablespoons red bell pepper, thinly sliced",
+              "2 tablespoon red onion, thinly sliced (optional)",
+              "3 tablespoons shredded cheese (optional)"
+            ]
+          },
+          {
+            "title": "Flavor",
+            "items": [
+              "1 tablespoon lemon juice",
+              "Salt and pepper, to taste",
+              "Optional: a pinch of smoked paprika or chili flakes for extra flavor"
+            ]
+          }
+        ],
+        "method": [
+          "Warm the tortilla wrap slightly on a dry pan or in the microwave for easier folding.",
+          "Spread a thin layer of hummus or cream cheese on the tortilla.",
+          "Start with the lettuce and spinach. Add the cucumber, carrots, avocado, bell pepper, and red onion. Sprinkle shredded cheese, if using.",
+          "Drizzle with lemon juice and sprinkle a pinch of salt, pepper, and any optional seasonings.",
+          "Fold in the sides of the tortilla, then roll it tightly from the bottom to the top to form a secure wrap."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Wrap",
+            "items": [
+              "4 large tortilla wrap (whole wheat or regular)",
+              "2 cup hummus or cream cheese (optional, for spread)",
+              "2 cup lettuce, shredded",
+              "2 cup spinach leaves, fresh",
+              "1 medium cucumber, julienned or thinly sliced",
+              "1 medium carrot, grated or julienned",
+              "3-5 slices avocado",
+              "3 tablespoons red bell pepper, thinly sliced",
+              "3 tablespoon red onion, thinly sliced (optional)",
+              "3 tablespoons shredded cheese (optional)"
+            ]
+          },
+          {
+            "title": "Flavor",
+            "items": [
+              "1 tablespoon lemon juice",
+              "Salt and pepper, to taste",
+              "Optional: a pinch of smoked paprika or chili flakes for extra flavor"
+            ]
+          }
+        ],
+        "method": [
+          "Warm the tortilla wrap slightly on a dry pan or in the microwave for easier folding.",
+          "Spread a thin layer of hummus or cream cheese on the tortilla.",
+          "Start with the lettuce and spinach. Add the cucumber, carrots, avocado, bell pepper, and red onion. Sprinkle shredded cheese, if using.",
+          "Drizzle with lemon juice and sprinkle a pinch of salt, pepper, and any optional seasonings.",
+          "Fold in the sides of the tortilla, then roll it tightly from the bottom to the top to form a secure wrap."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Wrap",
+            "items": [
+              "5 large tortilla wrap (whole wheat or regular)",
+              "2 cup hummus or cream cheese (optional, for spread)",
+              "1 cup lettuce, shredded",
+              "1 cup spinach leaves, fresh",
+              "1 medium cucumber, julienned or thinly sliced",
+              "1 medium carrot, grated or julienned",
+              "3-5 slices avocado",
+              "3 tablespoons red bell pepper, thinly sliced",
+              "2 tablespoon red onion, thinly sliced (optional)",
+              "3 tablespoons shredded cheese (optional)"
+            ]
+          },
+          {
+            "title": "Flavor",
+            "items": [
+              "1 tablespoon lemon juice",
+              "Salt and pepper, to taste",
+              "Optional: a pinch of smoked paprika or chili flakes for extra flavor"
+            ]
+          }
+        ],
+        "method": [
+          "Warm the tortilla wrap slightly on a dry pan or in the microwave for easier folding.",
+          "Spread a thin layer of hummus or cream cheese on the tortilla.",
+          "Start with the lettuce and spinach. Add the cucumber, carrots, avocado, bell pepper, and red onion. Sprinkle shredded cheese, if using.",
+          "Drizzle with lemon juice and sprinkle a pinch of salt, pepper, and any optional seasonings.",
+          "Fold in the sides of the tortilla, then roll it tightly from the bottom to the top to form a secure wrap."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grilled-chicken-salad",
+    "name": "Grilled Chicken Salad",
+    "aliases": [],
+    "image": "grilledChickenSalad",
+    "cuisines": [
+      "Healthy"
+    ],
+    "minutes": 25,
+    "rating": 5,
+    "description": "Grilled Chicken Salad is a vibrant and healthy dish that brings together tender, marinated chicken breasts with a refreshing mix of crisp greens and colorful vegetables. Perfect for a light lunch, dinner, or meal prep, this salad is packed with flavors and nutrients. Easy to customize and quick to prepare, this dish is ideal for feeding families, impressing guests, or enjoying a wholesome meal after a long day. It’s a perfect harmony of simplicity and gourmet taste!",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 small chicken breast (approximately 100-150 g)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "1 tbsp olive oil",
+              "1/2 tsp garlic powder",
+              "1/2 tsp paprika",
+              "1/4 tsp salt",
+              "1/4 tsp black pepper",
+              "Juice of 1/4 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "1 cup mixed greens (lettuce, spinach, arugula)",
+              "4-5 cherry tomatoes, halved",
+              "1/4 cucumber, sliced",
+              "1 tbsp red onion, thinly sliced",
+              "1 tbsp feta cheese or your choice of cheese (optional)",
+              "1 tsp olive oil and 1 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a small bowl, mix olive oil, garlic powder, paprika, salt, black pepper, and lemon juice. Coat the chicken breast thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the chicken: Preheat a grill pan or skillet over medium heat. Grill the chicken for 4-5 minutes on each side, or until fully cooked (internal temperature of 165°F/74°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Slice the grilled chicken into strips. Place the salad on a plate and top with the grilled chicken. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled chicken salad!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "2 small chicken breasts (approximately 200-300 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "2 tbsp olive oil",
+              "1 tsp garlic powder",
+              "1 tsp paprika",
+              "1/2 tsp salt",
+              "1/2 tsp black pepper",
+              "Juice of 1/2 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "2 cups mixed greens (lettuce, spinach, arugula)",
+              "8-10 cherry tomatoes, halved",
+              "1/2 cucumber, sliced",
+              "2 tbsp red onion, thinly sliced",
+              "2 tbsp feta cheese or your choice of cheese (optional)",
+              "2 tsp olive oil and 2 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a small bowl, mix olive oil, garlic powder, paprika, salt, black pepper, and lemon juice. Coat the chicken breast thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the chicken: Preheat a grill pan or skillet over medium heat. Grill the chicken for 4-5 minutes on each side, or until fully cooked (internal temperature of 165°F/74°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Slice the grilled chicken into strips. Place the salad on a plate and top with the grilled chicken. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled chicken salad!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "3 small chicken breasts (approximately 300-450 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "3 tbsp olive oil",
+              "1.5 tsp garlic powder",
+              "1.5 tsp paprika",
+              "3/4 tsp salt",
+              "3/4 tsp black pepper",
+              "Juice of 3/4 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "3 cups mixed greens (lettuce, spinach, arugula)",
+              "12-15 cherry tomatoes, halved",
+              "3/4 cucumber, sliced",
+              "3 tbsp red onion, thinly sliced",
+              "3 tbsp feta cheese or your choice of cheese (optional)",
+              "3 tsp olive oil and 3 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a small bowl, mix olive oil, garlic powder, paprika, salt, black pepper, and lemon juice. Coat the chicken breast thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the chicken: Preheat a grill pan or skillet over medium heat. Grill the chicken for 4-5 minutes on each side, or until fully cooked (internal temperature of 165°F/74°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Slice the grilled chicken into strips. Place the salad on a plate and top with the grilled chicken. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled chicken salad!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "4 small chicken breasts (approximately 400-600 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "4 tbsp olive oil",
+              "2 tsp garlic powder",
+              "2 tsp paprika",
+              "1 tsp salt",
+              "1 tsp black pepper",
+              "Juice of 1 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "4 cups mixed greens (lettuce, spinach, arugula)",
+              "16-20 cherry tomatoes, halved",
+              "1 cucumber, sliced",
+              "4 tbsp red onion, thinly sliced",
+              "4 tbsp feta cheese or your choice of cheese (optional)",
+              "4 tsp olive oil and 4 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a small bowl, mix olive oil, garlic powder, paprika, salt, black pepper, and lemon juice. Coat the chicken breasts thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the chicken: Preheat a grill pan or skillet over medium heat. Grill the chicken for 4-5 minutes on each side, or until fully cooked (internal temperature of 165°F/74°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Slice the grilled chicken into strips. Divide the salad onto four plates and top each with the grilled chicken. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled chicken salads!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "5 small chicken breasts (approximately 500-750 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "5 tbsp olive oil",
+              "2.5 tsp garlic powder",
+              "2.5 tsp paprika",
+              "1.25 tsp salt",
+              "1.25 tsp black pepper",
+              "Juice of 1 1/4 lemons"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "5 cups mixed greens (lettuce, spinach, arugula)",
+              "20-25 cherry tomatoes, halved",
+              "1 1/4 cucumbers, sliced",
+              "5 tbsp red onion, thinly sliced",
+              "5 tbsp feta cheese or your choice of cheese (optional)",
+              "5 tsp olive oil and 5 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a small bowl, mix olive oil, garlic powder, paprika, salt, black pepper, and lemon juice. Coat the chicken breasts thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the chicken: Preheat a grill pan or skillet over medium heat. Grill the chicken for 4-5 minutes on each side, or until fully cooked (internal temperature of 165°F/74°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Slice the grilled chicken into strips. Divide the salad onto five plates and top each with the grilled chicken. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled chicken salads!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crispy-fried-chicken",
+    "name": "Crispy Fried Chicken",
+    "aliases": [],
+    "image": "friedChicken",
+    "cuisines": [
+      "Western"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "Crispy fried chicken is a comfort food classic. This recipe creates golden, crispy chicken pieces with a juicy interior. Perfect for any occasion, it’s seasoned to perfection and fried to a crunchy texture that will have you coming back for more!",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 chicken thigh or drumstick (approximately 150-200 g)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "1/2 cup buttermilk",
+              "1/2 tsp garlic powder",
+              "1/2 tsp onion powder",
+              "1/2 tsp smoked paprika",
+              "1/2 tsp salt",
+              "1/4 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Coating",
+            "items": [
+              "1/2 cup all-purpose flour",
+              "1 tbsp cornstarch",
+              "1/4 tsp baking powder",
+              "1/2 tsp paprika",
+              "1/4 tsp cayenne pepper (optional for spice)",
+              "1/2 tsp salt",
+              "1/4 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Cooking Oil",
+            "items": [
+              "Enough vegetable oil for deep frying (about 2 cups)"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a bowl, mix buttermilk with garlic powder, onion powder, smoked paprika, salt, and pepper. Submerge the chicken in the marinade, cover, and refrigerate for at least 1 hour (or overnight for best results).",
+          "Prepare the coating: In another bowl, mix all-purpose flour, cornstarch, baking powder, paprika, cayenne pepper (if using), salt, and pepper.",
+          "Heat the oil: Pour vegetable oil into a deep pot or skillet. Heat to 350°F (175°C).",
+          "Coat the chicken: Remove the chicken from the marinade, letting excess drip off. Coat it thoroughly in the flour mixture, pressing to ensure it sticks.",
+          "Fry the chicken: Carefully place the chicken into the hot oil. Fry for about 10-12 minutes, turning occasionally, until golden brown and cooked through (internal temperature of 165°F/74°C).",
+          "Drain and serve: Remove the chicken and place it on a wire rack or paper towels to drain excess oil. Serve hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "2 chicken thighs or drumsticks (approximately 300-400 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "1 cup buttermilk",
+              "1 tsp garlic powder",
+              "1 tsp onion powder",
+              "1 tsp smoked paprika",
+              "1 tsp salt",
+              "1/2 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Coating",
+            "items": [
+              "1 cup all-purpose flour",
+              "2 tbsp cornstarch",
+              "1/2 tsp baking powder",
+              "1 tsp paprika",
+              "1/2 tsp cayenne pepper (optional for spice)",
+              "1 tsp salt",
+              "1/2 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Cooking Oil",
+            "items": [
+              "Enough vegetable oil for deep frying (about 3 cups)"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a bowl, mix buttermilk with garlic powder, onion powder, smoked paprika, salt, and pepper. Submerge the chicken in the marinade, cover, and refrigerate for at least 1 hour (or overnight for best results).",
+          "Prepare the coating: In another bowl, mix all-purpose flour, cornstarch, baking powder, paprika, cayenne pepper (if using), salt, and pepper.",
+          "Heat the oil: Pour vegetable oil into a deep pot or skillet. Heat to 350°F (175°C).",
+          "Coat the chicken: Remove the chicken from the marinade, letting excess drip off. Coat it thoroughly in the flour mixture, pressing to ensure it sticks.",
+          "Fry the chicken: Carefully place the chicken into the hot oil. Fry for about 12-15 minutes, turning occasionally, until golden brown and cooked through (internal temperature of 165°F/74°C).",
+          "Drain and serve: Remove the chicken and place it on a wire rack or paper towels to drain excess oil. Serve hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "3 chicken thighs or drumsticks (approximately 450-600 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "1 ½ cups buttermilk",
+              "1 ½ tsp garlic powder",
+              "1 ½ tsp onion powder",
+              "1 ½ tsp smoked paprika",
+              "1 ½ tsp salt",
+              "¾ tsp black pepper"
+            ]
+          },
+          {
+            "title": "Coating",
+            "items": [
+              "1 ½ cups all-purpose flour",
+              "3 tbsp cornstarch",
+              "¾ tsp baking powder",
+              "1 ½ tsp paprika",
+              "¾ tsp cayenne pepper (optional for spice)",
+              "1 ½ tsp salt",
+              "¾ tsp black pepper"
+            ]
+          },
+          {
+            "title": "Cooking Oil",
+            "items": [
+              "Enough vegetable oil for deep frying (about 4 cups)"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a bowl, mix buttermilk with garlic powder, onion powder, smoked paprika, salt, and pepper. Submerge the chicken in the marinade, cover, and refrigerate for at least 1 hour (or overnight for best results).",
+          "Prepare the coating: In another bowl, mix all-purpose flour, cornstarch, baking powder, paprika, cayenne pepper (if using), salt, and pepper.",
+          "Heat the oil: Pour vegetable oil into a deep pot or skillet. Heat to 350°F (175°C).",
+          "Coat the chicken: Remove the chicken from the marinade, letting excess drip off. Coat it thoroughly in the flour mixture, pressing to ensure it sticks.",
+          "Fry the chicken: Carefully place the chicken into the hot oil. Fry for about 12-15 minutes, turning occasionally, until golden brown and cooked through (internal temperature of 165°F/74°C).",
+          "Drain and serve: Remove the chicken and place it on a wire rack or paper towels to drain excess oil. Serve hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "4 chicken thighs or drumsticks (approximately 600-800 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "2 cups buttermilk",
+              "2 tsp garlic powder",
+              "2 tsp onion powder",
+              "2 tsp smoked paprika",
+              "2 tsp salt",
+              "1 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Coating",
+            "items": [
+              "2 cups all-purpose flour",
+              "4 tbsp cornstarch",
+              "1 tsp baking powder",
+              "2 tsp paprika",
+              "1 tsp cayenne pepper (optional for spice)",
+              "2 tsp salt",
+              "1 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Cooking Oil",
+            "items": [
+              "Enough vegetable oil for deep frying (about 4-5 cups)"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a bowl, mix buttermilk with garlic powder, onion powder, smoked paprika, salt, and pepper. Submerge the chicken in the marinade, cover, and refrigerate for at least 1 hour (or overnight for best results).",
+          "Prepare the coating: In another bowl, mix all-purpose flour, cornstarch, baking powder, paprika, cayenne pepper (if using), salt, and pepper.",
+          "Heat the oil: Pour vegetable oil into a deep pot or skillet. Heat to 350°F (175°C).",
+          "Coat the chicken: Remove the chicken from the marinade, letting excess drip off. Coat it thoroughly in the flour mixture, pressing to ensure it sticks.",
+          "Fry the chicken: Carefully place the chicken into the hot oil. Fry for about 12-15 minutes, turning occasionally, until golden brown and cooked through (internal temperature of 165°F/74°C).",
+          "Drain and serve: Remove the chicken and place it on a wire rack or paper towels to drain excess oil. Serve hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "5 chicken thighs or drumsticks (approximately 750-1000 g total)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "2 ½ cups buttermilk",
+              "2 ½ tsp garlic powder",
+              "2 ½ tsp onion powder",
+              "2 ½ tsp smoked paprika",
+              "2 ½ tsp salt",
+              "1 ¼ tsp black pepper"
+            ]
+          },
+          {
+            "title": "Coating",
+            "items": [
+              "2 ½ cups all-purpose flour",
+              "5 tbsp cornstarch",
+              "1 ¼ tsp baking powder",
+              "2 ½ tsp paprika",
+              "1 ¼ tsp cayenne pepper (optional for spice)",
+              "2 ½ tsp salt",
+              "1 ¼ tsp black pepper"
+            ]
+          },
+          {
+            "title": "Cooking Oil",
+            "items": [
+              "Enough vegetable oil for deep frying (about 5-6 cups)"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the chicken: In a bowl, mix buttermilk with garlic powder, onion powder, smoked paprika, salt, and pepper. Submerge the chicken in the marinade, cover, and refrigerate for at least 1 hour (or overnight for best results).",
+          "Prepare the coating: In another bowl, mix all-purpose flour, cornstarch, baking powder, paprika, cayenne pepper (if using), salt, and pepper.",
+          "Heat the oil: Pour vegetable oil into a deep pot or skillet. Heat to 350°F (175°C).",
+          "Coat the chicken: Remove the chicken from the marinade, letting excess drip off. Coat it thoroughly in the flour mixture, pressing to ensure it sticks.",
+          "Fry the chicken: Carefully place the chicken into the hot oil. Fry for about 12-15 minutes, turning occasionally, until golden brown and cooked through (internal temperature of 165°F/74°C).",
+          "Drain and serve: Remove the chicken and place it on a wire rack or paper towels to drain excess oil. Serve hot with your favorite dipping sauce or sides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "green-curry-chicken",
+    "name": "Green Curry Chicken",
+    "aliases": [],
+    "image": "greenCurryChicken",
+    "cuisines": [
+      "Thai"
+    ],
+    "minutes": 50,
+    "rating": 4,
+    "description": "Green Curry Chicken is a flavorful and aromatic Thai dish that combines tender pieces of chicken with a creamy coconut-based green curry sauce. Infused with the bold flavors of green curry paste, kaffir lime leaves, and fresh basil, this dish offers a perfect balance of spiciness, sweetness, and creaminess. The addition of eggplants and bamboo shoots provides a delightful texture, while the vibrant green hue makes it visually appealing. Served with steamed rice, it’s a comforting and satisfying meal that brings the authentic taste of Thailand to your table.",
+    "modelFile": "GreenCurryChicken.scn",
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Curry",
+            "items": [
+              "500g chicken (cut into bite-sized pieces)",
+              "2 tbsp green curry paste",
+              "1 cup coconut milk",
+              "½ cup chicken broth",
+              "1 tbsp fish sauce",
+              "1 tsp sugar"
+            ]
+          },
+          {
+            "title": "Vegetables & Herbs",
+            "items": [
+              "1 cup eggplant (cubed)",
+              "½ cup bamboo shoots (optional)",
+              "4–5 kaffir lime leaves (torn)",
+              "1 red chili (sliced)",
+              "Fresh basil leaves"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Curry Paste: Heat oil in a pan, sauté green curry paste until fragrant.",
+          "Add Chicken: Stir in chicken and cook until lightly browned.",
+          "Simmer: Add coconut milk and chicken broth. Bring to a boil.",
+          "Add Veggies & Season: Add eggplant, lime leaves, fish sauce, and sugar. Simmer for 10–15 minutes until chicken is cooked.",
+          "Finish: Stir in basil leaves and chili. Serve hot with steamed rice."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Curry",
+            "items": [
+              "700g chicken (cut into bite-sized pieces)",
+              "3 tbsp green curry paste",
+              "2 cup coconut milk",
+              "2 cup chicken broth",
+              "2 tbsp fish sauce",
+              "2 tsp sugar"
+            ]
+          },
+          {
+            "title": "Vegetables & Herbs",
+            "items": [
+              "2 cup eggplant (cubed)",
+              "2 cup bamboo shoots (optional)",
+              "5–6 kaffir lime leaves (torn)",
+              "2 red chili (sliced)",
+              "Fresh basil leaves"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Curry Paste: Heat oil in a pan, sauté green curry paste until fragrant.",
+          "Add Chicken: Stir in chicken and cook until lightly browned.",
+          "Simmer: Add coconut milk and chicken broth. Bring to a boil.",
+          "Add Veggies & Season: Add eggplant, lime leaves, fish sauce, and sugar. Simmer for 10–15 minutes until chicken is cooked.",
+          "Finish: Stir in basil leaves and chili. Serve hot with steamed rice."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Curry",
+            "items": [
+              "1kg chicken (cut into bite-sized pieces)",
+              "4 tbsp green curry paste",
+              "3 cup coconut milk",
+              "3 cup chicken broth",
+              "3 tbsp fish sauce",
+              "3 tsp sugar"
+            ]
+          },
+          {
+            "title": "Vegetables & Herbs",
+            "items": [
+              "3 cup eggplant (cubed)",
+              "3 cup bamboo shoots (optional)",
+              "6–7 kaffir lime leaves (torn)",
+              "3 red chili (sliced)",
+              "Fresh basil leaves"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Curry Paste: Heat oil in a pan, sauté green curry paste until fragrant.",
+          "Add Chicken: Stir in chicken and cook until lightly browned.",
+          "Simmer: Add coconut milk and chicken broth. Bring to a boil.",
+          "Add Veggies & Season: Add eggplant, lime leaves, fish sauce, and sugar. Simmer for 10–15 minutes until chicken is cooked.",
+          "Finish: Stir in basil leaves and chili. Serve hot with steamed rice."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Curry",
+            "items": [
+              "1.2kg chicken (cut into bite-sized pieces)",
+              "4 ½ tbsp green curry paste",
+              "4 cups coconut milk",
+              "4 cups chicken broth",
+              "3 tbsp fish sauce",
+              "4 tsp sugar"
+            ]
+          },
+          {
+            "title": "Vegetables & Herbs",
+            "items": [
+              "4 cup eggplant (cubed)",
+              "4 cup bamboo shoots (optional)",
+              "7–8 kaffir lime leaves (torn)",
+              "4 red chili (sliced)",
+              "Fresh basil leaves"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Curry Paste: Heat oil in a pan, sauté green curry paste until fragrant.",
+          "Add Chicken: Stir in chicken and cook until lightly browned.",
+          "Simmer: Add coconut milk and chicken broth. Bring to a boil.",
+          "Add Veggies & Season: Add eggplant, lime leaves, fish sauce, and sugar. Simmer for 10–15 minutes until chicken is cooked.",
+          "Finish: Stir in basil leaves and chili. Serve hot with steamed rice."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Curry",
+            "items": [
+              "2kg chicken (cut into bite-sized pieces)",
+              "5 tbsp green curry paste",
+              "5 cup coconut milk",
+              "5 cup chicken broth",
+              "3 tbsp fish sauce",
+              "5 tsp sugar"
+            ]
+          },
+          {
+            "title": "Vegetables & Herbs",
+            "items": [
+              "5 cup eggplant (cubed)",
+              "5 cup bamboo shoots (optional)",
+              "9–10 kaffir lime leaves (torn)",
+              "5 red chili (sliced)",
+              "Fresh basil leaves"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Curry Paste: Heat oil in a pan, sauté green curry paste until fragrant.",
+          "Add Chicken: Stir in chicken and cook until lightly browned.",
+          "Simmer: Add coconut milk and chicken broth. Bring to a boil.",
+          "Add Veggies & Season: Add eggplant, lime leaves, fish sauce, and sugar. Simmer for 10–15 minutes until chicken is cooked.",
+          "Finish: Stir in basil leaves and chili. Serve hot with steamed rice."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hainanese-chicken-rice",
+    "name": "Hainanese Chicken Rice",
+    "aliases": [
+      "Nasi Ayam"
+    ],
+    "image": "nasiAyamHainan",
+    "cuisines": [
+      "Healthy",
+      "Malay"
+    ],
+    "minutes": 40,
+    "rating": 4,
+    "description": "The Hainanese chicken rice is a dish that consists of succulent poached white chicken cut into bite-size pieces and served on fragrant rice with some light soy sauce. The dish is topped with sprigs of coriander leaf and sesame oil, and accompanied by a garlic-chilli dip.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 small chicken (about 800g–1kg) or 2 chicken thighs/leg quarters",
+              "2 slices ginger",
+              "2 stalks green onions, tied into a knot",
+              "1 tbsp salt"
+            ]
+          },
+          {
+            "title": "Rice",
+            "items": [
+              "1 cups jasmine rice, rinsed",
+              "1 tbsp chicken fat or neutral cooking oil",
+              "2 garlic cloves, minced",
+              "1 small piece ginger",
+              "1.5 cups chicken stock (from cooking the chicken)",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Soup",
+            "items": [
+              "Chicken stock (leftover from cooking the chicken)",
+              "Salt and pepper to taste",
+              "Optional: chopped cilantro and green onions"
+            ]
+          },
+          {
+            "title": "Soy-Sesame Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "1 tsp sesame oil"
+            ]
+          },
+          {
+            "title": "Chili Sauce",
+            "items": [
+              "2 red chilies, minced",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "Pinch of salt"
+            ]
+          },
+          {
+            "title": "Ginger-Scallion Sauce",
+            "items": [
+              "2 tbsp minced ginger",
+              "2 tbsp minced green onions",
+              "3 tbsp neutral oil",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "Cucumber slices",
+              "Fresh cilantro"
+            ]
+          }
+        ],
+        "method": [
+          "Poach the Chicken: Bring water to a boil in a large pot, add ginger, green onions, and salt. Add the chicken and simmer for 30–40 minutes until fully cooked. Chill the chicken in ice water for 5 minutes to firm up the skin.",
+          "Cook the Rice: Sauté minced garlic and ginger in chicken fat or oil until fragrant. Add rinsed rice, stir for 1–2 minutes, then cook with chicken broth in a rice cooker.",
+          "Make the Soup: Strain the poaching liquid, season with salt, and serve as a light broth.",
+          "Prepare the Sauces: Mix soy sauce and sesame oil for a simple drizzle. Blend chilies, lime juice, sugar, and salt for chili sauce. Heat oil and pour over minced ginger and scallions for ginger-scallion sauce.",
+          "Serve: Chop the chicken and serve it with the rice, soup, and sauces. Garnish with cucumber and cilantro."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 small chicken (about 800g–1kg) or 2 chicken thighs/leg quarters",
+              "1 thumb-sized piece of ginger",
+              "2 stalks green onions, tied into a knot",
+              "1 tbsp salt"
+            ]
+          },
+          {
+            "title": "Rice",
+            "items": [
+              "1 cups jasmine rice, rinsed",
+              "1 tbsp chicken fat or neutral cooking oil",
+              "2 garlic cloves, minced",
+              "1 small piece of ginger",
+              "1.5 cups chicken stock (from cooking the chicken)",
+              "1/4 tsp salt"
+            ]
+          },
+          {
+            "title": "Soup",
+            "items": [
+              "Chicken stock (leftover from cooking the chicken)",
+              "Salt and pepper to taste",
+              "Optional: chopped cilantro and green onions"
+            ]
+          },
+          {
+            "title": "Soy-Sesame Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "1 tsp sesame oil"
+            ]
+          },
+          {
+            "title": "Chili Sauce",
+            "items": [
+              "2 red chilies, minced",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "Pinch of salt"
+            ]
+          },
+          {
+            "title": "Ginger-Scallion Sauce",
+            "items": [
+              "2 tbsp minced ginger",
+              "2 tbsp minced green onions",
+              "3 tbsp neutral oil",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "Cucumber slices",
+              "Fresh cilantro"
+            ]
+          }
+        ],
+        "method": [
+          "Poach the Chicken: Bring water to a boil in a large pot, add ginger, green onions, and salt. Add the chicken and simmer for 30–40 minutes until fully cooked. Chill the chicken in ice water for 5 minutes to firm up the skin.",
+          "Cook the Rice: Sauté minced garlic and ginger in chicken fat or oil until fragrant. Add rinsed rice, stir for 1–2 minutes, then cook with chicken broth in a rice cooker.",
+          "Make the Soup: Strain the poaching liquid, season with salt, and serve as a light broth.",
+          "Prepare the Sauces: Mix soy sauce and sesame oil for a simple drizzle. Blend chilies, lime juice, sugar, and salt for chili sauce. Heat oil and pour over minced ginger and scallions for ginger-scallion sauce.",
+          "Serve: Chop the chicken and serve it with the rice, soup, and sauces. Garnish with cucumber and cilantro."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "3 chicken leg quarters (or 1 whole small chicken, about 1.2–1.5kg)",
+              "4 slices ginger",
+              "2 stalks green onions, tied into a knot",
+              "1 tbsp salt"
+            ]
+          },
+          {
+            "title": "Rice",
+            "items": [
+              "1.5 cups jasmine rice, rinsed",
+              "1.5 tbsp chicken fat or neutral cooking oil",
+              "3 garlic cloves, minced",
+              "1 small piece of ginger,minced",
+              "2.5 cups chicken stock (from cooking the chicken)",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Soup",
+            "items": [
+              "Chicken stock (leftover from cooking the chicken)",
+              "Salt and pepper to taste",
+              "Optional: chopped cilantro and green onions"
+            ]
+          },
+          {
+            "title": "Soy-Sesame Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "1 tsp sesame oil"
+            ]
+          },
+          {
+            "title": "Chili Sauce",
+            "items": [
+              "2 red chilies, minced",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "Pinch of salt"
+            ]
+          },
+          {
+            "title": "Ginger-Scallion Sauce",
+            "items": [
+              "2 tbsp minced ginger",
+              "2 tbsp minced green onions",
+              "3 tbsp neutral oil",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "Cucumber slices",
+              "Fresh cilantro"
+            ]
+          }
+        ],
+        "method": [
+          "Poach the Chicken: Bring water to a boil in a large pot, add ginger, green onions, and salt. Add the chicken and simmer for 30–40 minutes until fully cooked. Chill the chicken in ice water for 5 minutes to firm up the skin.",
+          "Cook the Rice: Sauté minced garlic and ginger in chicken fat or oil until fragrant. Add rinsed rice, stir for 1–2 minutes, then cook with chicken broth in a rice cooker.",
+          "Make the Soup: Strain the poaching liquid, season with salt, and serve as a light broth.",
+          "Prepare the Sauces: Mix soy sauce and sesame oil for a simple drizzle. Blend chilies, lime juice, sugar, and salt for chili sauce. Heat oil and pour over minced ginger and scallions for ginger-scallion sauce.",
+          "Serve: Chop the chicken and serve it with the rice, soup, and sauces. Garnish with cucumber and cilantro."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 medium whole chicken (about 1.5–2kg) or 4 chicken leg quarters",
+              "5 slices ginger",
+              "2 stalks green onions, tied into a knot",
+              "1 tbsp salt"
+            ]
+          },
+          {
+            "title": "Rice",
+            "items": [
+              "2 cups jasmine rice, rinsed",
+              "2 tbsp chicken fat or neutral cooking oil",
+              "3 garlic cloves, minced",
+              "1 thumb-sized piece of ginger, minced",
+              "3 cups chicken stock (from cooking the chicken)",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Soup",
+            "items": [
+              "Chicken stock (leftover from cooking the chicken)",
+              "Salt and pepper to taste",
+              "Optional: chopped cilantro and green onions"
+            ]
+          },
+          {
+            "title": "Soy-Sesame Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "1 tsp sesame oil"
+            ]
+          },
+          {
+            "title": "Chili Sauce",
+            "items": [
+              "2 red chilies, minced",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "Pinch of salt"
+            ]
+          },
+          {
+            "title": "Ginger-Scallion Sauce",
+            "items": [
+              "2 tbsp minced ginger",
+              "2 tbsp minced green onions",
+              "3 tbsp neutral oil",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "Cucumber slices",
+              "Fresh cilantro"
+            ]
+          }
+        ],
+        "method": [
+          "Poach the Chicken: Bring water to a boil in a large pot, add ginger, green onions, and salt. Add the chicken and simmer for 30–40 minutes until fully cooked. Chill the chicken in ice water for 5 minutes to firm up the skin.",
+          "Cook the Rice: Sauté minced garlic and ginger in chicken fat or oil until fragrant. Add rinsed rice, stir for 1–2 minutes, then cook with chicken broth in a rice cooker.",
+          "Make the Soup: Strain the poaching liquid, season with salt, and serve as a light broth.",
+          "Prepare the Sauces: Mix soy sauce and sesame oil for a simple drizzle. Blend chilies, lime juice, sugar, and salt for chili sauce. Heat oil and pour over minced ginger and scallions for ginger-scallion sauce.",
+          "Serve: Chop the chicken and serve it with the rice, soup, and sauces. Garnish with cucumber and cilantro."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 large whole chicken (about 2–2.5kg) or 5 chicken leg quarters",
+              "6 slices ginger",
+              "4 spring onions",
+              "1 tbsp salt"
+            ]
+          },
+          {
+            "title": "Rice",
+            "items": [
+              "2.5 cups jasmine rice, rinsed",
+              "3 tbsp chicken fat or neutral cooking oil",
+              "4 garlic cloves, minced",
+              "1 thumb-sized piece of ginger, minced",
+              "4 cups chicken stock (from cooking the chicken)",
+              "3/4 tsp salt"
+            ]
+          },
+          {
+            "title": "Soup",
+            "items": [
+              "Chicken stock (leftover from cooking the chicken)",
+              "Salt and pepper to taste",
+              "Optional: chopped cilantro and green onions"
+            ]
+          },
+          {
+            "title": "Soy-Sesame Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "2.5 tsp sesame oil"
+            ]
+          },
+          {
+            "title": "Chili Sauce",
+            "items": [
+              "2 red chilies, minced",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "Pinch of salt"
+            ]
+          },
+          {
+            "title": "Ginger-Scallion Sauce",
+            "items": [
+              "2 tbsp minced ginger",
+              "2 tbsp minced green onions",
+              "3 tbsp neutral oil",
+              "1/2 tsp salt"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "Cucumber slices",
+              "Fresh cilantro"
+            ]
+          }
+        ],
+        "method": [
+          "Poach the Chicken: Bring water to a boil in a large pot, add ginger, green onions, and salt. Add the chicken and simmer for 30–40 minutes until fully cooked. Chill the chicken in ice water for 5 minutes to firm up the skin.",
+          "Cook the Rice: Sauté minced garlic and ginger in chicken fat or oil until fragrant. Add rinsed rice, stir for 1–2 minutes, then cook with chicken broth in a rice cooker.",
+          "Make the Soup: Strain the poaching liquid, season with salt, and serve as a light broth.",
+          "Prepare the Sauces: Mix soy sauce and sesame oil for a simple drizzle. Blend chilies, lime juice, sugar, and salt for chili sauce. Heat oil and pour over minced ginger and scallions for ginger-scallion sauce.",
+          "Serve: Chop the chicken and serve it with the rice, soup, and sauces. Garnish with cucumber and cilantro."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nasi-kerabu",
+    "name": "Nasi Kerabu",
+    "aliases": [
+      "Kerabu Rice"
+    ],
+    "image": "nasiKerabu",
+    "cuisines": [
+      "Malay"
+    ],
+    "minutes": 45,
+    "rating": 5,
+    "description": "Kerabu Rice, or Nasi Kerabu, is a traditional Malaysian dish known for its vibrant colors and refreshing flavors. Its signature feature is the blue rice, naturally dyed using butterfly pea flowers, which adds a stunning visual appeal. This dish is a harmonious mix of fragrant herbs, crunchy vegetables, and savory dressings, creating a perfect balance of textures and tastes. Kerabu Rice is typically garnished with toasted grated coconut, fried shallots, and sliced chilies, adding a hint of nuttiness and a slight kick of heat.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Rice",
+            "items": [
+              "1 cups cooked rice (preferably blue-tinted using butterfly pea flowers)"
+            ]
+          },
+          {
+            "title": "For the Herbs & Vegetables",
+            "items": [
+              "1 cup shredded cabbage",
+              "1 cup finely chopped long beans",
+              "1 cup bean sprouts",
+              "1/4 cup finely sliced kaffir lime leaves",
+              "1 cup finely sliced lemongrass",
+              "1 cup chopped Vietnamese mint (daun kesom)"
+            ]
+          },
+          {
+            "title": "For the Dressing",
+            "items": [
+              "1 tbsp fish sauce",
+              "1 tbsp lime juice",
+              "1 tsp sugar",
+              "2 cup grated coconut (toasted)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook rice and dye it blue with butterfly pea flower if desired. Let it cool.",
+          "Combine shredded herbs, vegetables, and bean sprouts in a large bowl.",
+          "Mix fish sauce, lime juice, and sugar in a small bowl. Adjust to taste.",
+          "Toss rice with the herb mixture and dressing until well combined.",
+          "Top with toasted coconut, fried shallots, and sliced chili. Serve fresh!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Rice",
+            "items": [
+              "2 cups cooked rice (preferably blue-tinted using butterfly pea flowers)"
+            ]
+          },
+          {
+            "title": "For the Herbs & Vegetables",
+            "items": [
+              "2 cup shredded cabbage",
+              "2 cup finely chopped long beans",
+              "2 cup bean sprouts",
+              "2 cup finely sliced kaffir lime leaves",
+              "2 cup finely sliced lemongrass",
+              "2 cup chopped Vietnamese mint (daun kesom)"
+            ]
+          },
+          {
+            "title": "For the Dressing",
+            "items": [
+              "2 tbsp fish sauce",
+              "2 tbsp lime juice",
+              "2 tsp sugar",
+              "2 cup grated coconut (toasted)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook rice and dye it blue with butterfly pea flower if desired. Let it cool.",
+          "Combine shredded herbs, vegetables, and bean sprouts in a large bowl.",
+          "Mix fish sauce, lime juice, and sugar in a small bowl. Adjust to taste.",
+          "Toss rice with the herb mixture and dressing until well combined.",
+          "Top with toasted coconut, fried shallots, and sliced chili. Serve fresh!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Rice",
+            "items": [
+              "3 cups cooked rice (preferably blue-tinted using butterfly pea flowers)"
+            ]
+          },
+          {
+            "title": "For the Herbs & Vegetables",
+            "items": [
+              "3 cup shredded cabbage",
+              "2 cup finely chopped long beans",
+              "2 cup bean sprouts",
+              "3 cup finely sliced kaffir lime leaves",
+              "2 cup finely sliced lemongrass",
+              "2 cup chopped Vietnamese mint (daun kesom)"
+            ]
+          },
+          {
+            "title": "For the Dressing",
+            "items": [
+              "3 tbsp fish sauce",
+              "3 tbsp lime juice",
+              "3 tsp sugar",
+              "2 cup grated coconut (toasted)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook rice and dye it blue with butterfly pea flower if desired. Let it cool.",
+          "Combine shredded herbs, vegetables, and bean sprouts in a large bowl.",
+          "Mix fish sauce, lime juice, and sugar in a small bowl. Adjust to taste.",
+          "Toss rice with the herb mixture and dressing until well combined.",
+          "Top with toasted coconut, fried shallots, and sliced chili. Serve fresh!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Rice",
+            "items": [
+              "4 cups cooked rice (preferably blue-tinted using butterfly pea flowers)"
+            ]
+          },
+          {
+            "title": "For the Herbs & Vegetables",
+            "items": [
+              "4 cup shredded cabbage",
+              "4 cup finely chopped long beans",
+              "4 cup bean sprouts",
+              "4 cup finely sliced kaffir lime leaves",
+              "4 cup finely sliced lemongrass",
+              "4 cup chopped Vietnamese mint (daun kesom)"
+            ]
+          },
+          {
+            "title": "For the Dressing",
+            "items": [
+              "4 tbsp fish sauce",
+              "3 tbsp lime juice",
+              "3 tsp sugar",
+              "3 cup grated coconut (toasted)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook rice and dye it blue with butterfly pea flower if desired. Let it cool.",
+          "Combine shredded herbs, vegetables, and bean sprouts in a large bowl.",
+          "Mix fish sauce, lime juice, and sugar in a small bowl. Adjust to taste.",
+          "Toss rice with the herb mixture and dressing until well combined.",
+          "Top with toasted coconut, fried shallots, and sliced chili. Serve fresh!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Rice",
+            "items": [
+              "5 cups cooked rice (preferably blue-tinted using butterfly pea flowers)"
+            ]
+          },
+          {
+            "title": "For the Herbs & Vegetables",
+            "items": [
+              "5 cup shredded cabbage",
+              "5 cup finely chopped long beans",
+              "4 cup bean sprouts",
+              "4 cup finely sliced kaffir lime leaves",
+              "3 cup finely sliced lemongrass",
+              "4 cup chopped Vietnamese mint (daun kesom)"
+            ]
+          },
+          {
+            "title": "For the Dressing",
+            "items": [
+              "5 tbsp fish sauce",
+              "5 tbsp lime juice",
+              "5 tsp sugar",
+              "5 cup grated coconut (toasted)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook rice and dye it blue with butterfly pea flower if desired. Let it cool.",
+          "Combine shredded herbs, vegetables, and bean sprouts in a large bowl.",
+          "Mix fish sauce, lime juice, and sugar in a small bowl. Adjust to taste.",
+          "Toss rice with the herb mixture and dressing until well combined.",
+          "Top with toasted coconut, fried shallots, and sliced chili. Serve fresh!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beef-stick-garlic",
+    "name": "Beef Stick With Garlic",
+    "aliases": [
+      "Beef Steak With Garlic"
+    ],
+    "image": "beefStick",
+    "cuisines": [
+      "Western"
+    ],
+    "minutes": 50,
+    "rating": 5,
+    "description": "Beef Stick with Garlic is a simple yet flavorful dish perfect for any occasion. Tender beef cubes are marinated in a savory blend of garlic, soy sauce, and oyster sauce, then grilled or pan-fried to perfection. The garlic adds a rich, aromatic flavor that complements the juicy beef, making it a crowd-pleaser. Serve it as an appetizer, snack, or part of a main meal with your favorite sides.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Beef",
+            "items": [
+              "500g beef (cut into cubes)"
+            ]
+          },
+          {
+            "title": "Side Ingredients",
+            "items": [
+              "4 cloves garlic (minced)",
+              "2 tbsp soy sauce",
+              "1 tbsp oyster sauce",
+              "1 tbsp olive oil",
+              "1 tsp black pepper",
+              "1 tsp honey (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Combine beef, garlic, soy sauce, oyster sauce, olive oil, black pepper, and honey. Marinate for 30 minutes.",
+          "Thread beef cubes onto soaked skewers.",
+          "Grill or pan-fry the skewers on medium-high heat for 3–4 minutes per side until cooked to your liking.",
+          "Enjoy hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Beef",
+            "items": [
+              "700g beef (cut into cubes)"
+            ]
+          },
+          {
+            "title": "Side Ingredients",
+            "items": [
+              "5 cloves garlic (minced)",
+              "3 tbsp soy sauce",
+              "2 tbsp oyster sauce",
+              "2 tbsp olive oil",
+              "2 tsp black pepper",
+              "2 tsp honey (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Combine beef, garlic, soy sauce, oyster sauce, olive oil, black pepper, and honey. Marinate for 30 minutes.",
+          "Thread beef cubes onto soaked skewers.",
+          "Grill or pan-fry the skewers on medium-high heat for 3–4 minutes per side until cooked to your liking.",
+          "Enjoy hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Beef",
+            "items": [
+              "1kg beef (cut into cubes)"
+            ]
+          },
+          {
+            "title": "Side Ingredients",
+            "items": [
+              "6 cloves garlic (minced)",
+              "4 tbsp soy sauce",
+              "3 tbsp oyster sauce",
+              "3 tbsp olive oil",
+              "3 tsp black pepper",
+              "3 tsp honey (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Combine beef, garlic, soy sauce, oyster sauce, olive oil, black pepper, and honey. Marinate for 30 minutes.",
+          "Thread beef cubes onto soaked skewers.",
+          "Grill or pan-fry the skewers on medium-high heat for 3–4 minutes per side until cooked to your liking.",
+          "Enjoy hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Beef",
+            "items": [
+              "1.2kg beef (cut into cubes)"
+            ]
+          },
+          {
+            "title": "Side Ingredients",
+            "items": [
+              "7 cloves garlic (minced)",
+              "5 tbsp soy sauce",
+              "4 tbsp oyster sauce",
+              "4 tbsp olive oil",
+              "4 tsp black pepper",
+              "4 tsp honey (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Combine beef, garlic, soy sauce, oyster sauce, olive oil, black pepper, and honey. Marinate for 30 minutes.",
+          "Thread beef cubes onto soaked skewers.",
+          "Grill or pan-fry the skewers on medium-high heat for 3–4 minutes per side until cooked to your liking.",
+          "Enjoy hot with your favorite dipping sauce or sides."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Beef",
+            "items": [
+              "2kg beef (cut into cubes)"
+            ]
+          },
+          {
+            "title": "Side Ingredients",
+            "items": [
+              "8 cloves garlic (minced)",
+              "6 tbsp soy sauce",
+              "5 tbsp oyster sauce",
+              "5 tbsp olive oil",
+              "5 tsp black pepper",
+              "5 tsp honey (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Combine beef, garlic, soy sauce, oyster sauce, olive oil, black pepper, and honey. Marinate for 30 minutes.",
+          "Thread beef cubes onto soaked skewers.",
+          "Grill or pan-fry the skewers on medium-high heat for 3–4 minutes per side until cooked to your liking.",
+          "Enjoy hot with your favorite dipping sauce or sides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spaghetti-aglio-olio",
+    "name": "Spaghetti Aglio Olio",
+    "aliases": [],
+    "image": "AglioOlio",
+    "cuisines": [
+      "Western"
+    ],
+    "minutes": 30,
+    "rating": 5,
+    "description": "Spaghetti aglio olio is a classic Italian pasta dish that translates to (spaghetti with garlic and oil) essentially consisting of spaghetti noodles tossed in a simple sauce made with garlic, olive oil, and a touch of seasonings, often including red pepper flakes; it's known for its simplicity, affordability, and strong garlic flavor, originating from the Naples region of Italy.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Pasta",
+            "items": [
+              "100g spaghetti",
+              "1–2 tsp salt (for boiling water)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "2 tablespoons olive oil (extra virgin preferred)",
+              "2 garlic cloves, thinly sliced",
+              "1/4 tsp red chili flakes (adjust to taste)",
+              "2 tablespoons pasta cooking water",
+              "Salt to taste",
+              "Freshly ground black pepper (optional)"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1 tbsp fresh parsley, chopped (optional)",
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the Spaghetti",
+          "Prepare the Aglio Olio Sauce",
+          "Combine the Pasta and Sauce",
+          "Serve"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Pasta",
+            "items": [
+              "200g spaghetti",
+              "1–2 tsp salt (for boiling water)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "4 tablespoons olive oil (extra virgin preferred)",
+              "4-6 garlic cloves, thinly sliced",
+              "1/4 tsp red chili flakes (adjust to taste)",
+              "1-2 tablespoons pasta cooking water",
+              "Salt to taste",
+              "Freshly ground black pepper (optional)"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1/4 cup fresh parsley, chopped (optional)",
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the Spaghetti",
+          "Prepare the Aglio Olio Sauce",
+          "Combine the Pasta and Sauce",
+          "Serve"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Pasta",
+            "items": [
+              "300g spaghetti",
+              "1–2 tsp salt (for boiling water)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "6 tablespoons olive oil (extra virgin preferred)",
+              "6-8 garlic cloves, thinly sliced",
+              "1/3 tsp red chili flakes (adjust to taste)",
+              "2-3 tablespoons pasta cooking water",
+              "Salt to taste",
+              "Freshly ground black pepper (optional)"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1/3 cup fresh parsley, chopped (optional)",
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the Spaghetti",
+          "Prepare the Aglio Olio Sauce",
+          "Combine the Pasta and Sauce",
+          "Serve"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Pasta",
+            "items": [
+              "400g spaghetti",
+              "1–2 tsp salt (for boiling water)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "8 tablespoons olive oil (extra virgin preferred)",
+              "8-10 garlic cloves, thinly sliced",
+              "1/2 tsp red chili flakes (adjust to taste)",
+              "3-4 tablespoons pasta cooking water",
+              "Salt to taste",
+              "Freshly ground black pepper (optional)"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1/2 cup fresh parsley, chopped (optional)",
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the Spaghetti",
+          "Prepare the Aglio Olio Sauce",
+          "Combine the Pasta and Sauce",
+          "Serve"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Pasta",
+            "items": [
+              "500g spaghetti",
+              "1–2 tsp salt (for boiling water)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "10 tablespoons olive oil (extra virgin preferred)",
+              "10-12 garlic cloves, thinly sliced",
+              "3/4 tsp red chili flakes (adjust to taste)",
+              "4-5 tablespoons pasta cooking water",
+              "Salt to taste",
+              "Freshly ground black pepper (optional)"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "2/3 cup fresh parsley, chopped (optional)",
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the Spaghetti",
+          "Prepare the Aglio Olio Sauce",
+          "Combine the Pasta and Sauce",
+          "Serve"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "aliases": [],
+    "image": "bolognese",
+    "cuisines": [
+      "Western"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "Spaghetti Bolognese is a classic Italian-inspired pasta dish made with spaghetti and a hearty meat-based sauce called ragù alla bolognese. Originating from Bologna, Italy, this dish combines tender minced beef (or a mix of meats) with a rich tomato-based sauce, seasoned with herbs like oregano and basil. The sauce is slow-cooked to develop deep, savory flavors, and it’s traditionally served over spaghetti or other types of pasta.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Spaghetti",
+            "items": [
+              "250g spaghetti"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "200g minced beef",
+              "1 onion (chopped)",
+              "2 garlic cloves (minced)",
+              "1 can (400g) diced tomatoes",
+              "2 tbsp tomato paste",
+              "1 tsp dried oregano",
+              "1 tsp dried basil",
+              "2 tbsp olive oil",
+              "Salt and pepper to taste"
+            ]
+          },
+          {
+            "title": "For Garnish",
+            "items": [
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Spaghetti: Boil spaghetti in salted water until al dente, then drain.",
+          "Sauté Aromatics: Heat olive oil in a pan, sauté onion and garlic until soft.",
+          "Cook Meat: Add minced beef, cook until browned.",
+          "Make Sauce: Stir in diced tomatoes, tomato paste, oregano, basil, salt, and pepper. Simmer for 10–15 minutes.",
+          "Combine & Serve: Toss spaghetti with sauce, top with Parmesan cheese, and serve hot."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Spaghetti",
+            "items": [
+              "350g spaghetti"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "300g minced beef",
+              "2 onion (chopped)",
+              "3 garlic cloves (minced)",
+              "2 can (500g) diced tomatoes",
+              "3 tbsp tomato paste",
+              "2 tsp dried oregano",
+              "2 tsp dried basil",
+              "3 tbsp olive oil",
+              "Salt and pepper to taste"
+            ]
+          },
+          {
+            "title": "For Garnish",
+            "items": [
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Spaghetti: Boil spaghetti in salted water until al dente, then drain.",
+          "Sauté Aromatics: Heat olive oil in a pan, sauté onion and garlic until soft.",
+          "Cook Meat: Add minced beef, cook until browned.",
+          "Make Sauce: Stir in diced tomatoes, tomato paste, oregano, basil, salt, and pepper. Simmer for 10–15 minutes.",
+          "Combine & Serve: Toss spaghetti with sauce, top with Parmesan cheese, and serve hot."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Spaghetti",
+            "items": [
+              "450g spaghetti"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "400g minced beef",
+              "3 onion (chopped)",
+              "4 garlic cloves (minced)",
+              "3 can (600g) diced tomatoes",
+              "4 tbsp tomato paste",
+              "3 tsp dried oregano",
+              "3 tsp dried basil",
+              "4 tbsp olive oil",
+              "Salt and pepper to taste"
+            ]
+          },
+          {
+            "title": "For Garnish",
+            "items": [
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Spaghetti: Boil spaghetti in salted water until al dente, then drain.",
+          "Sauté Aromatics: Heat olive oil in a pan, sauté onion and garlic until soft.",
+          "Cook Meat: Add minced beef, cook until browned.",
+          "Make Sauce: Stir in diced tomatoes, tomato paste, oregano, basil, salt, and pepper. Simmer for 10–15 minutes.",
+          "Combine & Serve: Toss spaghetti with sauce, top with Parmesan cheese, and serve hot."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Spaghetti",
+            "items": [
+              "650g spaghetti"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "500g minced beef",
+              "5 onion (chopped)",
+              "4 garlic cloves (minced)",
+              "5 can (700g) diced tomatoes",
+              "5 tbsp tomato paste",
+              "4 tsp dried oregano",
+              "4 tsp dried basil",
+              "5 tbsp olive oil",
+              "Salt and pepper to taste"
+            ]
+          },
+          {
+            "title": "For Garnish",
+            "items": [
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Spaghetti: Boil spaghetti in salted water until al dente, then drain.",
+          "Sauté Aromatics: Heat olive oil in a pan, sauté onion and garlic until soft.",
+          "Cook Meat: Add minced beef, cook until browned.",
+          "Make Sauce: Stir in diced tomatoes, tomato paste, oregano, basil, salt, and pepper. Simmer for 10–15 minutes.",
+          "Combine & Serve: Toss spaghetti with sauce, top with Parmesan cheese, and serve hot."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Spaghetti",
+            "items": [
+              "850g spaghetti"
+            ]
+          },
+          {
+            "title": "For the Sauce",
+            "items": [
+              "600g minced beef",
+              "6 onion (chopped)",
+              "5 garlic cloves (minced)",
+              "6 can (800g) diced tomatoes",
+              "5 tbsp tomato paste",
+              "5 tsp dried oregano",
+              "6 tsp dried basil",
+              "5 tbsp olive oil",
+              "Salt and pepper to taste"
+            ]
+          },
+          {
+            "title": "For Garnish",
+            "items": [
+              "Grated Parmesan cheese (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook Spaghetti: Boil spaghetti in salted water until al dente, then drain.",
+          "Sauté Aromatics: Heat olive oil in a pan, sauté onion and garlic until soft.",
+          "Cook Meat: Add minced beef, cook until browned.",
+          "Make Sauce: Stir in diced tomatoes, tomato paste, oregano, basil, salt, and pepper. Simmer for 10–15 minutes.",
+          "Combine & Serve: Toss spaghetti with sauce, top with Parmesan cheese, and serve hot."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spaghetti-meatballs",
+    "name": "Spaghetti and Meatballs",
+    "aliases": [],
+    "image": "spaghettiMeatball",
+    "cuisines": [
+      "Western"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "Spaghetti and meatballs is a classic and hearty Italian-American dish that combines tender meatballs with spaghetti pasta, all coated in a rich, flavorful tomato sauce. The meatballs are typically made from ground meat, seasoned with herbs, breadcrumbs, and eggs, then cooked until golden brown. They are simmered in a savory tomato sauce made with garlic, onions, and herbs like basil and oregano. The dish is served with al dente spaghetti, making for a satisfying meal that is often garnished with Parmesan cheese and fresh herbs. Known for its comforting and indulgent nature, spaghetti and meatballs has become a beloved staple in many homes, often associated with family gatherings and special occasions.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "75 g spaghetti",
+              "1 tbsp olive oil",
+              "2-3 pre-made meatballs (or homemade, if preferred)",
+              "1/2 cup marinara sauce",
+              "1 tbsp grated Parmesan cheese",
+              "Fresh basil leaves (optional, for garnish)"
+            ]
+          }
+        ],
+        "method": [
+          "Cook the spaghetti: Bring a pot of salted water to a boil. Add spaghetti and cook according to package instructions until al dente. Drain and set aside.",
+          "Heat the meatballs: In a skillet, heat olive oil over medium heat. Add meatballs and cook until browned and heated through, about 5-7 minutes.",
+          "Add marinara sauce: Pour the marinara sauce into the skillet with the meatballs. Simmer for 3-4 minutes until the sauce is heated and coats the meatballs.",
+          "Combine: Add the cooked spaghetti to the skillet. Toss to coat the spaghetti evenly with the sauce.",
+          "Serve: Transfer to a plate or bowl. Top with grated Parmesan cheese and garnish with fresh basil leaves. Enjoy your delicious meal!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "200 g spaghetti",
+              "300 g ground beef or pork",
+              "1/4 cup breadcrumbs",
+              "1 egg",
+              "1/2 tsp garlic powder",
+              "1/2 tsp onion powder",
+              "1/4 tsp salt",
+              "1/4 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "1 tbsp olive oil",
+              "2 cloves garlic, minced",
+              "1/2 medium onion, finely chopped",
+              "1 can (400 g) crushed tomatoes",
+              "1/2 tsp dried oregano",
+              "1/2 tsp dried basil",
+              "1/4 tsp red chili flakes (optional)",
+              "Salt and pepper to taste",
+              "1/4 cup grated Parmesan cheese (for garnish)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the meatballs: In a bowl, combine ground beef, breadcrumbs, egg, garlic powder, onion powder, salt, and pepper. Mix well and shape into small meatballs.",
+          "Cook the meatballs: Heat a skillet over medium heat and cook the meatballs until browned on all sides. Remove and set aside.",
+          "Make the sauce: In the same skillet, heat olive oil and sauté garlic and onions until fragrant. Add crushed tomatoes, oregano, basil, chili flakes, salt, and pepper. Simmer for 10 minutes.",
+          "Combine meatballs with sauce: Add the cooked meatballs to the sauce and simmer for an additional 10 minutes, ensuring the meatballs are fully cooked.",
+          "Cook the spaghetti: Cook the spaghetti according to the package instructions. Drain and set aside.",
+          "Assemble: Serve the spaghetti topped with meatballs and sauce. Garnish with grated Parmesan cheese."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "300 g spaghetti",
+              "450 g ground beef",
+              "1/2 cup breadcrumbs",
+              "1 egg",
+              "1/4 cup grated Parmesan cheese",
+              "2 cloves garlic, minced",
+              "1/2 tsp salt",
+              "1/4 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "2 tbsp olive oil",
+              "1 small onion, finely chopped",
+              "3 cloves garlic, minced",
+              "1 can (400 g) crushed tomatoes",
+              "1/2 tsp dried basil",
+              "1/2 tsp dried oregano",
+              "1/4 tsp chili flakes (optional)",
+              "Salt and pepper to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the meatballs: In a large bowl, combine ground beef, breadcrumbs, egg, Parmesan cheese, minced garlic, salt, and pepper. Mix well and form into small meatballs.",
+          "Cook the meatballs: Heat olive oil in a skillet over medium heat. Add the meatballs and cook until browned on all sides and fully cooked (about 10-12 minutes). Remove and set aside.",
+          "Make the sauce: In the same skillet, add olive oil if needed. Sauté onion and garlic until soft and fragrant. Add crushed tomatoes, dried basil, oregano, and chili flakes. Season with salt and pepper. Simmer for 10 minutes.",
+          "Cook the spaghetti: Boil spaghetti in salted water according to package instructions. Drain and set aside.",
+          "Combine: Add the cooked meatballs to the sauce and simmer for 5 minutes. Toss the spaghetti with the sauce and meatballs.",
+          "Serve: Plate the spaghetti and meatballs, garnish with grated Parmesan and fresh basil. Enjoy your meal!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "400 g spaghetti",
+              "500 g ground beef",
+              "3/4 cup breadcrumbs",
+              "1 egg",
+              "1/3 cup grated Parmesan cheese",
+              "2 cloves garlic, minced",
+              "1 tsp salt",
+              "1/2 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "2 tbsp olive oil",
+              "1 medium onion, finely chopped",
+              "4 cloves garlic, minced",
+              "1 can (800 g) crushed tomatoes",
+              "1 tsp dried basil",
+              "1 tsp dried oregano",
+              "1/4 tsp chili flakes (optional)",
+              "Salt and pepper to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the meatballs: In a large bowl, combine ground beef, breadcrumbs, egg, Parmesan cheese, minced garlic, salt, and pepper. Mix well and form into small meatballs.",
+          "Cook the meatballs: Heat olive oil in a skillet over medium heat. Add the meatballs and cook until browned on all sides and fully cooked (about 10-12 minutes). Remove and set aside.",
+          "Make the sauce: In the same skillet, add olive oil if needed. Sauté onion and garlic until soft and fragrant. Add crushed tomatoes, dried basil, oregano, and chili flakes. Season with salt and pepper. Simmer for 15 minutes.",
+          "Cook the spaghetti: Boil spaghetti in salted water according to package instructions. Drain and set aside.",
+          "Combine: Add the cooked meatballs to the sauce and simmer for 5 minutes. Toss the spaghetti with the sauce and meatballs.",
+          "Serve: Plate the spaghetti and meatballs, garnish with grated Parmesan and fresh basil. Enjoy your meal!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "500 g spaghetti",
+              "625 g ground beef",
+              "1 cup breadcrumbs",
+              "1 large egg",
+              "1/3 cup grated Parmesan cheese",
+              "3 cloves garlic, minced",
+              "1 tsp salt",
+              "1/2 tsp black pepper"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "2 1/2 tbsp olive oil",
+              "1 large onion, finely chopped",
+              "5 cloves garlic, minced",
+              "1 can (800 g) crushed tomatoes",
+              "1 1/4 tsp dried basil",
+              "1 1/4 tsp dried oregano",
+              "1/4 tsp chili flakes (optional)",
+              "Salt and pepper to taste"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the meatballs: In a large bowl, combine ground beef, breadcrumbs, egg, Parmesan cheese, minced garlic, salt, and pepper. Mix well and form into small meatballs.",
+          "Cook the meatballs: Heat olive oil in a skillet over medium heat. Add the meatballs and cook until browned on all sides and fully cooked (about 10-12 minutes). Remove and set aside.",
+          "Make the sauce: In the same skillet, add olive oil if needed. Sauté onion and garlic until soft and fragrant. Add crushed tomatoes, dried basil, oregano, and chili flakes. Season with salt and pepper. Simmer for 15 minutes.",
+          "Cook the spaghetti: Boil spaghetti in salted water according to package instructions. Drain and set aside.",
+          "Combine: Add the cooked meatballs to the sauce and simmer for 5 minutes. Toss the spaghetti with the sauce and meatballs.",
+          "Serve: Plate the spaghetti and meatballs, garnish with grated Parmesan and fresh basil. Enjoy your meal!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ayam-masak-merah",
+    "name": "Ayam Masak Merah",
+    "aliases": [],
+    "image": "ayamMasakMerah",
+    "cuisines": [
+      "Malay"
+    ],
+    "minutes": 60,
+    "rating": 4,
+    "description": "Ayam masak merah ialah hidangan tradisional Malaysia. Ia adalah kaserol ketulan ayam dalam kuah tomato. Potongan ayam terlebih dahulu digoreng hingga keemasan kemudian perlahan-lahan dimasak dalam kuah tomato pedas.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "1 chicken leg quarter (or 2 small chicken drumsticks)",
+              "1/4 teaspoon turmeric powder",
+              "1/4 teaspoon salt",
+              "1–2 tablespoons cooking oil (for frying)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "1 tablespoon cooking oil",
+              "1/2 small onion, finely chopped",
+              "2 cloves garlic, minced",
+              "1/2-inch ginger, minced",
+              "1 tablespoon chili paste (or adjust to taste)",
+              "1 medium tomato, blended into a purée",
+              "1 tablespoon tomato ketchup",
+              "1/4 cup coconut milk or water",
+              "1 teaspoon sugar (or to taste)",
+              "Salt, to taste"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1/4 cup green peas (optional, cooked)",
+              "1 sprig fresh coriander (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Rub the chicken leg with turmeric powder and salt.",
+          "Heat the cooking oil in a pan and shallow fry the chicken until golden brown on both sides (it doesn’t need to be fully cooked as it will finish cooking in the sauce). Set aside.",
+          "In the same pan, heat 1 tablespoon of cooking oil.",
+          "Sauté the onion, garlic, and ginger until fragrant.",
+          "Add the chili paste and cook until the oil separates (about 3–5 minutes).",
+          "Stir in the tomato purée and cook for another 2 minutes.",
+          "Add tomato ketchup, coconut milk (or water), sugar, and salt. Mix well.",
+          "Return the fried chicken to the pan and coat it in the sauce.",
+          "Simmer on low heat for 10–15 minutes until the chicken is fully cooked and the sauce thickens. Taste and adjust seasoning as needed.",
+          "Garnish with green peas and coriander, if using. Serve with warm rice."
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "2 chicken leg quarter (or 4 small chicken drumsticks)",
+              "1/2 teaspoon turmeric powder",
+              "1/2 teaspoon salt",
+              "2-3 tablespoons cooking oil (for frying)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "2 tablespoon cooking oil",
+              "1 small onion, finely chopped",
+              "3 cloves garlic, minced",
+              "1/2-inch ginger, minced",
+              "2 tablespoon chili paste (or adjust to taste)",
+              "1 medium tomato, blended into a purée",
+              "2 tablespoon tomato ketchup",
+              "1/2 cup coconut milk or water",
+              "1.5 teaspoon sugar (or to taste)",
+              "Salt, to taste"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1/2 cup green peas (optional, cooked)",
+              "1 sprig fresh coriander (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Rub the chicken leg with turmeric powder and salt.",
+          "Heat the cooking oil in a pan and shallow fry the chicken until golden brown on both sides (it doesn’t need to be fully cooked as it will finish cooking in the sauce). Set aside.",
+          "In the same pan, heat 1 tablespoon of cooking oil.",
+          "Sauté the onion, garlic, and ginger until fragrant.",
+          "Add the chili paste and cook until the oil separates (about 3–5 minutes).",
+          "Stir in the tomato purée and cook for another 2 minutes.",
+          "Add tomato ketchup, coconut milk (or water), sugar, and salt. Mix well.",
+          "Return the fried chicken to the pan and coat it in the sauce.",
+          "Simmer on low heat for 10–15 minutes until the chicken is fully cooked and the sauce thickens. Taste and adjust seasoning as needed.",
+          "Garnish with green peas and coriander, if using. Serve with warm rice."
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "3 chicken leg quarter (or 6 small chicken drumsticks)",
+              "3/4 teaspoon turmeric powder",
+              "3/4 teaspoon salt",
+              "3-4 tablespoons cooking oil (for frying)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "3 tablespoon cooking oil",
+              "1 medium onion, finely chopped",
+              "4 cloves garlic, minced",
+              "1-inch ginger, minced",
+              "3 tablespoon chili paste (or adjust to taste)",
+              "1.5 medium tomato, blended into a purée",
+              "3 tablespoon tomato ketchup",
+              "3/4 cup coconut milk or water",
+              "2 teaspoon sugar (or to taste)",
+              "Salt, to taste"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "3/4 cup green peas (optional, cooked)",
+              "1-2 sprig fresh coriander (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Rub the chicken leg with turmeric powder and salt.",
+          "Heat the cooking oil in a pan and shallow fry the chicken until golden brown on both sides (it doesn’t need to be fully cooked as it will finish cooking in the sauce). Set aside.",
+          "In the same pan, heat 1 tablespoon of cooking oil.",
+          "Sauté the onion, garlic, and ginger until fragrant.",
+          "Add the chili paste and cook until the oil separates (about 3–5 minutes).",
+          "Stir in the tomato purée and cook for another 2 minutes.",
+          "Add tomato ketchup, coconut milk (or water), sugar, and salt. Mix well.",
+          "Return the fried chicken to the pan and coat it in the sauce.",
+          "Simmer on low heat for 10–15 minutes until the chicken is fully cooked and the sauce thickens. Taste and adjust seasoning as needed.",
+          "Garnish with green peas and coriander, if using. Serve with warm rice."
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "4 chicken leg quarter (or 8 small chicken drumsticks)",
+              "1 teaspoon turmeric powder",
+              "1 teaspoon salt",
+              "4-5 tablespoons cooking oil (for frying)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "4 tablespoon cooking oil",
+              "1 large onion, finely chopped",
+              "5 cloves garlic, minced",
+              "1-inch ginger, minced",
+              "4 tablespoon chili paste (or adjust to taste)",
+              "2 medium tomato, blended into a purée",
+              "4 tablespoon tomato ketchup",
+              "1 cup coconut milk or water",
+              "2.5 teaspoon sugar (or to taste)",
+              "Salt, to taste"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1 cup green peas (optional, cooked)",
+              "2-3 sprig fresh coriander (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Rub the chicken leg with turmeric powder and salt.",
+          "Heat the cooking oil in a pan and shallow fry the chicken until golden brown on both sides (it doesn’t need to be fully cooked as it will finish cooking in the sauce). Set aside.",
+          "In the same pan, heat 1 tablespoon of cooking oil.",
+          "Sauté the onion, garlic, and ginger until fragrant.",
+          "Add the chili paste and cook until the oil separates (about 3–5 minutes).",
+          "Stir in the tomato purée and cook for another 2 minutes.",
+          "Add tomato ketchup, coconut milk (or water), sugar, and salt. Mix well.",
+          "Return the fried chicken to the pan and coat it in the sauce.",
+          "Simmer on low heat for 10–15 minutes until the chicken is fully cooked and the sauce thickens. Taste and adjust seasoning as needed.",
+          "Garnish with green peas and coriander, if using. Serve with warm rice."
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Chicken",
+            "items": [
+              "5 chicken leg quarter (or 10 small chicken drumsticks)",
+              "1.25 teaspoon turmeric powder",
+              "1.25 teaspoon salt",
+              "5-6 tablespoons cooking oil (for frying)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "5 tablespoon cooking oil",
+              "1 large onion, finely chopped",
+              "6 cloves garlic, minced",
+              "1.5-inch ginger, minced",
+              "5 tablespoon chili paste (or adjust to taste)",
+              "2.5 medium tomato, blended into a purée",
+              "5 tablespoon tomato ketchup",
+              "1.25 cups coconut milk or water",
+              "3 teaspoon sugar (or to taste)",
+              "Salt, to taste"
+            ]
+          },
+          {
+            "title": "Garnish",
+            "items": [
+              "1.25 cup green peas (optional, cooked)",
+              "3 sprig fresh coriander (optional)"
+            ]
+          }
+        ],
+        "method": [
+          "Rub the chicken leg with turmeric powder and salt.",
+          "Heat the cooking oil in a pan and shallow fry the chicken until golden brown on both sides (it doesn’t need to be fully cooked as it will finish cooking in the sauce). Set aside.",
+          "In the same pan, heat 1 tablespoon of cooking oil.",
+          "Sauté the onion, garlic, and ginger until fragrant.",
+          "Add the chili paste and cook until the oil separates (about 3–5 minutes).",
+          "Stir in the tomato purée and cook for another 2 minutes.",
+          "Add tomato ketchup, coconut milk (or water), sugar, and salt. Mix well.",
+          "Return the fried chicken to the pan and coat it in the sauce.",
+          "Simmer on low heat for 10–15 minutes until the chicken is fully cooked and the sauce thickens. Taste and adjust seasoning as needed.",
+          "Garnish with green peas and coriander, if using. Serve with warm rice."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "char-kuey-teow",
+    "name": "Char Kuey Teow",
+    "aliases": [
+      "Char Kuey Tiow"
+    ],
+    "image": "charKueyTiow",
+    "cuisines": [
+      "Chinese"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "Char Kuey Teow is a beloved Malaysian stir-fried noodle dish known for its smoky aroma and bold flavors. It features flat rice noodles tossed in a sizzling hot wok with prawns, fish cake, eggs, bean sprouts, and chives, all coated in a savory blend of soy sauces and optional chili paste for a spicy kick. The dish is quick to prepare yet packed with umami, making it a favorite street food that’s both satisfying and flavorful. Perfect for a hearty lunch or dinner!",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "For the Noodle",
+            "items": [
+              "400g flat rice noodles (kuey teow)"
+            ]
+          },
+          {
+            "title": "For the Side Ingredients",
+            "items": [
+              "200g prawns (peeled and deveined)",
+              "150g bean sprouts",
+              "2 eggs",
+              "2 cloves garlic (minced)",
+              "1 fish cake (sliced)",
+              "3 tbsp soy sauce",
+              "1 tbsp dark soy sauce",
+              "1 tbsp chili paste (optional)",
+              "2 tbsp cooking oil",
+              "2 stalks chives (cut into 2-inch pieces)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare Ingredients: Heat oil in a wok. Sauté garlic and chili paste until fragrant.",
+          "Cook Protein: Add prawns and fish cake, stir-fry until cooked.",
+          "Add Noodles: Toss in rice noodles, soy sauces, and mix well.",
+          "Eggs & Veggies: Push noodles aside, scramble eggs, then mix in. Add bean sprouts and chives.",
+          "Serve: Stir-fry for 2 minutes, plate, and serve hot!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "For the Noodle",
+            "items": [
+              "600g flat rice noodles (kuey teow)"
+            ]
+          },
+          {
+            "title": "For the Side Ingredients",
+            "items": [
+              "300g prawns (peeled and deveined)",
+              "170g bean sprouts",
+              "3 eggs",
+              "3 cloves garlic (minced)",
+              "2 fish cake (sliced)",
+              "3 tbsp soy sauce",
+              "2 tbsp dark soy sauce",
+              "2 tbsp chili paste (optional)",
+              "3 tbsp cooking oil",
+              "3 stalks chives (cut into 2-inch pieces)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare Ingredients: Heat oil in a wok. Sauté garlic and chili paste until fragrant.",
+          "Cook Protein: Add prawns and fish cake, stir-fry until cooked.",
+          "Add Noodles: Toss in rice noodles, soy sauces, and mix well.",
+          "Eggs & Veggies: Push noodles aside, scramble eggs, then mix in. Add bean sprouts and chives.",
+          "Serve: Stir-fry for 2 minutes, plate, and serve hot!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "For the Noodle",
+            "items": [
+              "800g flat rice noodles (kuey teow)"
+            ]
+          },
+          {
+            "title": "For the Side Ingredients",
+            "items": [
+              "400g prawns (peeled and deveined)",
+              "200g bean sprouts",
+              "3 eggs",
+              "4 cloves garlic (minced)",
+              "4 fish cake (sliced)",
+              "4 tbsp soy sauce",
+              "3 tbsp dark soy sauce",
+              "3 tbsp chili paste (optional)",
+              "3 tbsp cooking oil",
+              "3 stalks chives (cut into 2-inch pieces)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare Ingredients: Heat oil in a wok. Sauté garlic and chili paste until fragrant.",
+          "Cook Protein: Add prawns and fish cake, stir-fry until cooked.",
+          "Add Noodles: Toss in rice noodles, soy sauces, and mix well.",
+          "Eggs & Veggies: Push noodles aside, scramble eggs, then mix in. Add bean sprouts and chives.",
+          "Serve: Stir-fry for 2 minutes, plate, and serve hot!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "For the Noodle",
+            "items": [
+              "1kg flat rice noodles (kuey teow)"
+            ]
+          },
+          {
+            "title": "For the Side Ingredients",
+            "items": [
+              "500g prawns (peeled and deveined)",
+              "300g bean sprouts",
+              "4 eggs",
+              "4 cloves garlic (minced)",
+              "4 fish cake (sliced)",
+              "4 tbsp soy sauce",
+              "4 tbsp dark soy sauce",
+              "4 tbsp chili paste (optional)",
+              "4 tbsp cooking oil",
+              "3 stalks chives (cut into 2-inch pieces)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare Ingredients: Heat oil in a wok. Sauté garlic and chili paste until fragrant.",
+          "Cook Protein: Add prawns and fish cake, stir-fry until cooked.",
+          "Add Noodles: Toss in rice noodles, soy sauces, and mix well.",
+          "Eggs & Veggies: Push noodles aside, scramble eggs, then mix in. Add bean sprouts and chives.",
+          "Serve: Stir-fry for 2 minutes, plate, and serve hot!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "For the Noodle",
+            "items": [
+              "1.2kg flat rice noodles (kuey teow)"
+            ]
+          },
+          {
+            "title": "For the Side Ingredients",
+            "items": [
+              "700g prawns (peeled and deveined)",
+              "500g bean sprouts",
+              "5 eggs",
+              "5 cloves garlic (minced)",
+              "5 fish cake (sliced)",
+              "5 tbsp soy sauce",
+              "5 tbsp dark soy sauce",
+              "5 tbsp chili paste (optional)",
+              "5 tbsp cooking oil",
+              "4 stalks chives (cut into 2-inch pieces)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare Ingredients: Heat oil in a wok. Sauté garlic and chili paste until fragrant.",
+          "Cook Protein: Add prawns and fish cake, stir-fry until cooked.",
+          "Add Noodles: Toss in rice noodles, soy sauces, and mix well.",
+          "Eggs & Veggies: Push noodles aside, scramble eggs, then mix in. Add bean sprouts and chives.",
+          "Serve: Stir-fry for 2 minutes, plate, and serve hot!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grilled-salmon",
+    "name": "Grilled Salmon",
+    "aliases": [],
+    "image": "grilledSalmon",
+    "cuisines": [
+      "Seafood"
+    ],
+    "minutes": 35,
+    "rating": 5,
+    "description": "Grilled Salmon is a flavorful, healthy, and versatile dish that combines perfectly seasoned, tender salmon fillets with a vibrant, crisp salad. Each fillet is marinated in a blend of olive oil, soy sauce, garlic, paprika, black pepper, and fresh lemon juice to enhance its natural flavors.",
+    "modelFile": "GrilledSalmon.scn",
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Salmon",
+            "items": [
+              "1 small salmon fillet (approximately 150-200 g)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "1 tbsp olive oil",
+              "1 tsp soy sauce",
+              "1/2 tsp garlic powder",
+              "1/4 tsp paprika",
+              "1/4 tsp black pepper",
+              "Juice of 1/4 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "1 cup mixed greens (lettuce, spinach, arugula)",
+              "4-5 cherry tomatoes, halved",
+              "1/4 cucumber, sliced",
+              "1 tbsp red onion, thinly sliced",
+              "1 tbsp feta cheese or your choice of cheese (optional)",
+              "1 tsp olive oil and 1 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the salmon: In a small bowl, mix olive oil, soy sauce, garlic powder, paprika, black pepper, and lemon juice. Coat the salmon fillet thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the salmon: Preheat a grill pan or skillet over medium heat. Grill the salmon for 4-5 minutes on each side, or until fully cooked (internal temperature of 145°F/63°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Place the salad on a plate and top with the grilled salmon. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled salmon salad!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Salmon",
+            "items": [
+              "2 small salmon fillets (approximately 150-200 g each)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "2 tbsp olive oil",
+              "2 tsp soy sauce",
+              "1 tsp garlic powder",
+              "1/2 tsp paprika",
+              "1/2 tsp black pepper",
+              "Juice of 1/2 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "2 cups mixed greens (lettuce, spinach, arugula)",
+              "8-10 cherry tomatoes, halved",
+              "1/2 cucumber, sliced",
+              "2 tbsp red onion, thinly sliced",
+              "2 tbsp feta cheese or your choice of cheese (optional)",
+              "2 tsp olive oil and 2 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the salmon: In a small bowl, mix olive oil, soy sauce, garlic powder, paprika, black pepper, and lemon juice. Coat the salmon fillets thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the salmon: Preheat a grill pan or skillet over medium heat. Grill the salmon for 4-5 minutes on each side, or until fully cooked (internal temperature of 145°F/63°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Divide the salad between two plates. Place a grilled salmon fillet on top of each salad. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled salmon salad!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Salmon",
+            "items": [
+              "3 small salmon fillets (approximately 150-200 g each)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "3 tbsp olive oil",
+              "3 tsp soy sauce",
+              "1 1/2 tsp garlic powder",
+              "3/4 tsp paprika",
+              "3/4 tsp black pepper",
+              "Juice of 3/4 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "3 cups mixed greens (lettuce, spinach, arugula)",
+              "12-15 cherry tomatoes, halved",
+              "3/4 cucumber, sliced",
+              "3 tbsp red onion, thinly sliced",
+              "3 tbsp feta cheese or your choice of cheese (optional)",
+              "3 tsp olive oil and 3 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the salmon: In a small bowl, mix olive oil, soy sauce, garlic powder, paprika, black pepper, and lemon juice. Coat the salmon fillets thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the salmon: Preheat a grill pan or skillet over medium heat. Grill the salmon for 4-5 minutes on each side, or until fully cooked (internal temperature of 145°F/63°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Divide the salad between three plates. Place a grilled salmon fillet on top of each salad. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled salmon salad!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Salmon",
+            "items": [
+              "4 small salmon fillets (approximately 150-200 g each)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "4 tbsp olive oil",
+              "4 tsp soy sauce",
+              "2 tsp garlic powder",
+              "1 tsp paprika",
+              "1 tsp black pepper",
+              "Juice of 1 lemon"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "4 cups mixed greens (lettuce, spinach, arugula)",
+              "16-20 cherry tomatoes, halved",
+              "1 cucumber, sliced",
+              "4 tbsp red onion, thinly sliced",
+              "4 tbsp feta cheese or your choice of cheese (optional)",
+              "4 tsp olive oil and 4 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the salmon: In a small bowl, mix olive oil, soy sauce, garlic powder, paprika, black pepper, and lemon juice. Coat the salmon fillets thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the salmon: Preheat a grill pan or skillet over medium heat. Grill the salmon for 4-5 minutes on each side, or until fully cooked (internal temperature of 145°F/63°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Divide the salad among four plates. Place a grilled salmon fillet on top of each salad. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled salmon salad!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Salmon",
+            "items": [
+              "5 small salmon fillets (approximately 150-200 g each)"
+            ]
+          },
+          {
+            "title": "Marinade",
+            "items": [
+              "5 tbsp olive oil",
+              "5 tsp soy sauce",
+              "2 1/2 tsp garlic powder",
+              "1 1/4 tsp paprika",
+              "1 1/4 tsp black pepper",
+              "Juice of 1 1/4 lemons"
+            ]
+          },
+          {
+            "title": "Salad",
+            "items": [
+              "5 cups mixed greens (lettuce, spinach, arugula)",
+              "20-25 cherry tomatoes, halved",
+              "1 1/4 cucumbers, sliced",
+              "5 tbsp red onion, thinly sliced",
+              "5 tbsp feta cheese or your choice of cheese (optional)",
+              "5 tsp olive oil and 5 tsp balsamic vinegar for dressing"
+            ]
+          }
+        ],
+        "method": [
+          "Marinate the salmon: In a small bowl, mix olive oil, soy sauce, garlic powder, paprika, black pepper, and lemon juice. Coat the salmon fillets thoroughly in the marinade. Cover and refrigerate for 15-30 minutes.",
+          "Grill the salmon: Preheat a grill pan or skillet over medium heat. Grill the salmon for 4-5 minutes on each side, or until fully cooked (internal temperature of 145°F/63°C). Remove from heat and let rest for 5 minutes.",
+          "Prepare the salad: In a bowl, combine mixed greens, cherry tomatoes, cucumber, and red onion. Toss with olive oil and balsamic vinegar.",
+          "Assemble: Divide the salad among five plates. Place a grilled salmon fillet on top of each salad. Sprinkle with feta cheese if desired.",
+          "Serve: Enjoy your fresh and healthy grilled salmon salad!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chili-crab",
+    "name": "Chili Crab",
+    "aliases": [
+      "Chilli Crab"
+    ],
+    "image": "chiliCrab",
+    "cuisines": [
+      "Seafood"
+    ],
+    "minutes": 60,
+    "rating": 4,
+    "description": "Chili Crab is a popular and flavorful dish that originates from Singapore, celebrated for its bold, spicy, and savory flavors. The crabs are cooked in a rich, tangy sauce made with ingredients such as garlic, ginger, soy sauce, tomato ketchup, sweet chili sauce, and a mix of aromatic spices. The sauce is usually thickened with cornstarch, creating a sticky, glossy coating that clings to the crab meat. It’s typically served with steamed rice to balance the heat and richness of the sauce.\n                                \n                                The dish is famous for its vibrant red color and fiery kick from the chilies, making it a deliciously messy and hands-on eating experience. The sweetness of the crab meat contrasts beautifully with the spicy, savory sauce, offering a mouthwatering combination. Chili crab is often enjoyed as a celebratory or special occasion meal due to its indulgence and unique flavors.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "1 medium-sized crab (about 300-400 g)"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "1 tbsp vegetable oil",
+              "2 cloves garlic, minced",
+              "1/2 onion, chopped",
+              "1 red chili, sliced (adjust for spice level)",
+              "1 tbsp ginger, minced",
+              "1 tbsp soy sauce",
+              "1 tbsp tomato ketchup",
+              "1 tbsp sweet chili sauce",
+              "1 tsp sugar",
+              "1/2 tsp salt",
+              "1/4 cup water",
+              "1/2 tbsp cornstarch (optional, for thickening)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the crab: Clean the crab and crack its shell. Remove the gills and any inedible parts. Cut the crab into halves or quarters.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic, onion, chili, and ginger, stir-frying until fragrant.",
+          "Add the crab: Add the crab pieces to the skillet, stir-fry for 3-4 minutes.",
+          "Prepare the sauce: In a bowl, mix soy sauce, ketchup, sweet chili sauce, sugar, and water. Pour this mixture over the crab.",
+          "Thicken the sauce (optional): If you prefer a thicker sauce, mix cornstarch with a small amount of water and add to the skillet. Stir well and cook for 2-3 minutes until thickened.",
+          "Serve: Once the crab is fully coated in the sauce, remove from heat. Serve immediately with steamed rice. Enjoy your spicy, savory chili crab!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "2 medium-sized crabs (about 300-400 g each)"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "2 tbsp vegetable oil",
+              "4 cloves garlic, minced",
+              "1 onion, chopped",
+              "2 red chilies, sliced (adjust for spice level)",
+              "2 tbsp ginger, minced",
+              "2 tbsp soy sauce",
+              "2 tbsp tomato ketchup",
+              "2 tbsp sweet chili sauce",
+              "2 tsp sugar",
+              "1 tsp salt",
+              "1/2 cup water",
+              "1 tbsp cornstarch (optional, for thickening)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the crabs: Clean the crabs and crack their shells. Remove the gills and any inedible parts. Cut the crabs into halves or quarters.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic, onion, chilies, and ginger, stir-fry until fragrant.",
+          "Add the crabs: Add the crab pieces to the skillet and stir-fry for 4-5 minutes.",
+          "Prepare the sauce: In a bowl, mix soy sauce, ketchup, sweet chili sauce, sugar, and water. Pour this mixture over the crabs.",
+          "Thicken the sauce (optional): If you prefer a thicker sauce, mix cornstarch with a small amount of water and add it to the skillet. Stir well and cook for 3-4 minutes until thickened.",
+          "Serve: Once the crabs are fully coated in the sauce, remove from heat. Serve immediately with steamed rice. Enjoy your spicy, savory chili crab!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "3 medium-sized crabs (about 300-400 g each)"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "3 tbsp vegetable oil",
+              "6 cloves garlic, minced",
+              "1 1/2 onion, chopped",
+              "3 red chilies, sliced (adjust for spice level)",
+              "3 tbsp ginger, minced",
+              "3 tbsp soy sauce",
+              "3 tbsp tomato ketchup",
+              "3 tbsp sweet chili sauce",
+              "3 tsp sugar",
+              "1 1/2 tsp salt",
+              "3/4 cup water",
+              "1 1/2 tbsp cornstarch (optional, for thickening)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the crabs: Clean the crabs and crack their shells. Remove the gills and any inedible parts. Cut the crabs into halves or quarters.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic, onion, chilies, and ginger, stir-fry until fragrant.",
+          "Add the crabs: Add the crab pieces to the skillet and stir-fry for 4-5 minutes.",
+          "Prepare the sauce: In a bowl, mix soy sauce, ketchup, sweet chili sauce, sugar, and water. Pour this mixture over the crabs.",
+          "Thicken the sauce (optional): If you prefer a thicker sauce, mix cornstarch with a small amount of water and add it to the skillet. Stir well and cook for 3-4 minutes until thickened.",
+          "Serve: Once the crabs are fully coated in the sauce, remove from heat. Serve immediately with steamed rice. Enjoy your spicy, savory chili crab!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "4 medium-sized crabs (about 300-400 g each)"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "4 tbsp vegetable oil",
+              "8 cloves garlic, minced",
+              "2 onions, chopped",
+              "4 red chilies, sliced (adjust for spice level)",
+              "4 tbsp ginger, minced",
+              "4 tbsp soy sauce",
+              "4 tbsp tomato ketchup",
+              "4 tbsp sweet chili sauce",
+              "4 tsp sugar",
+              "2 tsp salt",
+              "1 cup water",
+              "2 tbsp cornstarch (optional, for thickening)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the crabs: Clean the crabs and crack their shells. Remove the gills and any inedible parts. Cut the crabs into halves or quarters.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic, onion, chilies, and ginger, stir-fry until fragrant.",
+          "Add the crabs: Add the crab pieces to the skillet and stir-fry for 4-5 minutes.",
+          "Prepare the sauce: In a bowl, mix soy sauce, ketchup, sweet chili sauce, sugar, and water. Pour this mixture over the crabs.",
+          "Thicken the sauce (optional): If you prefer a thicker sauce, mix cornstarch with a small amount of water and add it to the skillet. Stir well and cook for 3-4 minutes until thickened.",
+          "Serve: Once the crabs are fully coated in the sauce, remove from heat. Serve immediately with steamed rice. Enjoy your spicy, savory chili crab!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "5 medium-sized crabs (about 300-400 g each)"
+            ]
+          },
+          {
+            "title": "Sauce Ingredients",
+            "items": [
+              "5 tbsp vegetable oil",
+              "10 cloves garlic, minced",
+              "2.5 onions, chopped",
+              "5 red chilies, sliced (adjust for spice level)",
+              "5 tbsp ginger, minced",
+              "5 tbsp soy sauce",
+              "5 tbsp tomato ketchup",
+              "5 tbsp sweet chili sauce",
+              "5 tsp sugar",
+              "2.5 tsp salt",
+              "1.25 cups water",
+              "2.5 tbsp cornstarch (optional, for thickening)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the crabs: Clean the crabs and crack their shells. Remove the gills and any inedible parts. Cut the crabs into halves or quarters.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic, onion, chilies, and ginger, stir-fry until fragrant.",
+          "Add the crabs: Add the crab pieces to the skillet and stir-fry for 4-5 minutes.",
+          "Prepare the sauce: In a bowl, mix soy sauce, ketchup, sweet chili sauce, sugar, and water. Pour this mixture over the crabs.",
+          "Thicken the sauce (optional): If you prefer a thicker sauce, mix cornstarch with a small amount of water and add it to the skillet. Stir well and cook for 3-4 minutes until thickened.",
+          "Serve: Once the crabs are fully coated in the sauce, remove from heat. Serve immediately with steamed rice. Enjoy your spicy, savory chili crab!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fried-noodles",
+    "name": "Fried Noodles",
+    "aliases": [],
+    "image": "friedNoodles",
+    "cuisines": [
+      "Chinese"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "Fried noodles are a delicious and satisfying dish often found in many Asian cuisines. The noodles are stir-fried with a combination of savory seasonings, fresh vegetables, and your choice of protein. The dish is typically made with egg noodles, although other types of noodles like rice noodles or soba can also be used.",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": 1,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "100 g egg noodles (or your choice of noodles)",
+              "1 tbsp vegetable oil",
+              "1 clove garlic, minced",
+              "1/4 cup sliced vegetables (carrots, bell peppers, cabbage, etc.)",
+              "1 egg (optional, for scrambled egg mix-in)",
+              "50 g cooked protein of choice (chicken, shrimp, tofu, etc.)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "1 tbsp soy sauce",
+              "1/2 tbsp oyster sauce",
+              "1/2 tsp sesame oil",
+              "1/2 tsp sugar",
+              "1/2 tsp chili sauce (optional, for spice)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the noodles: Cook the noodles according to the package instructions. Drain and set aside.",
+          "Make the sauce: In a small bowl, mix soy sauce, oyster sauce, sesame oil, sugar, and chili sauce. Set aside.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic and stir-fry until fragrant.",
+          "Add the vegetables and protein: Stir-fry the sliced vegetables and protein until cooked through.",
+          "(Optional) Add egg: Push the vegetables and protein to the side of the pan. Crack an egg into the pan and scramble it until fully cooked.",
+          "Combine noodles: Add the cooked noodles to the skillet. Pour the prepared sauce over the noodles and toss everything together until evenly coated.",
+          "Serve: Transfer the fried noodles to a plate. Enjoy your quick and delicious meal!"
+        ]
+      },
+      {
+        "pax": 2,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "200 g egg noodles (or your choice of noodles)",
+              "2 tbsp vegetable oil",
+              "2 cloves garlic, minced",
+              "1/2 cup sliced vegetables (carrots, bell peppers, cabbage, etc.)",
+              "2 eggs (optional, for scrambled egg mix-in)",
+              "100 g cooked protein of choice (chicken, shrimp, tofu, etc.)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "2 tbsp soy sauce",
+              "1 tbsp oyster sauce",
+              "1 tsp sesame oil",
+              "1 tsp sugar",
+              "1 tsp chili sauce (optional, for spice)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the noodles: Cook the noodles according to the package instructions. Drain and set aside.",
+          "Make the sauce: In a small bowl, mix soy sauce, oyster sauce, sesame oil, sugar, and chili sauce. Set aside.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic and stir-fry until fragrant.",
+          "Add the vegetables and protein: Stir-fry the sliced vegetables and protein until cooked through.",
+          "(Optional) Add eggs: Push the vegetables and protein to the side of the pan. Crack eggs into the pan and scramble them until fully cooked.",
+          "Combine noodles: Add the cooked noodles to the skillet. Pour the prepared sauce over the noodles and toss everything together until evenly coated.",
+          "Serve: Transfer the fried noodles to plates. Enjoy your delicious meal!"
+        ]
+      },
+      {
+        "pax": 3,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "300 g egg noodles (or your choice of noodles)",
+              "3 tbsp vegetable oil",
+              "3 cloves garlic, minced",
+              "3/4 cup sliced vegetables (carrots, bell peppers, cabbage, etc.)",
+              "3 eggs (optional, for scrambled egg mix-in)",
+              "150 g cooked protein of choice (chicken, shrimp, tofu, etc.)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "3 tbsp soy sauce",
+              "1.5 tbsp oyster sauce",
+              "1.5 tsp sesame oil",
+              "1.5 tsp sugar",
+              "1.5 tsp chili sauce (optional, for spice)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the noodles: Cook the noodles according to the package instructions. Drain and set aside.",
+          "Make the sauce: In a small bowl, mix soy sauce, oyster sauce, sesame oil, sugar, and chili sauce. Set aside.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic and stir-fry until fragrant.",
+          "Add the vegetables and protein: Stir-fry the sliced vegetables and protein until cooked through.",
+          "(Optional) Add eggs: Push the vegetables and protein to the side of the pan. Crack eggs into the pan and scramble them until fully cooked.",
+          "Combine noodles: Add the cooked noodles to the skillet. Pour the prepared sauce over the noodles and toss everything together until evenly coated.",
+          "Serve: Transfer the fried noodles to plates. Enjoy your delicious meal!"
+        ]
+      },
+      {
+        "pax": 4,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "400 g egg noodles (or your choice of noodles)",
+              "4 tbsp vegetable oil",
+              "4 cloves garlic, minced",
+              "1 cup sliced vegetables (carrots, bell peppers, cabbage, etc.)",
+              "4 eggs (optional, for scrambled egg mix-in)",
+              "200 g cooked protein of choice (chicken, shrimp, tofu, etc.)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "4 tbsp soy sauce",
+              "2 tbsp oyster sauce",
+              "2 tsp sesame oil",
+              "2 tsp sugar",
+              "2 tsp chili sauce (optional, for spice)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the noodles: Cook the noodles according to the package instructions. Drain and set aside.",
+          "Make the sauce: In a small bowl, mix soy sauce, oyster sauce, sesame oil, sugar, and chili sauce. Set aside.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic and stir-fry until fragrant.",
+          "Add the vegetables and protein: Stir-fry the sliced vegetables and protein until cooked through.",
+          "(Optional) Add eggs: Push the vegetables and protein to the side of the pan. Crack eggs into the pan and scramble them until fully cooked.",
+          "Combine noodles: Add the cooked noodles to the skillet. Pour the prepared sauce over the noodles and toss everything together until evenly coated.",
+          "Serve: Transfer the fried noodles to plates. Enjoy your delicious meal!"
+        ]
+      },
+      {
+        "pax": 5,
+        "ingredients": [
+          {
+            "title": "Main Ingredients",
+            "items": [
+              "500 g egg noodles (or your choice of noodles)",
+              "5 tbsp vegetable oil",
+              "5 cloves garlic, minced",
+              "1.25 cups sliced vegetables (carrots, bell peppers, cabbage, etc.)",
+              "5 eggs (optional, for scrambled egg mix-in)",
+              "250 g cooked protein of choice (chicken, shrimp, tofu, etc.)"
+            ]
+          },
+          {
+            "title": "Sauce",
+            "items": [
+              "5 tbsp soy sauce",
+              "2.5 tbsp oyster sauce",
+              "2.5 tsp sesame oil",
+              "2.5 tsp sugar",
+              "2.5 tsp chili sauce (optional, for spice)"
+            ]
+          }
+        ],
+        "method": [
+          "Prepare the noodles: Cook the noodles according to the package instructions. Drain and set aside.",
+          "Make the sauce: In a small bowl, mix soy sauce, oyster sauce, sesame oil, sugar, and chili sauce. Set aside.",
+          "Heat the oil: In a skillet or wok, heat vegetable oil over medium heat. Add garlic and stir-fry until fragrant.",
+          "Add the vegetables and protein: Stir-fry the sliced vegetables and protein until cooked through.",
+          "(Optional) Add eggs: Push the vegetables and protein to the side of the pan. Crack eggs into the pan and scramble them until fully cooked.",
+          "Combine noodles: Add the cooked noodles to the skillet. Pour the prepared sauce over the noodles and toss everything together until evenly coated.",
+          "Serve: Transfer the fried noodles to plates. Enjoy your delicious meal!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nasi-bajet",
+    "name": "Nasi Bajet",
+    "aliases": [],
+    "image": "nasiBajet",
+    "cuisines": [
+      "Malay"
+    ],
+    "minutes": 30,
+    "rating": 4,
+    "description": "",
+    "modelFile": null,
+    "servings": [
+      {
+        "pax": null,
+        "ingredients": [],
+        "method": [
+          "Grind the shallots, garlic, ginger, and galangal into a fine paste",
+          "Mix beef curry powder and kerutuk spice powder with water to make a paste",
+          "Heat oil, sauté the ground ingredients, curry paste, and chili paste or powder until fragrant.",
+          "Add chicken parts (legs, bones, and neck) and cook until half done.",
+          "Add water and the chopped long beans and eggplant, then add coconut milk, palm sugar, and salt to taste.",
+          "If the sauce looks too dry, add more water or coconut milk.",
+          "Add bird's eye chilies and tamarind, cook until vegetables are soft and the curry thickens",
+          "Cut the chicken into small pieces.",
+          "Marinate chicken with salt, turmeric powder, chili powder, curry powder, curry leaves, and some fried chicken flour.",
+          "Heat oil and fry the marinated chicken until crispy and golden brown.",
+          "Grind the bird's eye chilies, roasted belacan, calamondin lime slices, tamarind juice, sugar, salt, and seasoning powder to a coarse paste.",
+          "Adjust the seasoning and set aside to be serve!"
+        ]
+      }
+    ]
+  }
+]
