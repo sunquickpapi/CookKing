@@ -7,7 +7,7 @@ struct FavoritesView: View {
     var body: some View {
         let recipes = library.recipes(ids: userData.favoriteIDs)
         ScrollView {
-            VStack(spacing: 15) {
+            VStack(spacing: 12) {
                 Label("Favorite Meals", systemImage: "heart.fill")
                     .font(.title2.weight(.semibold))
                     .foregroundStyle(.white)

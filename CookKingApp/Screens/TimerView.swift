@@ -16,7 +16,7 @@ struct TimerView: View {
 
             if timer.isRunning {
                 Text(timer.label).font(.title3)
-                Text(clock(timer.secondsRemaining))
+                Text(timer.clock)
                     .font(.system(size: 60, weight: .medium).monospacedDigit())
                     .contentTransition(.numericText())
                 Button("Stop") { timer.stop() }
@@ -53,9 +53,5 @@ struct TimerView: View {
             }
             .pickerStyle(.wheel)
         }
-    }
-
-    private func clock(_ total: Int) -> String {
-        String(format: "%02d:%02d:%02d", total / 3600, total % 3600 / 60, total % 60)
     }
 }

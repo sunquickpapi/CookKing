@@ -15,6 +15,9 @@ struct Recipe: Codable, Identifiable, Hashable {
     let modelFile: String?
     let servings: [Serving]
 
+    /// Time and cuisine, such as "50 min • Thai".
+    var summary: String { "\(minutes) min • \(cuisines.joined(separator: ", "))" }
+
     func matches(_ query: String) -> Bool {
         let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return true }

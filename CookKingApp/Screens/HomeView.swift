@@ -38,7 +38,7 @@ struct HomeView: View {
                     }
                     .padding(.horizontal)
                     ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 14) {
+                        HStack(spacing: 12) {
                             ForEach(suggestions) { RecipeCard(recipe: $0) }
                         }
                         .padding(.horizontal)
@@ -180,7 +180,7 @@ private struct NextMealCard: View {
 struct RecommendedView: View {
     @Environment(RecipeLibrary.self) private var library
     @State private var meal = MealTime(date: Date())
-    private let columns = [GridItem(.adaptive(minimum: 160), spacing: 14)]
+    private let columns = [GridItem(.adaptive(minimum: 160), spacing: 12)]
 
     var body: some View {
         ScrollView {
@@ -189,7 +189,7 @@ struct RecommendedView: View {
                     ForEach(MealTime.allCases, id: \.self) { Text($0.title).tag($0) }
                 }
                 .pickerStyle(.segmented)
-                LazyVGrid(columns: columns, spacing: 18) {
+                LazyVGrid(columns: columns, spacing: 12) {
                     ForEach(library.recipes(for: meal)) { RecipeCard(recipe: $0) }
                 }
             }

@@ -9,7 +9,7 @@ struct SearchView: View {
     var body: some View {
         let results = library.search(query, cuisine: cuisine)
         ScrollView {
-            LazyVStack(spacing: 15) {
+            LazyVStack(spacing: 12) {
                 searchBar
                 cuisineChips
                 if query.isEmpty && !userData.searchHistory.isEmpty { history }

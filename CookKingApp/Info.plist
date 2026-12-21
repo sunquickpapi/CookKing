@@ -2,6 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Cook King listens for commands like "next" while Hands-Free mode is on.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Cook King uses speech recognition to understand commands like "next" and "repeat" while you cook.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>fetch</string>

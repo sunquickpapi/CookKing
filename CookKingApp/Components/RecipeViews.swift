@@ -72,23 +72,32 @@ struct RecipeCard: View {
         NavigationLink(value: Route.recipe(id: recipe.id)) {
             VStack(alignment: .leading, spacing: 0) {
                 RecipePhoto(recipe: recipe, width: 160, height: 115)
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(recipe.name)
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(Color.primary)
-                        .lineLimit(2, reservesSpace: true)
-                        .multilineTextAlignment(.leading)
-                    Text("\(recipe.minutes) min")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                ZStack(alignment: .topLeading) {
+                    // Invisible two-line name, so every card is the same height.
+                    details(name: "A\nA").hidden()
+                    details(name: recipe.name)
                 }
-                .padding(10)
+                .padding(12)
             }
             .frame(width: 160, alignment: .leading)
             .cardStyle()
         }
         .buttonStyle(.plain)
         .overlay(alignment: .topTrailing) { FavoriteButton(recipe: recipe, isOnPhoto: true) }
+    }
+
+    private func details(name: String) -> some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(name)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(Color.primary)
+                .lineLimit(2)
+                .multilineTextAlignment(.leading)
+            Text(recipe.summary)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+        }
     }
 }
 
@@ -107,7 +116,7 @@ struct RecipeRow: View {
                         .font(.headline)
                         .foregroundStyle(Color.primary)
                         .multilineTextAlignment(.leading)
-                    Text("\(recipe.minutes) min • \(recipe.cuisines.joined(separator: ", "))")
+                    Text(recipe.summary)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                     if let rating = userData.ratings[recipe.id] {
@@ -143,7 +152,7 @@ struct FeaturedDishCard: View {
                 .overlay(alignment: .bottomLeading) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(recipe.name).font(.title3.bold())
-                        Text("\(recipe.minutes) min • \(recipe.cuisines.joined(separator: ", "))")
+                        Text(recipe.summary)
                             .font(.subheadline)
                     }
                     .foregroundStyle(.white)

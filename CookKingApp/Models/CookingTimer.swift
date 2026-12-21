@@ -29,6 +29,13 @@ final class CookingTimer {
 
     var isRunning: Bool { endDate != nil }
 
+    /// Time left, such as "12:05" or "1:02:05".
+    var clock: String {
+        let (hours, rest) = secondsRemaining.quotientAndRemainder(dividingBy: 3600)
+        let short = String(format: "%02d:%02d", rest / 60, rest % 60)
+        return hours > 0 ? "\(hours):\(short)" : short
+    }
+
     func start(seconds: Int, label: String, alertsOn: Bool) {
         guard seconds > 0 else { return }
         let end = Date().addingTimeInterval(TimeInterval(seconds))

@@ -9,7 +9,7 @@ extension Color {
 }
 
 extension View {
-    func cardStyle(cornerRadius: CGFloat = 15) -> some View {
+    func cardStyle(cornerRadius: CGFloat = 20) -> some View {
         background(Color.card)
             .clipShape(RoundedRectangle(cornerRadius: cornerRadius))
             .shadow(color: .black.opacity(0.1), radius: 5, x: 0, y: 2)
@@ -19,6 +19,9 @@ extension View {
     func cookKingPage() -> some View {
         background(Color.groupedPage.ignoresSafeArea())
             .navigationBarTitleDisplayMode(.inline)
+            // Solid bar, so scrolling content doesn't show through behind the logo.
+            .toolbarBackground(Color.groupedPage, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .principal) {
                     Image("logo")
