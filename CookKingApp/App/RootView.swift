@@ -29,34 +29,9 @@ struct MainTabView: View {
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
-        @Bindable var router = router
         @Bindable var timer = timer
 
-        TabView(selection: $router.tab) {
-            NavigationStack(path: $router.homePath) {
-                HomeView().withRoutes()
-            }
-            .tabItem { Label("Home", systemImage: "house.circle") }
-            .tag(AppTab.home)
-
-            NavigationStack(path: $router.searchPath) {
-                SearchView().withRoutes()
-            }
-            .tabItem { Label("Search", systemImage: "magnifyingglass.circle") }
-            .tag(AppTab.search)
-
-            NavigationStack(path: $router.favoritesPath) {
-                FavoritesView().withRoutes()
-            }
-            .tabItem { Label("Favorites", systemImage: "heart.circle") }
-            .tag(AppTab.favorites)
-
-            NavigationStack(path: $router.profilePath) {
-                ProfileView().withRoutes()
-            }
-            .tabItem { Label("Profile", systemImage: "person.circle") }
-            .tag(AppTab.profile)
-        }
+        tabs
         .tint(.orange)
         .alert("Time's Up!", isPresented: $timer.didFinish) {
             Button("OK", role: .cancel) {}
@@ -65,6 +40,47 @@ struct MainTabView: View {
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active { timer.refresh() }
+        }
+    }
+}
+
+extension MainTabView {
+    /// Plain outline icons; iOS fills in the selected one.
+    @ViewBuilder
+    var tabs: some View {
+        @Bindable var router = router
+        if #available(iOS 18, *) {
+            // The search tab gets its own glass button on iOS 26 and later,
+            // like Apple's own apps.
+            TabView(selection: $router.tab) {
+                Tab("Home", systemImage: "house", value: AppTab.home) {
+                    NavigationStack(path: $router.homePath) { HomeView().withRoutes() }
+                }
+                Tab("Favorites", systemImage: "heart", value: AppTab.favorites) {
+                    NavigationStack(path: $router.favoritesPath) { FavoritesView().withRoutes() }
+                }
+                Tab("Profile", systemImage: "person", value: AppTab.profile) {
+                    NavigationStack(path: $router.profilePath) { ProfileView().withRoutes() }
+                }
+                Tab(value: AppTab.search, role: .search) {
+                    NavigationStack(path: $router.searchPath) { SearchView().withRoutes() }
+                }
+            }
+        } else {
+            TabView(selection: $router.tab) {
+                NavigationStack(path: $router.homePath) { HomeView().withRoutes() }
+                    .tabItem { Label("Home", systemImage: "house") }
+                    .tag(AppTab.home)
+                NavigationStack(path: $router.searchPath) { SearchView().withRoutes() }
+                    .tabItem { Label("Search", systemImage: "magnifyingglass") }
+                    .tag(AppTab.search)
+                NavigationStack(path: $router.favoritesPath) { FavoritesView().withRoutes() }
+                    .tabItem { Label("Favorites", systemImage: "heart") }
+                    .tag(AppTab.favorites)
+                NavigationStack(path: $router.profilePath) { ProfileView().withRoutes() }
+                    .tabItem { Label("Profile", systemImage: "person") }
+                    .tag(AppTab.profile)
+            }
         }
     }
 }

@@ -318,6 +318,7 @@ private struct IngredientsSheet: View {
 struct FinishedMealView: View {
     let recipe: Recipe
     @Environment(AppRouter.self) private var router
+    @Environment(UserData.self) private var userData
     @State private var scene: SCNScene?
 
     var body: some View {
@@ -339,6 +340,7 @@ struct FinishedMealView: View {
                     .accessibilityLabel(recipe.name)
             }
             Spacer()
+            rating
             Button("Back to Menu") { router.goHome() }
                 .buttonStyle(PrimaryButtonStyle())
         }
@@ -348,5 +350,30 @@ struct FinishedMealView: View {
         .onAppear {
             if scene == nil, let file = recipe.modelFile { scene = SCNScene(named: file) }
         }
+    }
+    /// Asked after cooking, when the cook knows how it went.
+    private var rating: some View {
+        let stars = userData.ratings[recipe.id] ?? 0
+        return VStack(spacing: 10) {
+            Text(stars == 0 ? "How did it turn out?" : "Thanks for rating!")
+                .font(.headline)
+            HStack(spacing: 4) {
+                ForEach(1...5, id: \.self) { star in
+                    Button {
+                        withAnimation(.snappy) { userData.rate(recipe, stars: star) }
+                    } label: {
+                        Image(systemName: star <= stars ? "star.fill" : "star")
+                            .font(.title)
+                            .foregroundStyle(.orange)
+                            .frame(width: 48, height: 48)
+                    }
+                    .accessibilityLabel(star == 1 ? "1 star" : "\(star) stars")
+                    .accessibilityAddTraits(star == stars ? .isSelected : [])
+                }
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding()
+        .cardStyle()
     }
 }
