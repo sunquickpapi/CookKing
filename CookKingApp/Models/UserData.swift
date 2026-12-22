@@ -87,6 +87,20 @@ final class UserData {
         }
     }
 
+    /// Removes a favorite and returns where it was, so it can be put back.
+    @discardableResult
+    func removeFavorite(_ recipe: Recipe) -> Int? {
+        guard let index = favoriteIDs.firstIndex(of: recipe.id) else { return nil }
+        favoriteIDs.remove(at: index)
+        return index
+    }
+
+    /// Puts a removed favorite back where it was.
+    func restoreFavorite(_ recipe: Recipe, at index: Int) {
+        guard !isFavorite(recipe) else { return }
+        favoriteIDs.insert(recipe.id, at: min(index, favoriteIDs.count))
+    }
+
     func rate(_ recipe: Recipe, stars: Int) {
         ratings[recipe.id] = stars
     }
