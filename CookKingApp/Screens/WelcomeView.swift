@@ -11,19 +11,11 @@ struct WelcomeView: View {
     var body: some View {
         ZStack {
             Color("LaunchBackground").ignoresSafeArea()
-            VStack(spacing: 24) {
-                AnimatedLogo(isShown: isShown)
-                Text("Cook King")
-                    .font(.system(size: 34, weight: .heavy, design: .rounded))
-                    .foregroundStyle(.white)
-                    .opacity(isShown ? 1 : 0)
-                    .animation(.easeOut(duration: 0.4).delay(1.5), value: isShown)
-                    .accessibilityHidden(true)
-            }
-            // Centres on the whole screen, like the launch screen, not just
-            // the area below the status bar.
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .ignoresSafeArea()
+            AnimatedLogo(isShown: isShown)
+                // Centres on the whole screen, like the launch screen, not
+                // just the area below the status bar.
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .ignoresSafeArea()
         }
         .onAppear { isShown = true }
     }
