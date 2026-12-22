@@ -3,8 +3,11 @@ import SwiftUI
 struct HomeView: View {
     @Environment(RecipeLibrary.self) private var library
     @Environment(UserData.self) private var userData
+    @Environment(AppRouter.self) private var router
     @Environment(\.scenePhase) private var scenePhase
     @State private var now = Date()
+    /// True once the big greeting has scrolled up under the status bar.
+    @State private var isScrolled = false
 
     // Change this list to choose the featured dishes.
     // Pick photos at least 1000 pixels wide so they stay sharp.
@@ -20,7 +23,7 @@ struct HomeView: View {
 
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
-                greeting
+                header
                 if let plan = userData.nextMealPlan(after: now),
                    let recipe = library.recipe(id: plan.recipeID) {
                     NextMealCard(recipe: recipe, date: plan.date)
@@ -53,15 +56,20 @@ struct HomeView: View {
                 }
                 .padding(.horizontal)
             }
-            .padding(.vertical)
+            .padding(.bottom)
         }
-        .cookKingPage()
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                NavigationLink(value: Route.mealPlanner(recipeID: nil)) {
-                    Label("Meal Planner", systemImage: "calendar")
-                }
+        .coordinateSpace(name: "home")
+        .onPreferenceChange(HeaderBottomKey.self) { bottom in
+            let scrolled = bottom < 8
+            if scrolled != isScrolled {
+                withAnimation(.easeInOut(duration: 0.2)) { isScrolled = scrolled }
             }
+        }
+        .background(Color.groupedPage.ignoresSafeArea())
+        // Home draws its own header, then a slim bar once you scroll.
+        .toolbar(.hidden, for: .navigationBar)
+        .overlay(alignment: .top) {
+            if isScrolled { compactBar.transition(.opacity) }
         }
         .onAppear { now = Date() }
         .onChange(of: scenePhase) { _, phase in
@@ -69,14 +77,110 @@ struct HomeView: View {
         }
     }
 
-    private var greeting: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text("\(greetingText), \(userData.profile.name)")
-                .font(.title.bold())
+    // MARK: Header
+
+    /// The date, a big greeting and the account buttons, as on the App Store's
+    /// Today page.
+    private var header: some View {
+        HStack(alignment: .bottom, spacing: 12) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(dateLine)
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    Text("\(greetingText), \(userData.profile.name)")
+                        .font(.largeTitle.bold())
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                    Image(systemName: greetingIcon)
+                        .font(.title2)
+                        .symbolRenderingMode(.multicolor)
+                        .accessibilityHidden(true)
+                }
+                .accessibilityElement(children: .combine)
                 .accessibilityAddTraits(.isHeader)
-            Text("What are we cooking today?").foregroundStyle(.secondary)
+            }
+            Spacer(minLength: 0)
+            headerButtons
         }
         .padding(.horizontal)
+        .padding(.top, 8)
+        .background {
+            // Reports where the header ends, so the slim bar knows when to show.
+            GeometryReader { proxy in
+                Color.clear.preference(key: HeaderBottomKey.self,
+                                       value: proxy.frame(in: .named("home")).maxY)
+            }
+        }
+    }
+
+    private var headerButtons: some View {
+        HStack(spacing: 10) {
+            NavigationLink(value: Route.mealPlanner(recipeID: nil)) {
+                Image(systemName: "calendar")
+                    .font(.system(size: 17, weight: .semibold))
+                    .foregroundStyle(.orange)
+                    .frame(width: 40, height: 40)
+                    .background(Color.card)
+                    .clipShape(Circle())
+                    .shadow(color: .black.opacity(0.08), radius: 4, y: 2)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Meal Planner")
+
+            Button {
+                router.tab = .profile
+            } label: {
+                ProfilePicture(name: userData.profile.name, size: 40)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Profile")
+        }
+    }
+
+    /// Appears once the greeting has scrolled away.
+    private var compactBar: some View {
+        ZStack {
+            Image("logo")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 34)
+                .accessibilityLabel("Cook King")
+            HStack {
+                Spacer()
+                headerButtons.scaleEffect(0.9)
+            }
+        }
+        .padding(.horizontal)
+        .frame(height: 50)
+        .frame(maxWidth: .infinity)
+        .background {
+            Rectangle()
+                .fill(.bar)
+                .ignoresSafeArea(edges: .top)
+                .overlay(alignment: .bottom) { Divider() }
+        }
+    }
+
+    /// "TUESDAY, 22 DECEMBER", plus today's next planned meal if there is one.
+    private var dateLine: String {
+        var line = now.formatted(.dateTime.weekday(.wide).day().month(.wide))
+        if let plan = userData.nextMealPlan(after: now),
+           Calendar.current.isDateInToday(plan.date),
+           let recipe = library.recipe(id: plan.recipeID) {
+            line += " · Next: \(recipe.name) \(plan.date.formatted(date: .omitted, time: .shortened))"
+        }
+        return line.uppercased()
+    }
+
+    private var greetingIcon: String {
+        switch Calendar.current.component(.hour, from: now) {
+        case 5..<12: "sun.max.fill"
+        case 12..<18: "sun.haze.fill"
+        default: "moon.stars.fill"
+        }
     }
 
     private var greetingText: String {
@@ -85,6 +189,15 @@ struct HomeView: View {
         case 12..<18: "Good afternoon"
         default: "Good evening"
         }
+    }
+}
+
+/// Where the bottom of the Home header is, as you scroll.
+private struct HeaderBottomKey: PreferenceKey {
+    static var defaultValue: CGFloat = .infinity
+
+    static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) {
+        value = nextValue()
     }
 }
 
