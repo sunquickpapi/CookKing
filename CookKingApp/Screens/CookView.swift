@@ -333,9 +333,7 @@ struct FinishedMealView: View {
                 Text("Drag to look around").foregroundStyle(.secondary)
             } else {
                 // Dishes without a 3D model show their photo.
-                Image(recipe.image)
-                    .resizable()
-                    .scaledToFit()
+                RecipeImage(recipe: recipe)
                     .clipShape(RoundedRectangle(cornerRadius: 20))
                     .shadow(radius: 10)
                     .accessibilityLabel(recipe.name)

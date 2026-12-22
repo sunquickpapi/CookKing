@@ -15,9 +15,7 @@ struct RecipeDetailView: View {
                     .multilineTextAlignment(.center)
                     .frame(maxWidth: .infinity)
 
-                Image(recipe.image)
-                    .resizable()
-                    .scaledToFit()
+                RecipeImage(recipe: recipe)
                     .clipShape(RoundedRectangle(cornerRadius: 15))
                     .shadow(radius: 5)
                     .frame(maxWidth: .infinity)
@@ -34,6 +32,7 @@ struct RecipeDetailView: View {
                     }
                 }
                 ratings
+                if recipe.isFromMealDB { credit }
 
                 NavigationLink(value: Route.cook(recipeID: recipe.id, servingIndex: servingIndex)) {
                     Text("START COOKING")
@@ -50,6 +49,22 @@ struct RecipeDetailView: View {
                 }
             }
             ToolbarItem(placement: .topBarTrailing) { FavoriteButton(recipe: recipe) }
+        }
+    }
+
+    /// Says where an online recipe came from, with links to the original.
+    private var credit: some View {
+        section("Source") {
+            Text("This recipe and photo come from TheMealDB, a free online recipe database. Cook King hasn't checked the amounts or steps.")
+                .foregroundStyle(.secondary)
+            if let url = recipe.sourceURL {
+                Link(destination: url) {
+                    Label("Original recipe (\(url.host() ?? "website"))", systemImage: "safari")
+                }
+            }
+            if let url = recipe.videoURL {
+                Link(destination: url) { Label("Watch the video", systemImage: "play.rectangle") }
+            }
         }
     }
 

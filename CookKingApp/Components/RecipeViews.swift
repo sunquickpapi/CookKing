@@ -45,6 +45,35 @@ struct StarRow: View {
     }
 }
 
+/// A recipe's photo, from the app or from the web.
+struct RecipeImage: View {
+    let recipe: Recipe
+    var contentMode: ContentMode = .fit
+
+    var body: some View {
+        if let url = recipe.imageURL {
+            AsyncImage(url: url) { phase in
+                if let image = phase.image {
+                    image.resizable().aspectRatio(contentMode: contentMode)
+                } else {
+                    // Square, like TheMealDB's photos, so the page doesn't jump.
+                    Color.gray.opacity(0.15)
+                        .aspectRatio(1, contentMode: contentMode)
+                        .overlay {
+                            if phase.error != nil {
+                                Image(systemName: "fork.knife").foregroundStyle(.secondary)
+                            } else {
+                                ProgressView()
+                            }
+                        }
+                }
+            }
+        } else {
+            Image(recipe.image).resizable().aspectRatio(contentMode: contentMode)
+        }
+    }
+}
+
 /// A recipe photo cropped to fill its frame.
 struct RecipePhoto: View {
     let recipe: Recipe
@@ -56,7 +85,7 @@ struct RecipePhoto: View {
         Color.clear
             .frame(width: width, height: height)
             .overlay {
-                Image(recipe.image).resizable().scaledToFill()
+                RecipeImage(recipe: recipe, contentMode: .fill)
             }
             .clipped()
             .contentShape(Rectangle())

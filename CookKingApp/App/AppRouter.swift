@@ -7,6 +7,8 @@ enum Route: Hashable {
     case meal(recipeID: String)
     case timer(label: String)
     case recommended
+    /// TheMealDB dishes, optionally starting with a search.
+    case explore(query: String?)
     case myList
     /// Opens with a recipe already chosen when `recipeID` is set.
     case mealPlanner(recipeID: String?)

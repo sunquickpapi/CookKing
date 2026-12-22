@@ -46,6 +46,7 @@ struct HomeView: View {
                         .padding(.vertical, 6)
                     }
                 }
+                ExploreBanner().padding(.horizontal)
                 VStack(alignment: .leading, spacing: 12) {
                     SectionTitle("More Recipes")
                     ForEach(others) { RecipeRow(recipe: $0) }
@@ -133,6 +134,40 @@ private struct FeaturedCarousel: View {
             .animation(.snappy, value: currentID)
             .accessibilityHidden(true)
         }
+    }
+}
+
+/// Opens dishes from around the world.
+private struct ExploreBanner: View {
+    var body: some View {
+        NavigationLink(value: Route.explore(query: nil)) {
+            HStack(spacing: 14) {
+                Image(systemName: "globe.asia.australia.fill")
+                    .font(.title)
+                    .foregroundStyle(.white)
+                    .frame(width: 56, height: 56)
+                    .background(Color.orange)
+                    .clipShape(RoundedRectangle(cornerRadius: 14))
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Explore World Dishes")
+                        .font(.headline)
+                        .foregroundStyle(Color.primary)
+                    Text("Hundreds more recipes, from Malaysian to Mexican")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(.tertiary)
+                    .accessibilityHidden(true)
+            }
+            .padding(12)
+            .contentShape(Rectangle())
+            .cardStyle()
+        }
+        .buttonStyle(.plain)
     }
 }
 

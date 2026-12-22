@@ -3,7 +3,10 @@ import SwiftUI
 /// The logo drawn in code so each part can move by itself.
 /// Coordinates match the logo artwork: the middle of the "C" is at (0, 0).
 private enum LogoArt {
-    static let bounds = CGRect(x: -300, y: -520, width: 726, height: 708)
+    /// The visible edges of the finished logo, with the "CK" letters in the
+    /// middle so they line up with the text under them. The hat leans out to
+    /// the left, the way it does on the artwork.
+    static let bounds = CGRect(x: -285.5, y: -503.25, width: 809, height: 675.25)
     static let hatTilt = -16.0
     /// The middle of the "C", which the hat rotates around.
     static let center = anchor(x: 0, y: 0)
@@ -65,7 +68,7 @@ private extension Path {
 
 /// Writes "CK", drops the crown on top, then puffs up the chef hat.
 struct AnimatedLogo: View {
-    var width: CGFloat = 220
+    var width: CGFloat = 245
     /// Set to true to play the animation.
     let isShown: Bool
 

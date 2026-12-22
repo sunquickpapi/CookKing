@@ -87,6 +87,8 @@ private struct RouteView: View {
         case .recipe(let id):
             if let recipe = library.recipe(id: id) {
                 RecipeDetailView(recipe: recipe)
+            } else if id.hasPrefix(MealDB.idPrefix) {
+                MealDBRecipeView(id: id)
             }
         case .cook(let id, let index):
             if let recipe = library.recipe(id: id), recipe.servings.indices.contains(index) {
@@ -98,6 +100,7 @@ private struct RouteView: View {
             }
         case .timer(let label): TimerView(label: label)
         case .recommended: RecommendedView()
+        case .explore(let query): ExploreView(query: query ?? "")
         case .myList: MyListView()
         case .mealPlanner(let id):
             MealPlannerView(recipe: id.flatMap(library.recipe(id:)))

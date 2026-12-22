@@ -20,6 +20,18 @@ struct SearchView: View {
                         .padding(.top, 40)
                 }
                 ForEach(results) { RecipeRow(recipe: $0) }
+                NavigationLink(value: Route.explore(query: query.isEmpty ? nil : query)) {
+                    Label(query.isEmpty
+                          ? "Explore dishes from around the world"
+                          : "Search world dishes for “\(query)”",
+                          systemImage: "globe")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                        .padding()
+                        .cardStyle()
+                }
+                .buttonStyle(.plain)
+                .foregroundStyle(.orange)
             }
             .padding()
         }

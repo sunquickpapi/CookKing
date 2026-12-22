@@ -20,6 +20,10 @@ struct WelcomeView: View {
                     .animation(.easeOut(duration: 0.4).delay(1.5), value: isShown)
                     .accessibilityHidden(true)
             }
+            // Centres on the whole screen, like the launch screen, not just
+            // the area below the status bar.
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .ignoresSafeArea()
         }
         .onAppear { isShown = true }
     }
