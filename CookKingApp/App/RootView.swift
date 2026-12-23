@@ -79,6 +79,9 @@ extension MainTabView {
                 Tab("Home", systemImage: "house", value: AppTab.home) {
                     NavigationStack(path: $router.homePath) { HomeView().withRoutes() }
                 }
+                Tab("Planner", systemImage: "calendar", value: AppTab.planner) {
+                    NavigationStack(path: $router.plannerPath) { MealPlannerView(isTab: true).withRoutes() }
+                }
                 Tab("Favorites", systemImage: "heart", value: AppTab.favorites) {
                     NavigationStack(path: $router.favoritesPath) { FavoritesView().withRoutes() }
                 }
@@ -94,15 +97,19 @@ extension MainTabView {
                 NavigationStack(path: $router.homePath) { HomeView().withRoutes() }
                     .tabItem { Label("Home", systemImage: "house") }
                     .tag(AppTab.home)
-                NavigationStack(path: $router.searchPath) { SearchView().withRoutes() }
-                    .tabItem { Label("Search", systemImage: "magnifyingglass") }
-                    .tag(AppTab.search)
+                // Same order as iOS 18 and later, with Search last.
+                NavigationStack(path: $router.plannerPath) { MealPlannerView(isTab: true).withRoutes() }
+                    .tabItem { Label("Planner", systemImage: "calendar") }
+                    .tag(AppTab.planner)
                 NavigationStack(path: $router.favoritesPath) { FavoritesView().withRoutes() }
                     .tabItem { Label("Favorites", systemImage: "heart") }
                     .tag(AppTab.favorites)
                 NavigationStack(path: $router.profilePath) { ProfileView().withRoutes() }
                     .tabItem { Label("Profile", systemImage: "person") }
                     .tag(AppTab.profile)
+                NavigationStack(path: $router.searchPath) { SearchView().withRoutes() }
+                    .tabItem { Label("Search", systemImage: "magnifyingglass") }
+                    .tag(AppTab.search)
             }
         }
     }

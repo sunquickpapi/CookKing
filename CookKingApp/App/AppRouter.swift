@@ -24,13 +24,14 @@ enum Route: Hashable {
 }
 
 enum AppTab: Hashable {
-    case home, search, favorites, profile
+    case home, planner, favorites, profile, search
 }
 
 @Observable
 final class AppRouter {
     var tab: AppTab = .home
     var homePath: [Route] = []
+    var plannerPath: [Route] = []
     var searchPath: [Route] = []
     var favoritesPath: [Route] = []
     var profilePath: [Route] = []
@@ -39,6 +40,7 @@ final class AppRouter {
     func push(_ route: Route) {
         switch tab {
         case .home: homePath.append(route)
+        case .planner: plannerPath.append(route)
         case .search: searchPath.append(route)
         case .favorites: favoritesPath.append(route)
         case .profile: profilePath.append(route)
@@ -48,6 +50,7 @@ final class AppRouter {
     /// Clears every page and returns to the home screen.
     func goHome() {
         homePath = []
+        plannerPath = []
         searchPath = []
         favoritesPath = []
         profilePath = []

@@ -24,9 +24,13 @@ struct MealPlannerView: View {
     /// How far the week strip can be swiped.
     private let weekRange = -26...52
 
+    /// True for the Planner tab, false when opened on top of another page.
+    private let isTab: Bool
+
     /// Pass a recipe to have it ready to place on a day.
-    init(recipe: Recipe? = nil) {
+    init(recipe: Recipe? = nil, isTab: Bool = false) {
         _pending = State(initialValue: recipe)
+        self.isTab = isTab
     }
 
     private var week: PlannerWeek { thisWeek.adding(weeks: weekOffset) }
@@ -70,7 +74,7 @@ struct MealPlannerView: View {
             }
             .padding(.bottom, 80)
         }
-        .collapsingHeader(pushed: true) { headerButtons }
+        .collapsingHeader(pushed: !isTab) { headerButtons }
         .sheet(item: $picking) { meal in
             DishPicker(meal: meal, day: day) { recipe, time in add(recipe, meal, at: time) }
         }

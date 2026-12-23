@@ -93,11 +93,12 @@ struct HomeView: View {
 
     private var headerButtons: some View {
         HStack(spacing: 10) {
-            NavigationLink(value: Route.mealPlanner(recipeID: nil)) {
-                HeaderIcon(systemName: "calendar")
+            // The planner has its own tab now, so this opens the week's shopping.
+            NavigationLink(value: Route.shoppingList(week: now)) {
+                HeaderIcon(systemName: "cart")
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Meal Planner")
+            .accessibilityLabel("Shopping list")
 
             Button {
                 router.tab = .profile

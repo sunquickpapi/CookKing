@@ -13,8 +13,6 @@ struct ProfileView: View {
                 NavigationLink(value: Route.editProfile) { account }
             }
             Section("My Kitchen") {
-                link("Meal Planner", icon: "calendar", color: .red, to: .mealPlanner(recipeID: nil),
-                     count: userData.mealPlans.count)
                 link("My List", icon: "list.bullet", color: .orange, to: .myList,
                      count: userData.notes.count)
             }
