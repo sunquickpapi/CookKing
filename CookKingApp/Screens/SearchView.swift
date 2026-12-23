@@ -9,6 +9,8 @@ struct SearchView: View {
     @State private var query = ""
     @State private var filters = SearchFilters()
     @State private var showsFilters = false
+    /// Shows dishes the profile's diet would hide, until the page is left.
+    @State private var ignoresDiet = false
     @FocusState private var isTyping: Bool
 
     /// TheMealDB dishes for the current words.
@@ -16,6 +18,13 @@ struct SearchView: View {
     @State private var worldState = WorldState.idle
 
     private enum WorldState { case idle, loading, done, failed }
+
+    /// The recipes to search: all of them, or those that suit the diet.
+    private var pool: [Recipe] {
+        ignoresDiet ? library.recipes : library.recipes.filter(userData.profile.fits)
+    }
+
+    private var hiddenByDiet: Int { library.recipes.count - pool.count }
 
     private var trimmed: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
     private var isBrowsing: Bool { trimmed.isEmpty && !filters.isActive }
@@ -46,7 +55,7 @@ struct SearchView: View {
         .scrollDismissesKeyboard(.immediately)
         .collapsingHeader { filterButton }
         .sheet(isPresented: $showsFilters) {
-            SearchFilterSheet(filters: $filters, cuisines: library.cuisines, recipes: library.recipes, query: trimmed)
+            SearchFilterSheet(filters: $filters, cuisines: library.cuisines, recipes: pool, query: trimmed)
         }
         .task(id: trimmed) { await loadWorldDishes() }
         .animation(.snappy, value: isBrowsing)
@@ -227,7 +236,7 @@ struct SearchView: View {
             list.append(Idea(title: "Healthy", icon: "leaf.fill", color: .green,
                              filters: SearchFilters(cuisine: "Healthy")))
         }
-        return list.filter { idea in library.recipes.contains { RecipeSearch.passes($0, idea.filters) } }
+        return list.filter { idea in pool.contains { RecipeSearch.passes($0, idea.filters) } }
     }
 
     private var quickIdeas: some View {
@@ -236,7 +245,7 @@ struct SearchView: View {
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)],
                       spacing: 12) {
                 ForEach(ideas) { idea in
-                    let count = library.recipes.filter { RecipeSearch.passes($0, idea.filters) }.count
+                    let count = pool.filter { RecipeSearch.passes($0, idea.filters) }.count
                     Button {
                         filters = idea.filters
                     } label: {
@@ -270,8 +279,9 @@ struct SearchView: View {
             SectionHeading("Browse by Cuisine").padding(.horizontal)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)],
                       spacing: 12) {
-                ForEach(library.cuisines, id: \.self) { cuisine in
-                    let dishes = library.recipes.filter { $0.cuisines.contains(cuisine) }
+                ForEach(library.cuisines.filter { cuisine in pool.contains { $0.cuisines.contains(cuisine) } },
+                        id: \.self) { cuisine in
+                    let dishes = pool.filter { $0.cuisines.contains(cuisine) }
                     Button {
                         filters = SearchFilters(cuisine: cuisine)
                     } label: {
@@ -308,10 +318,10 @@ struct SearchView: View {
 
     /// Dishes that aren't favourites yet, changing each day.
     private var tryNew: some View {
-        let others = library.recipes.filter { !userData.isFavorite($0) }
-        let pool = others.isEmpty ? library.recipes : others
+        let others = pool.filter { !userData.isFavorite($0) }
+        let fresh = others.isEmpty ? pool : others
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        let picks = pool.isEmpty ? [] : (0..<min(6, pool.count)).map { pool[(day * 7 + $0 * 5) % pool.count] }
+        let picks = fresh.isEmpty ? [] : (0..<min(6, fresh.count)).map { fresh[(day * 7 + $0 * 5) % fresh.count] }
         let unique = picks.reduce(into: [Recipe]()) { list, recipe in
             if !list.contains(where: { $0.id == recipe.id }) { list.append(recipe) }
         }
@@ -349,7 +359,7 @@ struct SearchView: View {
 
     @ViewBuilder
     private var results: some View {
-        let matches = RecipeSearch.results(in: library.recipes, query: trimmed, filters: filters)
+        let matches = RecipeSearch.results(in: pool, query: trimmed, filters: filters)
         let suggestions = RecipeSearch.suggestions(for: trimmed, in: library.recipes)
             .filter { $0 != trimmed.lowercased() }
 
@@ -373,6 +383,25 @@ struct SearchView: View {
                 }
                 .padding(.horizontal)
             }
+        }
+
+        if hiddenByDiet > 0 || ignoresDiet {
+            HStack(spacing: 10) {
+                Image(systemName: "leaf.fill").foregroundStyle(.green)
+                Text(ignoresDiet ? "Showing dishes outside your diet"
+                                 : "\(hiddenByDiet) hidden by your diet")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                Spacer(minLength: 8)
+                Button(ignoresDiet ? "Hide Them" : "Show Anyway") {
+                    withAnimation(.snappy) { ignoresDiet.toggle() }
+                }
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.orange)
+            }
+            .padding(12)
+            .background(Color.green.opacity(0.08), in: RoundedRectangle(cornerRadius: 14))
+            .padding(.horizontal)
         }
 
         if matches.isEmpty {

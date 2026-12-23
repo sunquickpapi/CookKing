@@ -59,13 +59,27 @@ struct ProfileView: View {
                 Text(userData.profile.name)
                     .font(.title3.weight(.semibold))
                     .lineLimit(1)
-                Text(userData.profile.email.isEmpty ? "Edit your profile" : userData.profile.email)
+                Text(accountLine)
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
+                Label(userData.profile.skill.title, systemImage: userData.profile.skill.icon)
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.orange)
+                    .padding(.horizontal, 8)
+                    .padding(.vertical, 3)
+                    .background(Color.orange.opacity(0.12), in: Capsule())
+                    .padding(.top, 2)
             }
         }
         .padding(.vertical, 4)
+    }
+
+    private var accountLine: String {
+        let profile = userData.profile
+        if !profile.bio.isEmpty { return profile.bio }
+        if !profile.email.isEmpty { return profile.email }
+        return "Edit your profile"
     }
 
     /// Shows `count` on the right when there is something saved.
@@ -105,18 +119,37 @@ private struct RowLabel: View {
 }
 
 /// The first letter of the user's name in a circle.
+/// The user's photo, or the first letter of their name on a colour.
 struct ProfilePicture: View {
     let name: String
     let size: CGFloat
+    /// A photo and colour being edited. Leave out to show the saved ones.
+    var preview: (photo: Data?, color: Int)? = nil
+    @Environment(UserData.self) private var userData
+
+    static let colors: [Color] = [.orange, .pink, .purple, .blue, .teal, .green]
 
     var body: some View {
-        Text(String(name.prefix(1)).uppercased())
-            .font(.system(size: size * 0.45, weight: .semibold))
-            .foregroundStyle(.white)
-            .frame(width: size, height: size)
-            .background(Color.orange)
-            .clipShape(Circle())
-            .accessibilityHidden(true)
+        let photo = preview.map(\.photo) ?? userData.avatarData
+        let index = preview?.color ?? userData.profile.avatarColor
+        let color = Self.colors[min(max(index, 0), Self.colors.count - 1)]
+
+        Group {
+            if let photo, let image = UIImage(data: photo) {
+                Image(uiImage: image)
+                    .resizable()
+                    .scaledToFill()
+            } else {
+                Text(String(name.trimmingCharacters(in: .whitespaces).prefix(1)).uppercased())
+                    .font(.system(size: size * 0.45, weight: .semibold, design: .rounded))
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(color.gradient)
+            }
+        }
+        .frame(width: size, height: size)
+        .clipShape(Circle())
+        .accessibilityHidden(true)
     }
 }
 

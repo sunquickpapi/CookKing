@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Cook King uses the camera only when you take a profile photo.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Cook King listens for commands like "next" while Hands-Free mode is on.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>

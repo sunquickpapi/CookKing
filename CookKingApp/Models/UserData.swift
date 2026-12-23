@@ -22,6 +22,36 @@ struct Profile: Codable, Hashable {
     var name = ""
     var email = ""
     var phone = ""
+    var bio = ""
+    /// Background of the letter avatar, from `ProfilePicture.colors`.
+    var avatarColor = 0
+    var diets: Set<Diet> = []
+    var spice: SpiceLevel = .medium
+    /// How many people the user usually cooks for. Recipes open at this size.
+    var servings: Int?
+    var skill: CookingSkill = .homeCook
+
+    init() {}
+
+    /// Profiles saved before a field existed still load, with its default.
+    init(from decoder: Decoder) throws {
+        let values = try decoder.container(keyedBy: CodingKeys.self)
+        let empty = Profile()
+        name = try values.decodeIfPresent(String.self, forKey: .name) ?? empty.name
+        email = try values.decodeIfPresent(String.self, forKey: .email) ?? empty.email
+        phone = try values.decodeIfPresent(String.self, forKey: .phone) ?? empty.phone
+        bio = try values.decodeIfPresent(String.self, forKey: .bio) ?? empty.bio
+        avatarColor = try values.decodeIfPresent(Int.self, forKey: .avatarColor) ?? empty.avatarColor
+        diets = (try? values.decodeIfPresent(Set<Diet>.self, forKey: .diets)) ?? empty.diets
+        spice = (try? values.decodeIfPresent(SpiceLevel.self, forKey: .spice)) ?? empty.spice
+        servings = try values.decodeIfPresent(Int.self, forKey: .servings)
+        skill = (try? values.decodeIfPresent(CookingSkill.self, forKey: .skill)) ?? empty.skill
+    }
+
+    /// True when the dish suits the user's diet.
+    func fits(_ recipe: Recipe) -> Bool {
+        DietCheck.fits(recipe, diets)
+    }
 }
 
 /// Everything the user creates or chooses. Each change is saved on the device.
@@ -42,9 +72,17 @@ final class UserData {
     var language: String { didSet { save(language, "language") } }
     var region: String { didSet { save(region, "region") } }
 
-    @ObservationIgnored private let defaults: UserDefaults
+    /// The profile photo, as a small JPEG. Kept in a file, not in settings.
+    private(set) var avatarData: Data?
 
-    init(defaults: UserDefaults = .standard) {
+    @ObservationIgnored private let defaults: UserDefaults
+    @ObservationIgnored private let avatarFile: URL?
+
+    init(defaults: UserDefaults = .standard,
+         avatarFile: URL? = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)
+            .first?.appendingPathComponent("avatar.jpg")) {
+        self.avatarFile = avatarFile
+        avatarData = avatarFile.flatMap { try? Data(contentsOf: $0) }
         func load<T: Decodable>(_ key: String, _ fallback: T) -> T {
             guard let data = defaults.data(forKey: key),
                   let value = try? JSONDecoder().decode([T].self, from: data).first
@@ -75,6 +113,19 @@ final class UserData {
 
     var isLoggedIn: Bool { !profile.name.isEmpty }
 
+    /// Saves a new profile photo, or removes it when `data` is nil.
+    func setAvatar(_ data: Data?) {
+        avatarData = data
+        guard let avatarFile else { return }
+        if let data {
+            try? FileManager.default.createDirectory(at: avatarFile.deletingLastPathComponent(),
+                                                     withIntermediateDirectories: true)
+            try? data.write(to: avatarFile, options: .atomic)
+        } else {
+            try? FileManager.default.removeItem(at: avatarFile)
+        }
+    }
+
     func logIn(name: String) {
         profile.name = name.trimmingCharacters(in: .whitespacesAndNewlines)
     }
@@ -82,6 +133,7 @@ final class UserData {
     /// Clears the profile. Favorites, notes and meal plans stay on the device.
     func logOut() {
         profile = Profile()
+        setAvatar(nil)
     }
 
     // MARK: Favorites and ratings

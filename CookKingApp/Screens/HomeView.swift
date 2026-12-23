@@ -13,11 +13,14 @@ struct HomeView: View {
 
     var body: some View {
         let meal = MealTime(date: now)
+        let profile = userData.profile
+        let featured = library.recipes(ids: featuredIDs).filter(profile.fits)
         let suggestions = Array(library.recipes(for: meal)
-            .filter { !featuredIDs.contains($0.id) }
+            .filter { !featuredIDs.contains($0.id) && profile.fits($0) }
             .prefix(6))
         let shownIDs = featuredIDs + suggestions.map(\.id)
-        let others = library.recipes.filter { !shownIDs.contains($0.id) }
+        let others = library.recipes.filter { !shownIDs.contains($0.id) && profile.fits($0) }
+        let hidden = library.recipes.filter { !profile.fits($0) }.count
 
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
@@ -27,10 +30,13 @@ struct HomeView: View {
                     NextMealCard(recipe: recipe, date: plan.date)
                         .padding(.horizontal)
                 }
-                VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle("Featured Dishes").padding(.horizontal)
-                    FeaturedCarousel(recipes: library.recipes(ids: featuredIDs))
+                if !featured.isEmpty {
+                    VStack(alignment: .leading, spacing: 12) {
+                        SectionTitle("Featured Dishes").padding(.horizontal)
+                        FeaturedCarousel(recipes: featured)
+                    }
                 }
+                if !suggestions.isEmpty {
                 VStack(alignment: .leading, spacing: 12) {
                     HStack(alignment: .firstTextBaseline) {
                         SectionTitle("Recommended for \(meal.title)")
@@ -47,10 +53,14 @@ struct HomeView: View {
                         .padding(.vertical, 6)
                     }
                 }
+                }
                 ExploreBanner().padding(.horizontal)
                 VStack(alignment: .leading, spacing: 12) {
                     SectionTitle("More Recipes")
                     ForEach(others) { RecipeRow(recipe: $0) }
+                    if hidden > 0 {
+                        DietNote(hidden: hidden)
+                    }
                 }
                 .padding(.horizontal)
             }
@@ -254,6 +264,7 @@ private struct NextMealCard: View {
 /// Every dish for a meal, starting with the current one.
 struct RecommendedView: View {
     @Environment(RecipeLibrary.self) private var library
+    @Environment(UserData.self) private var userData
     @State private var meal = MealTime(date: Date())
     private let columns = [GridItem(.adaptive(minimum: 160), spacing: 12)]
 
@@ -265,11 +276,33 @@ struct RecommendedView: View {
                 }
                 .pickerStyle(.segmented)
                 LazyVGrid(columns: columns, spacing: 12) {
-                    ForEach(library.recipes(for: meal)) { RecipeCard(recipe: $0) }
+                    ForEach(library.recipes(for: meal).filter(userData.profile.fits)) { RecipeCard(recipe: $0) }
                 }
             }
             .padding()
         }
         .cookKingPage()
+    }
+}
+
+/// Says how many dishes the diet in the profile hides, with a way to change it.
+struct DietNote: View {
+    let hidden: Int
+
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "leaf.fill").foregroundStyle(.green)
+            Text(hidden == 1 ? "1 dish hidden by your diet" : "\(hidden) dishes hidden by your diet")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+            Spacer(minLength: 8)
+            NavigationLink(value: Route.editProfile) {
+                Text("Change")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.orange)
+            }
+        }
+        .padding(14)
+        .background(Color.green.opacity(0.08), in: RoundedRectangle(cornerRadius: 16))
     }
 }

@@ -11,6 +11,7 @@ struct RecipeDetailView: View {
     /// Ingredients ticked off, as "group-item" positions. Cleared when the
     /// number of people changes, because the amounts change too.
     @State private var gathered: Set<String> = []
+    @State private var choseServing = false
 
     private let heroHeight: CGFloat = 360
     private let previewSteps = 3
@@ -56,6 +57,22 @@ struct RecipeDetailView: View {
             ToolbarItem(placement: .topBarTrailing) { FavoriteButton(recipe: recipe) }
         }
         .onChange(of: servingIndex) { gathered = [] }
+        .onAppear {
+            // Opens at the number of people set in the profile, once.
+            guard !choseServing else { return }
+            choseServing = true
+            if let index = Self.servingIndex(in: recipe, closestTo: userData.profile.servings) {
+                servingIndex = index
+            }
+        }
+    }
+
+    /// The serving size nearest to `people`, or nil when it isn't set.
+    static func servingIndex(in recipe: Recipe, closestTo people: Int?) -> Int? {
+        guard let people, !recipe.servings.isEmpty else { return nil }
+        return recipe.servings.indices.min { a, b in
+            abs((recipe.servings[a].pax ?? a + 1) - people) < abs((recipe.servings[b].pax ?? b + 1) - people)
+        }
     }
 
     // MARK: Photo and title
