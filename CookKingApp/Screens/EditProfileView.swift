@@ -104,7 +104,7 @@ struct EditProfileView: View {
             Button { showsPhotoOptions = true } label: {
                 ProfilePicture(name: draft.name.isEmpty ? "?" : draft.name, size: 120,
                                preview: (photo, draft.avatarColor))
-                    .overlay { Circle().strokeBorder(Color.white, lineWidth: 4) }
+                    .overlay { Circle().strokeBorder(Color.page, lineWidth: 4) }
                     .shadow(color: .black.opacity(0.15), radius: 10, y: 4)
                     .overlay(alignment: .bottomTrailing) {
                         Image(systemName: "camera.fill")
@@ -112,7 +112,7 @@ struct EditProfileView: View {
                             .foregroundStyle(.white)
                             .frame(width: 36, height: 36)
                             .background(Color.orange.gradient, in: Circle())
-                            .overlay { Circle().strokeBorder(Color.white, lineWidth: 3) }
+                            .overlay { Circle().strokeBorder(Color.page, lineWidth: 3) }
                     }
             }
             .buttonStyle(.plain)

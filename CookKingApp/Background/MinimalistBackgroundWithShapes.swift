@@ -30,12 +30,12 @@ struct MinimalistBackgroundWithShapes: View {
                     .offset(x: -100, y: -200) // Top-left position
 
                 Circle()
-                    .fill(Color.black.opacity(0.2)) // Subtle black circle
+                    .fill(Color.primary.opacity(0.12)) // Subtle dark circle, light in dark mode
                     .frame(width: 400, height: 400) // Adjust size
                     .offset(x: 150, y: 250) // Bottom-right position
                 
                 RoundedRectangle(cornerRadius: 50)
-                    .fill(Color.white.opacity(0.2)) // Subtle rectangle shape
+                    .fill(Color.orange.opacity(0.12)) // Subtle rectangle shape
                     .frame(width: 200, height: 300) // Adjust size
                     .rotationEffect(.degrees(30)) // Rotate slightly for design
                     .offset(x: 100, y: -100) // Adjust position

@@ -68,6 +68,29 @@ enum CookingSkill: String, Codable, CaseIterable, Identifiable {
     }
 }
 
+/// Light or dark look. `system` follows the iPhone's own setting.
+enum Appearance: String, Codable, CaseIterable, Identifiable {
+    case system, light, dark
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .system: "Automatic"
+        case .light: "Light"
+        case .dark: "Dark"
+        }
+    }
+
+    var icon: String {
+        switch self {
+        case .system: "circle.lefthalf.filled"
+        case .light: "sun.max.fill"
+        case .dark: "moon.fill"
+        }
+    }
+}
+
 // MARK: Diet check
 
 /// Reads a recipe's ingredients to see what it contains.

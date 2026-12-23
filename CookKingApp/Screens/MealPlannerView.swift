@@ -458,7 +458,7 @@ struct MealPlannerView: View {
         .foregroundStyle(.white)
         .padding(.horizontal, 18)
         .padding(.vertical, 14)
-        .background(Color.black.opacity(0.85))
+        .background(Color.toast)
         .clipShape(Capsule())
         .padding(.horizontal)
         .padding(.bottom, 12)

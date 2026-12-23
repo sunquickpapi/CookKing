@@ -22,9 +22,14 @@ struct ProfileView: View {
                 Toggle(isOn: $userData.timerAlertsOn) {
                     RowLabel(title: "Timer Alerts", icon: "bell.fill", color: .red)
                 }
-                Toggle(isOn: $userData.isDarkModeOn) {
-                    RowLabel(title: "Dark Mode", icon: "moon.fill", color: .indigo)
+                Picker(selection: $userData.appearance) {
+                    ForEach(Appearance.allCases) { option in
+                        Label(option.title, systemImage: option.icon).tag(option)
+                    }
+                } label: {
+                    RowLabel(title: "Appearance", icon: userData.appearance.icon, color: .indigo)
                 }
+                .pickerStyle(.menu)
                 link("Language & Region", icon: "globe", color: .blue, to: .languageRegion)
                 link("Plans", icon: "crown.fill", color: .yellow, to: .plans)
             }

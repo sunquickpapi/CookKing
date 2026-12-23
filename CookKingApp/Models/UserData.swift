@@ -63,7 +63,8 @@ final class UserData {
     private(set) var mealPlans: [MealPlan] { didSet { save(mealPlans, "mealPlans") } }
     private(set) var searchHistory: [String] { didSet { save(searchHistory, "searchHistory") } }
     var profile: Profile { didSet { save(profile, "profile") } }
-    var isDarkModeOn: Bool { didSet { save(isDarkModeOn, "darkMode") } }
+    /// Light, dark, or the same as the iPhone.
+    var appearance: Appearance { didSet { save(appearance, "appearance") } }
     var timerAlertsOn: Bool { didSet { save(timerAlertsOn, "timerAlerts") } }
     /// Reminds the user to start cooking before each planned meal.
     var mealRemindersOn: Bool { didSet { save(mealRemindersOn, "mealReminders") } }
@@ -96,7 +97,9 @@ final class UserData {
         mealPlans = load("mealPlans", [])
         searchHistory = load("searchHistory", [])
         profile = load("profile", Profile())
-        isDarkModeOn = load("darkMode", false)
+        // Before this setting, a Dark Mode switch forced light when off.
+        // Its "on" is kept; "off" now follows the iPhone.
+        appearance = load("appearance", load("darkMode", false) ? Appearance.dark : .system)
         timerAlertsOn = load("timerAlerts", true)
         mealRemindersOn = load("mealReminders", true)
         shoppingTicks = load("shoppingTicks", [])

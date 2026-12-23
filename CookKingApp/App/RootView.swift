@@ -15,10 +15,33 @@ struct RootView: View {
                 LoginView()
             }
         }
-        .preferredColorScheme(userData.isDarkModeOn ? .dark : .light)
+        .onAppear { applyAppearance(animated: false) }
+        .onChange(of: userData.appearance) { applyAppearance(animated: true) }
         .task {
             try? await Task.sleep(for: WelcomeView.duration)
             withAnimation { showSplash = false }
+        }
+    }
+
+    /// Sets light or dark on the whole window, sheets and alerts included.
+    /// Done on the window because SwiftUI doesn't always switch back to
+    /// following the iPhone after being told light or dark.
+    private func applyAppearance(animated: Bool) {
+        let style: UIUserInterfaceStyle = switch userData.appearance {
+        case .system: .unspecified
+        case .light: .light
+        case .dark: .dark
+        }
+        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
+            for window in scene.windows where window.overrideUserInterfaceStyle != style {
+                if animated {
+                    UIView.transition(with: window, duration: 0.3, options: .transitionCrossDissolve) {
+                        window.overrideUserInterfaceStyle = style
+                    }
+                } else {
+                    window.overrideUserInterfaceStyle = style
+                }
+            }
         }
     }
 }
