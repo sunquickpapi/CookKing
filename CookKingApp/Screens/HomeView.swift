@@ -177,7 +177,8 @@ private struct FeaturedCarousel: View {
 }
 
 /// Opens dishes from around the world.
-private struct ExploreBanner: View {
+/// Opens TheMealDB dishes. Also on the Search page.
+struct ExploreBanner: View {
     var body: some View {
         NavigationLink(value: Route.explore(query: nil)) {
             HStack(spacing: 14) {

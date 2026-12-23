@@ -70,12 +70,17 @@ private struct HeaderBottomKey: PreferenceKey {
 
 /// Hides the usual top bar, and shows a slim bar with the logo once the
 /// `LargeHeader` has scrolled away. Put it on the page's ScrollView.
+///
+/// Pages opened on top of a tab keep the system bar, so the back button and
+/// swipe back still work. The logo appears in it once the header scrolls away.
 private struct CollapsingHeader<Buttons: View>: ViewModifier {
+    let pushed: Bool
     let buttons: Buttons
     @State private var isScrolled = false
 
+    @ViewBuilder
     func body(content: Content) -> some View {
-        content
+        let tracked = content
             .coordinateSpace(name: collapsingSpace)
             .onPreferenceChange(HeaderBottomKey.self) { bottom in
                 let scrolled = bottom < 8
@@ -84,10 +89,34 @@ private struct CollapsingHeader<Buttons: View>: ViewModifier {
                 }
             }
             .background(Color.groupedPage.ignoresSafeArea())
-            .toolbar(.hidden, for: .navigationBar)
-            .overlay(alignment: .top) {
-                if isScrolled { bar.transition(.opacity) }
-            }
+        if pushed {
+            tracked
+                // iOS makes the bar see-through at the top and blurred once
+                // content scrolls under it.
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .principal) {
+                        Image("logo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(height: 34)
+                            .opacity(isScrolled ? 1 : 0)
+                            .accessibilityLabel("Cook King")
+                    }
+                    ToolbarItem(placement: .topBarTrailing) {
+                        HStack(spacing: 10) { buttons }
+                            .scaleEffect(0.85)
+                            .opacity(isScrolled ? 1 : 0)
+                            .allowsHitTesting(isScrolled)
+                    }
+                }
+        } else {
+            tracked
+                .toolbar(.hidden, for: .navigationBar)
+                .overlay(alignment: .top) {
+                    if isScrolled { bar.transition(.opacity) }
+                }
+        }
     }
 
     private var bar: some View {
@@ -115,7 +144,9 @@ private struct CollapsingHeader<Buttons: View>: ViewModifier {
 }
 
 extension View {
-    func collapsingHeader<Buttons: View>(@ViewBuilder buttons: () -> Buttons) -> some View {
-        modifier(CollapsingHeader(buttons: buttons()))
+    /// Set `pushed` for pages opened on top of a tab, so they keep their back button.
+    func collapsingHeader<Buttons: View>(pushed: Bool = false,
+                                         @ViewBuilder buttons: () -> Buttons) -> some View {
+        modifier(CollapsingHeader(pushed: pushed, buttons: buttons()))
     }
 }

@@ -120,6 +120,7 @@ private struct RouteView: View {
         case .myList: MyListView()
         case .mealPlanner(let id):
             MealPlannerView(recipe: id.flatMap(library.recipe(id:)))
+        case .shoppingList(let week): ShoppingListView(week: PlannerWeek(containing: week))
         case .editProfile: EditProfileView()
         case .plans: PlansView()
         case .about: AboutView()

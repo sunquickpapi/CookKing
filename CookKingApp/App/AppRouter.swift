@@ -1,3 +1,4 @@
+import Foundation
 import Observation
 
 /// Every page that can be pushed on top of a tab.
@@ -12,6 +13,8 @@ enum Route: Hashable {
     case myList
     /// Opens with a recipe already chosen when `recipeID` is set.
     case mealPlanner(recipeID: String?)
+    /// Ingredients for the meals planned in the week starting on this day.
+    case shoppingList(week: Date)
     case editProfile
     case plans
     case about
@@ -31,6 +34,16 @@ final class AppRouter {
     var searchPath: [Route] = []
     var favoritesPath: [Route] = []
     var profilePath: [Route] = []
+
+    /// Opens a page on top of the current tab.
+    func push(_ route: Route) {
+        switch tab {
+        case .home: homePath.append(route)
+        case .search: searchPath.append(route)
+        case .favorites: favoritesPath.append(route)
+        case .profile: profilePath.append(route)
+        }
+    }
 
     /// Clears every page and returns to the home screen.
     func goHome() {

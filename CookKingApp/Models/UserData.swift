@@ -10,7 +10,12 @@ struct Note: Codable, Identifiable, Hashable {
 struct MealPlan: Codable, Identifiable, Hashable {
     var id = UUID()
     let recipeID: String
-    let date: Date
+    var date: Date
+    /// Breakfast, lunch or dinner. Plans saved before this existed don't
+    /// have one, so it is worked out from the time instead.
+    var mealTime: MealTime?
+
+    var meal: MealTime { mealTime ?? MealTime(date: date) }
 }
 
 struct Profile: Codable, Hashable {
@@ -30,6 +35,10 @@ final class UserData {
     var profile: Profile { didSet { save(profile, "profile") } }
     var isDarkModeOn: Bool { didSet { save(isDarkModeOn, "darkMode") } }
     var timerAlertsOn: Bool { didSet { save(timerAlertsOn, "timerAlerts") } }
+    /// Reminds the user to start cooking before each planned meal.
+    var mealRemindersOn: Bool { didSet { save(mealRemindersOn, "mealReminders") } }
+    /// Shopping list items ticked off, as "week|item" keys.
+    private(set) var shoppingTicks: Set<String> { didSet { save(shoppingTicks, "shoppingTicks") } }
     var language: String { didSet { save(language, "language") } }
     var region: String { didSet { save(region, "region") } }
 
@@ -51,6 +60,8 @@ final class UserData {
         profile = load("profile", Profile())
         isDarkModeOn = load("darkMode", false)
         timerAlertsOn = load("timerAlerts", true)
+        mealRemindersOn = load("mealReminders", true)
+        shoppingTicks = load("shoppingTicks", [])
         language = load("language", "English")
         region = load("region", "Malaysia")
     }
@@ -105,6 +116,19 @@ final class UserData {
         ratings[recipe.id] = stars
     }
 
+    // MARK: Shopping list
+
+    func isTicked(_ key: String) -> Bool { shoppingTicks.contains(key) }
+
+    func toggleTick(_ key: String) {
+        if shoppingTicks.contains(key) { shoppingTicks.remove(key) } else { shoppingTicks.insert(key) }
+    }
+
+    /// Unticks every item on one week's list.
+    func clearTicks(week: String) {
+        shoppingTicks = shoppingTicks.filter { !$0.hasPrefix(week + "|") }
+    }
+
     // MARK: Notes and meal plans
 
     func addNote(_ text: String) {
@@ -117,9 +141,36 @@ final class UserData {
         notes.removeAll { $0.id == note.id }
     }
 
-    func addMealPlan(recipeID: String, date: Date) {
-        mealPlans.append(MealPlan(recipeID: recipeID, date: date))
+    @discardableResult
+    func addMealPlan(recipeID: String, date: Date, meal: MealTime? = nil) -> MealPlan {
+        let plan = MealPlan(recipeID: recipeID, date: date, mealTime: meal)
+        mealPlans.append(plan)
         mealPlans.sort { $0.date < $1.date }
+        return plan
+    }
+
+    /// Saves a changed time, day or meal.
+    func updateMealPlan(_ plan: MealPlan) {
+        guard let index = mealPlans.firstIndex(where: { $0.id == plan.id }) else { return }
+        mealPlans[index] = plan
+        mealPlans.sort { $0.date < $1.date }
+    }
+
+    /// Puts back a plan that was just removed.
+    func restoreMealPlan(_ plan: MealPlan) {
+        guard !mealPlans.contains(where: { $0.id == plan.id }) else { return }
+        mealPlans.append(plan)
+        mealPlans.sort { $0.date < $1.date }
+    }
+
+    /// Plans on one day, earliest first.
+    func mealPlans(on day: Date, calendar: Calendar = .current) -> [MealPlan] {
+        mealPlans.filter { calendar.isDate($0.date, inSameDayAs: day) }
+    }
+
+    /// Plans from `start` up to, but not including, `end`.
+    func mealPlans(from start: Date, to end: Date) -> [MealPlan] {
+        mealPlans.filter { $0.date >= start && $0.date < end }
     }
 
     /// The first planned meal that hasn't passed yet.
@@ -138,6 +189,10 @@ final class UserData {
         guard !text.isEmpty else { return }
         let others = searchHistory.filter { $0.caseInsensitiveCompare(text) != .orderedSame }
         searchHistory = Array(([text] + others).prefix(10))
+    }
+
+    func removeSearch(_ text: String) {
+        searchHistory.removeAll { $0 == text }
     }
 
     func clearSearchHistory() {
