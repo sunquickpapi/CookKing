@@ -35,6 +35,9 @@ final class AppRouter {
     var searchPath: [Route] = []
     var favoritesPath: [Route] = []
     var profilePath: [Route] = []
+    /// The words in the Search tab. Kept here so the tab bar's search field
+    /// on iOS 26 and the Search page share them.
+    var searchText = ""
 
     /// Opens a page on top of the current tab.
     func push(_ route: Route) {

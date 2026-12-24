@@ -90,6 +90,7 @@ extension MainTabView {
                 }
                 Tab(value: AppTab.search, role: .search) {
                     NavigationStack(path: $router.searchPath) { SearchView().withRoutes() }
+                        .modifier(TabBarSearchField(text: $router.searchText))
                 }
             }
         } else {
@@ -157,6 +158,21 @@ private struct RouteView: View {
         case .feedback: FeedbackView()
         case .languageRegion: LanguageRegionView()
         case .help: HelpSupportView()
+        }
+    }
+}
+
+/// On iOS 26 and later, a search tab with a search field gets its own round
+/// glass button at the end of the tab bar, and the field opens at the bottom.
+/// Older iOS keeps the field on the Search page instead.
+private struct TabBarSearchField: ViewModifier {
+    @Binding var text: String
+
+    func body(content: Content) -> some View {
+        if #available(iOS 26, *) {
+            content.searchable(text: $text, prompt: "Dishes, cuisines or ingredients")
+        } else {
+            content
         }
     }
 }

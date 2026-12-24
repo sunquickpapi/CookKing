@@ -6,7 +6,19 @@ struct SearchView: View {
     @Environment(RecipeLibrary.self) private var library
     @Environment(UserData.self) private var userData
     @Environment(AppRouter.self) private var router
-    @State private var query = ""
+    /// The typed words, shared with the tab bar's search field on iOS 26.
+    private var query: String {
+        get { router.searchText }
+        nonmutating set { router.searchText = newValue }
+    }
+    private var queryBinding: Binding<String> {
+        Binding(get: { router.searchText }, set: { router.searchText = $0 })
+    }
+    /// iOS 26 and later use the search field in the tab bar.
+    private var usesTabBarField: Bool {
+        if #available(iOS 26, *) { return true }
+        return false
+    }
     @State private var filters = SearchFilters()
     @State private var showsFilters = false
     /// Shows dishes the profile's diet would hide, until the page is left.
@@ -39,7 +51,7 @@ struct SearchView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    searchField
+                    if !usesTabBarField { searchField }
                     if filters.isActive || filters.sort != .relevance { activeFilters }
                 }
                 .padding(.horizontal)
@@ -53,6 +65,7 @@ struct SearchView: View {
             .padding(.bottom, 40)
         }
         .scrollDismissesKeyboard(.immediately)
+        .onSubmit(of: .search) { userData.addSearch(trimmed) }
         .collapsingHeader { filterButton }
         .sheet(isPresented: $showsFilters) {
             SearchFilterSheet(filters: $filters, cuisines: library.cuisines, recipes: pool, query: trimmed)
@@ -91,7 +104,7 @@ struct SearchView: View {
             HStack(spacing: 8) {
                 Image(systemName: "magnifyingglass")
                     .foregroundStyle(.secondary)
-                TextField("Dishes, cuisines or ingredients", text: $query)
+                TextField("Dishes, cuisines or ingredients", text: queryBinding)
                     .focused($isTyping)
                     .submitLabel(.search)
                     .autocorrectionDisabled()
